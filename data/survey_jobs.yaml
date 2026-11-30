@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-11-29T04:52:27Z'
+generated_at: '2026-11-30T05:28:37Z'
 jobs:
 - id: method
   topic_id: method
@@ -317,6 +317,8 @@ jobs:
   - boundary-representation-driven-graph-transformer-modeling-fo-2026
   - aqua2cad-observation-guided-point-cloud-correction-and-com-2026
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
+  - icad-search-based-algorithm-for-cad-reconstruction-2026
+  - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
   top_tags:
   - CV
   - AI
@@ -326,11 +328,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: c0e7ff42f8648263
+  prompt_hash: 273406eb05175d11
   status: done
-  attempts: 4
+  attempts: 1
   error: ''
-  updated_at: '2026-11-29T04:52:31Z'
+  updated_at: '2026-11-30T05:29:46Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -596,6 +598,8 @@ jobs:
   - boundary-representation-driven-graph-transformer-modeling-fo-2026
   - aqua2cad-observation-guided-point-cloud-correction-and-com-2026
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
+  - icad-search-based-algorithm-for-cad-reconstruction-2026
+  - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
   top_tags:
   - CV
   - AI
@@ -605,11 +609,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: db52e4bc3a8cb5c3
+  prompt_hash: bc6467e6f46a20e8
   status: done
-  attempts: 4
+  attempts: 1
   error: ''
-  updated_at: '2026-11-29T04:52:32Z'
+  updated_at: '2026-11-30T05:30:04Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -824,6 +828,8 @@ jobs:
   - boundary-representation-driven-graph-transformer-modeling-fo-2026
   - aqua2cad-observation-guided-point-cloud-correction-and-com-2026
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
+  - icad-search-based-algorithm-for-cad-reconstruction-2026
+  - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
   top_tags:
   - CV
   - AI
@@ -833,11 +839,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: 5ddae7f97654890a
+  prompt_hash: c85baa0a9ed3788a
   status: done
-  attempts: 4
+  attempts: 1
   error: ''
-  updated_at: '2026-11-29T04:52:32Z'
+  updated_at: '2026-11-30T05:31:12Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -988,6 +994,7 @@ jobs:
   - boundary-representation-driven-graph-transformer-modeling-fo-2026
   - aqua2cad-observation-guided-point-cloud-correction-and-com-2026
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
+  - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
   top_tags:
   - CV
   - AI
@@ -997,11 +1004,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: bb3e1ea08c1a958d
+  prompt_hash: 223a06cf30768aa3
   status: done
-  attempts: 4
+  attempts: 1
   error: ''
-  updated_at: '2026-11-29T04:52:32Z'
+  updated_at: '2026-11-30T05:31:47Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1065,9 +1072,9 @@ jobs:
   - AI
   prompt_hash: 3dbd2cb846fd9a32
   status: done
-  attempts: 102
+  attempts: 103
   error: ''
-  updated_at: '2026-11-29T04:52:32Z'
+  updated_at: '2026-11-30T05:31:12Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1232,6 +1239,7 @@ jobs:
   - gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
   - millbill-a-machining-agent-with-geometric-feedback-2026
   - brepa-graph-based-b-rep-pretraining-for-unified-cad-underst-2026
+  - icad-search-based-algorithm-for-cad-reconstruction-2026
   top_tags:
   - CV
   - LG
@@ -1241,8 +1249,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: 1e6056bb443833a9
+  prompt_hash: 2ddfb82e1fb4aa73
   status: done
-  attempts: 12
+  attempts: 1
   error: ''
-  updated_at: '2026-11-29T04:52:32Z'
+  updated_at: '2026-11-30T05:32:27Z'

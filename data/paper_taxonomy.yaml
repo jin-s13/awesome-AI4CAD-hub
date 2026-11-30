@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-11-29T04:52:18Z'
+generated_at: '2026-11-30T05:28:31Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2428,3 +2428,19 @@ assignments:
   - system
   confidence: 0.68
   evidence: method
+- paper_id: icad-search-based-algorithm-for-cad-reconstruction-2026
+  primary: method
+  secondary:
+  - application
+  - benchmark
+  - system
+  confidence: 0.67
+  evidence: method
+- paper_id: cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
+  primary: benchmark
+  secondary:
+  - method
+  - theory
+  - system
+  confidence: 0.68
+  evidence: benchmark

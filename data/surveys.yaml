@@ -1,5 +1,5 @@
 schema_version: awesome-hub.surveys.v1
-generated_at: '2026-12-01T13:25:54Z'
+generated_at: '2026-12-02T17:29:23Z'
 topics:
 - id: method
   label: method
@@ -7,7 +7,7 @@ topics:
   description: New AI methods for CAD generation, reconstruction, editing, retrieval,
     or reasoning.
   description_zh: ''
-  paper_count: 313
+  paper_count: 314
   top_tags:
   - CV
   - AI
@@ -22,9 +22,9 @@ topics:
     citation_velocity: 0.0
     graph_prestige: 0.0
     methodology_quality: 39.4
-    recency: 79.8
-    reproducibility: 43.3
-    topical_relevance: 25.1
+    recency: 79.9
+    reproducibility: 43.2
+    topical_relevance: 25.0
   top_papers:
   - id: cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026
     title: 'CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation'
@@ -71,113 +71,101 @@ topics:
     score: 67.4
     url: https://arxiv.org/abs/2602.03045v2
   related_work_outline:
-  - 'Mainstream direction: Parametric CAD program generation and reverse engineering
-    via LLM/MLLM, agentic, and optimization-based methods, supported by new multimodal
-    and engineering-readiness benchmarks.'
-  - 'Shared research pattern: Decompose CAD as executable operations or hierarchical
-    construction trajectories, ground language/geometry to parametric primitives,
-    and evaluate validity, fidelity, and design intent.'
-  - 'Key differences: Tasks and input modalities, supervision or optimization objectives,
-    interaction style, and evaluation scope differ; metric inconsistency and modality
-    robustness separate systems.'
-  - 'Trend evolution: The bounded top evidence is concentrated in 2026, shifting from
-    single-task reconstruction toward unified multimodal/multi-task models, proactive
-    clarification, and engineering-oriented evaluation; older years are present but
-    not expanded here.'
-  - 'Open questions: Transfer across modalities and complex B-rep topologies, engineering
-    readiness beyond geometric scores, isolation of method contribution, and stable
-    multi-criteria evaluation remain unresolved.'
+  - 'Mainstream direction: The current frontier consolidates around LLM-based and
+    multimodal programmatic CAD generation, with increasing emphasis on unified benchmarks
+    and engineering-oriented evaluation.'
+  - 'Shared research pattern: Systems represent CAD as executable parametric construction
+    sequences, then align text, image, mesh, or point-cloud inputs to primitive operations
+    and parameters.'
+  - 'Key differences: Methods split between language-conditioned generation, geometry-to-program
+    reverse engineering, agentic clarification, and unified multi-task models; evaluation
+    ranges from geometric fidelity to manufacturability.'
+  - 'Trend evolution: Within the 2026 frontier, the field is moving from single-task
+    generation/reconstruction to large multimodal multi-task models and from geometric/executability
+    checks toward design-intent validation.'
+  - 'Open questions: Robustness under ambiguity, modality shift, and geometric complexity
+    remains uncertain; missing limitation and ablation details make method attribution
+    and community validation difficult.'
   related_work_outline_zh:
-  - 主流方向：以参数化CAD程序生成与逆向重建为主线，使用LLM/MLLM、智能体或优化方法，并配合多模态与工程可用性基准。
-  - 研究共性：把CAD表示为可执行操作或层次化构建轨迹，将语言/几何接地到参数化基元，并评估有效性、保真度和设计意图。
-  - 关键差异：输入任务与模态、监督或优化目标、交互方式和评估范围不同；指标不一致和模态鲁棒性区分了不同系统。
-  - 趋势演进：有界顶端证据集中在2026年前沿，从单一重建走向统一多模态多任务、主动澄清和工程导向评估；早期年份虽存在但未被当前证据展开。
-  - 开放问题：跨模态与复杂B-Rep拓扑迁移、超越几何评分的工程就绪性、方法贡献隔离，以及稳定的多标准评估仍未解决。
+  - 主流方向：当前前沿围绕基于LLM和多模态的参数化CAD程序生成展开，并强化统一基准与工程设计导向评测。
+  - 研究共性：系统将CAD表示为可执行参数化构建序列，将文本、图像、网格或点云输入对齐到基元操作和参数。
+  - 关键差异：方法分为语言条件生成、几何到程序逆向工程、主动澄清和统一多任务模型；评测从几何保真度到可制造性不等。
+  - 趋势演进：在2026年前沿内，领域从单任务生成/重建走向大规模多模态多任务模型，并从几何/可执行性检查转向设计意图验证。
+  - 开放问题：模糊提示、模态转换和几何复杂度下的鲁棒性仍不确定；局限性和消融证据缺失使方法归因和社区验证困难。
   literature_review:
     line_of_work_matrix:
-    - line: Multimodal CAD program generation from text, image, sketch, or point cloud
-      what_it_solves: Converts heterogeneous user inputs into executable parametric
-        CAD programs or construction sequences using large language / multimodal models
-        and structured grounding.
-      what_remains_open: Robustness under modality shift and complex B-rep topology,
-        and whether gains come from the generator, grounding strategy, or task-specific
-        data.
-    - line: Geometry-to-CAD reverse engineering and reconstruction
-      what_it_solves: Recovers editable parametric CAD operations from mesh or rendered
-        geometry via hybrid optimization, stepwise fitting, or intermediate geometry
-        comparison.
-      what_remains_open: Whether reconstructed programs remain valid and editable
-        as geometric complexity and operation sets grow; standardized complex-shape
-        evidence is incomplete.
-    - line: CAD evaluation benchmarks and comparison protocols
-      what_it_solves: Unifies evaluation across datasets, input modalities, and metrics
-        for CAD program generation and downstream engineering criteria.
-      what_remains_open: Metric rankings can change across criteria, and limitation
-        analysis or failure-stage attribution is often missing.
-    - line: Interactive and agentic text-to-CAD pipelines
-      what_it_solves: Resolves ambiguous specifications through clarification before
-        code synthesis, reducing invalid or misaligned CAD output.
-      what_remains_open: Optimal interaction cost, coverage of ambiguity types, and
-        generalization beyond curated text-to-CadQuery training data.
+    - line: Text-driven parametric CAD program generation
+      what_it_solves: Turning natural-language design intent into executable CAD scripts
+        and grounded B-Rep primitives.
+      what_remains_open: Complex assembly and manufacturing constraints, ambiguous
+        prompts, and generalization beyond curated text-CAD data.
+    - line: Geometry-to-CAD reverse engineering
+      what_it_solves: Recovering editable parametric operations from meshes or point
+        clouds through incremental optimization or stepwise comparison.
+      what_remains_open: Geometric complexity, modality shift, accumulation of reconstruction
+        errors, and broader operation coverage.
+    - line: Unified multimodal multi-task CAD modeling and benchmarking
+      what_it_solves: Integrating text, image, sketch, and point-cloud inputs with
+        multiple CAD tasks in shared benchmarks or models.
+      what_remains_open: Whether universal models retain specialized accuracy under
+        distribution shift when metric rankings change.
+    - line: Engineering intent and agentic interaction evaluation
+      what_it_solves: Moving beyond executability and geometric fidelity to clarify
+        specifications and assess manufacturability, functionality, and assemblability.
+      what_remains_open: Reliability of judge-based metrics, interaction overhead,
+        and missing reproducibility or limitation evidence.
     consensus:
-    - Current CAD generation work treats the output as executable parametric programs
-      or construction sequences rather than raw geometry.
-    - Evaluation increasingly combines executability, geometric fidelity or invalidity,
-      and design-intent or engineering criteria; model ranking can change across metrics.
-    - 'Structured decomposition and grounding are shared mechanisms: hierarchical
-      trajectories, primitive grounding, stepwise operation fitting, and prompt clarification.'
-    - Benchmarks reveal a common failure cascade from executable code to valid geometry
-      to engineering-ready design.
+    - CAD generation and reconstruction are formulated around executable parametric
+      construction sequences, making outputs editable and machine-checkable.
+    - Recent work adds explicit grounding or verification steps to align high-level
+      language, image, or geometry inputs with primitive operations and parameters.
+    - Evaluation is expanding from executability and geometric fidelity toward task-wide
+      and design-intent criteria such as manufacturing and assembly readiness.
     disagreements:
-    - 'Representation and supervision differ: some systems fine-tune LLMs with ranking-based
-      structure/parameter grounding or reinforcement, while others use IoU-driven
-      geometric optimization or stepwise geometry comparison.'
-    - 'Interaction mode differs: direct generation from a given prompt, image, or
-      mesh versus proactive clarification followed by separate coding agents.'
-    - 'Evaluation target differs: geometric reconstruction accuracy, program validity,
-      and compactness versus manufacturability, functionality, and assemblability.'
-    - 'Model breadth differs: one unified multimodal multi-task model versus specialized
-      mesh-to-CAD or text-to-CAD systems; specialized models can be more accurate
-      under idealized inputs but brittle under modality shift.'
+    - 'Input and supervision differ: some methods use natural-language specifications,
+      others use meshes, point clouds, or multimodal inputs; some rely on curated
+      text-program pairs while others use geometric feedback optimization.'
+    - 'Generation strategy differs: one-shot learned decoding, hierarchical structure
+      alignment, agentic clarification, and hybrid optimization or stepwise reverse
+      engineering make different assumptions about where errors should be corrected.'
+    - 'Evaluation targets differ across benchmarks: geometric fidelity, executable
+      validity, multi-task leaderboard performance, or engineering design intent;
+      model rankings shift across metrics.'
     open_questions:
-    - Which representation and objective choices transfer beyond the reported CAD
-      task families and datasets, given that many top-paper limitation fields are
-      empty?
-    - How can editability, manufacturability, and assemblability be preserved as evaluation
-      moves beyond geometric fidelity?
-    - When should interactive clarification be triggered, and what is the cost-effectiveness
-      boundary for reducing invalid CAD programs?
-    - How should evaluation reconcile disagreement among geometric, executability,
-      and engineering criteria to produce stable model comparisons?
+    - Can models trained on curated CAD datasets maintain high fidelity under geometric
+      complexity, real-world modality shift, and ambiguous or underspecified prompts?
+    - Does the failure cascade from executable code to valid geometry to engineering-ready
+      design require better representations, stronger grounding, or more reliable
+      evaluation protocols?
+    - How much of reported gain is attributable to the proposed method versus dataset
+      curation, agentic or planner scaffolding, judge design, or metric selection,
+      given absent limitation and ablation evidence?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 面向文本、图像、草图或点云的多模态CAD程序生成
-      解决的问题: 将异构输入转换为可执行参数化CAD程序或构建序列，利用大语言/多模态模型与结构化接地。
-      尚未覆盖: 模态偏移和复杂B-Rep拓扑下的鲁棒性；提升来自生成器、接地策略还是任务数据的区分。
-    - 路线: 面向几何的CAD逆向工程与重建
-      解决的问题: 通过混合优化、逐步拟合或中间几何比较，从网格或渲染几何恢复可编辑参数化CAD操作。
-      尚未覆盖: 几何复杂度和操作集增大时程序是否仍有效可编辑；复杂形状的标准化证据不完整。
-    - 路线: CAD评估基准与比较协议
-      解决的问题: 在数据集、输入模态和指标上统一评估CAD程序生成及下游工程标准。
-      尚未覆盖: 不同指标下排名可能变化，失败阶段归因和局限性分析常缺失。
-    - 路线: 交互式与智能体式文本到CAD流水线
-      解决的问题: 在合成代码前通过澄清解决模糊规格，减少无效或错配的CAD输出。
-      尚未覆盖: 最佳交互成本、模糊类型覆盖，以及超出精选文本到CadQuery训练数据的泛化。
+    - 路线: 文本驱动的参数化CAD程序生成
+      解决的问题: 将自然语言设计意图转化为可执行CAD脚本和接地B-Rep基元。
+      尚未覆盖: 复杂装配与制造约束、模糊提示，以及超出精选文本-CAD数据的泛化。
+    - 路线: 几何到CAD逆向工程
+      解决的问题: 通过增量优化或逐步比较，从网格或点云恢复可编辑参数化操作序列。
+      尚未覆盖: 几何复杂度、模态转换、重建误差累积和更广操作覆盖。
+    - 路线: 统一多模态多任务CAD建模与基准测试
+      解决的问题: 在共享基准或模型中整合文本、图像、草图和点云输入与多个CAD任务。
+      尚未覆盖: 当指标排名变化或分布迁移时，通用模型能否保持专用模型精度。
+    - 路线: 工程意图与主动交互评测
+      解决的问题: 超越可执行性和几何保真度，澄清规格并评估可制造性、功能性和可装配性。
+      尚未覆盖: 评委类指标的可靠性、交互开销，以及可复现性或局限性证据缺失。
     共识:
-    - 当前CAD生成工作将输出视为可执行参数化程序或构建序列，而非原始几何。
-    - 评估越来越多地结合可执行性、几何保真度或无效性，以及设计意图或工程标准；模型排名可能随指标变化。
-    - 结构化分解和接地是共性机制：层次化轨迹、基元接地、逐步操作拟合和提示澄清。
-    - 基准揭示了从可执行代码到有效几何再到工程就绪设计的失败级联。
+    - CAD生成与重建普遍围绕可执行参数化构建序列展开，使输出可编辑且可机器校验。
+    - 近期方法增加显式接地或验证步骤，将高层文本、图像或几何输入与基元操作和参数对齐。
+    - 评测正从可执行性和几何保真度扩展到任务级及设计意图标准，例如可制造性和可装配性。
     分歧:
-    - 表示和监督不同：部分系统通过基于排序的结构/参数接地或强化学习微调LLM，另一些使用IoU驱动的几何优化或逐步几何比较。
-    - 交互模式不同：从给定提示、图像或网格直接生成，与先主动澄清再由编码智能体生成不同。
-    - 评估目标不同：几何重建精度、程序有效性和紧凑性，与可制造性、功能性和可装配性不同。
-    - 模型宽度不同：统一多模态多任务模型与专用网格到CAD或文本到CAD系统不同；专用模型在理想输入下更准，但在模态偏移下更脆弱。
+    - 输入与监督不同：部分方法使用自然语言规格，部分使用网格、点云或多模态输入；部分依赖文本-程序对，部分依赖几何反馈优化。
+    - 生成策略不同：一次性学习解码、层次结构对齐、主动澄清和混合优化或逐步逆向工程对错误纠正位置作出不同假设。
+    - 评测目标不同：几何保真度、可执行有效性、多任务排行榜表现或工程设计意图；模型排名会随指标变化。
     开放问题:
-    - 在许多顶端论文局限性字段为空的情况下，哪些表示和目标选择能迁移到已报告任务族和数据集之外？
-    - 当评估超越几何保真度时，如何保持可编辑性、可制造性和可装配性？
-    - 何时应触发交互式澄清，降低无效CAD程序的成本效益边界在哪里？
-    - 如何调和几何、可执行性和工程标准之间的评估不一致，以获得稳定的模型比较？
+    - 经精选CAD数据集训练的模型能否在几何复杂度、真实模态转换和模糊提示下保持高保真度？
+    - 从可执行代码到有效几何再到可工程化设计的失败级联，需要更好表示、更强接地还是更可靠评测协议来解决？
+    - 在缺少局限性和消融证据的情况下，报告增益中有多少来自方法本身，而非数据筛选、智能体或规划器脚手架、评判器设计或指标选择？
   synthesis_status: llm
   generation_notes: []
 - id: benchmark
@@ -186,7 +174,7 @@ topics:
   description: CAD datasets, evaluation tasks, geometric validity metrics, or design
     benchmarks.
   description_zh: ''
-  paper_count: 262
+  paper_count: 263
   top_tags:
   - CV
   - AI
@@ -200,10 +188,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 46.1
-    recency: 81.0
+    methodology_quality: 46.2
+    recency: 81.1
     reproducibility: 38.9
-    topical_relevance: 28.4
+    topical_relevance: 28.3
   top_papers:
   - id: cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026
     title: 'CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation'
@@ -250,113 +238,99 @@ topics:
     score: 67.4
     url: https://arxiv.org/abs/2602.03045v2
   related_work_outline:
-  - 'Mainstream direction: unified multimodal and multi-metric CAD benchmarking is
-    the dominant direction, with CADBench, MUSE, and UniCAD consolidating multiple
-    data families and evaluating code, geometry, and design intent.'
-  - 'Shared research pattern: papers couple a benchmark or dataset with a generative
-    or reverse-engineering model, use standardized geometric and validity metrics,
-    and report comparisons on DeepCAD, Fusion 360, ABC, MCB, or new splits.'
-  - 'Key differences: some target text-to-CAD from ambiguous prompts, others mesh/point/image
-    reverse engineering; evaluation ranges from geometric fidelity to engineering-grade
-    manufacturability and interactive clarification.'
-  - 'Trend evolution: available evidence is heavily 2026 frontier; trend moves from
-    single-dataset geometry scores toward multi-stage stress-testing, VLM-judged design
-    intent, and robustness to ambiguity or modality shift.'
-  - 'Open questions: how stable are rankings across metrics and modalities, how well
-    proxy metrics align with downstream design decisions, and whether reproducibility
-    gaps hide failure boundaries.'
+  - 'Mainstream direction: Unified multimodal CAD benchmarks for evaluating text,
+    image, mesh, and point-cloud inputs to parametric CAD program generation and reverse
+    engineering.'
+  - 'Shared research pattern: Shared datasets and multi-metric protocols combine geometric
+    fidelity, executability/validity, and design-intent evaluation with stratification
+    by complexity and modality.'
+  - 'Key differences: Some evaluations target idealized geometric reconstruction metrics,
+    while others target manufacturability, functionality, and assemblability; some
+    use direct generation, others use proactive clarification.'
+  - 'Trend evolution: The high-relevance evidence is concentrated in 2026, showing
+    a frontier shift toward unified, multi-task, engineering-oriented, and interactive
+    CAD evaluation.'
+  - 'Open questions: Whether model rankings are stable across modalities, metrics,
+    and geometric complexity; whether VLM judges align with human engineering judgment;
+    whether benchmarks cover real manufacturing and assembly settings.'
   related_work_outline_zh:
-  - 主流方向：以CADBench、MUSE、UniCAD为代表，构建统一多模态、多指标CAD基准，聚合多个数据族并评估代码、几何和设计意图。
-  - 研究共性：论文常将基准或数据集与生成/重建模型耦合，采用标准化几何与有效性指标，并在DeepCAD、Fusion 360、ABC、MCB或新划分上报告对比。
-  - 关键差异：有的面向模糊文本到CAD生成，有的面向网格/点云/图像逆向工程；评估从几何保真度到工程级可制造性与交互式澄清不等。
-  - 趋势演进：证据集中于2026年前沿，趋势从单一数据集几何评分走向多阶段压力测试、VLM判定设计意图和鲁棒性。
-  - 开放问题：排名在指标和模态间是否稳定，代理指标与下游设计决策是否对齐，以及可复现缺口是否掩盖失败边界。
+  - 主流方向：构建统一多模态CAD基准，用于评估文本、图像、网格、点云到参数化CAD程序生成与逆向工程。
+  - 研究共性：以共享数据集和多指标协议同时评估几何保真度、有效性、可执行性及设计意图，并进行分层比较。
+  - 关键差异：部分工作偏重几何重建指标，部分偏重可制造性、功能性、可装配性；交互上前者直接生成，后者主动澄清。
+  - 趋势演进：现有高相关证据集中在2026年，显示从前沿模型评估转向统一、多任务、工程导向和智能体交互式CAD评测。
+  - 开放问题：模型排名跨模态和指标是否稳定，VLM评判与人工工程判断是否一致，基准是否覆盖真实制造与装配场景。
   literature_review:
     line_of_work_matrix:
-    - line: Benchmark task and dataset design
-      what_it_solves: Creates shared multimodal CAD tasks and curated or aggregated
-        data so generation and reverse-engineering claims can be compared under controlled
-        geometric complexity and object diversity.
-      what_remains_open: Whether the task distribution covers realistic engineering
-        workflows, assembly constraints, and long-tail geometry; most visible papers
-        omit explicit limitation statements and clear dataset or code release evidence.
-    - line: Metric and stress-test design
-      what_it_solves: Moves beyond aggregate scores by combining geometric fidelity,
-        executability, program compactness, validity ratio, and design-intent rubrics
-        to expose failure cascades.
-      what_remains_open: Alignment between proxy metrics and downstream design or
-        manufacturing decisions is not established; VLM-judge reliability and ranking
-        stability across metrics remain unresolved.
-    - line: Comparable baselines and reporting
-      what_it_solves: Provides common model baselines and benchmark splits so specialized
-        and generalist models can be audited across multiple CAD tasks.
-      what_remains_open: Conclusions may not be stable across implementations, compute
-        budgets, or dataset versions; several high-ranking papers have no visible
-        code, dataset, or limitation signals.
-    - line: Unified multi-task and multimodal evaluation
-      what_it_solves: Tests single frameworks across text, image, sketch, and point
-        cloud inputs for reconstruction, generation, and question-answering tasks
-        in one evaluation suite.
-      what_remains_open: Multi-task unification may trade depth on individual engineering
-        criteria; evidence of cross-task interference and coverage of fine-grained
-        design requirements is sparse.
+    - line: Unified CAD benchmark and task design
+      what_it_solves: Makes CAD program generation, reconstruction, and question answering
+        comparable across text, image, sketch, mesh, and point-cloud inputs through
+        shared datasets and task suites.
+      what_remains_open: Coverage of complex editable assemblies, engineering-ready
+        designs, and distribution shifts beyond idealized or curated inputs.
+    - line: Geometric and design-intent metric protocols
+      what_it_solves: Probes executability, geometric fidelity, validity, program
+        compactness, manufacturability, functionality, and assemblability beyond aggregate
+        scores.
+      what_remains_open: Alignment between proxy metrics, VLM rubric judgments, and
+        human engineering or downstream manufacturing decisions.
+    - line: Multi-stage and agent-based evaluation
+      what_it_solves: Separates code check, geometry check, design-intent alignment,
+        and clarification interaction to isolate failure cascades and ambiguity.
+      what_remains_open: Clarification interaction overhead and robustness benefits
+        have not been connected to benchmark-wide ranking stability or practical deployment.
+    - line: Comparable baselines and reporting artifacts
+      what_it_solves: Supports auditability through task-specific and multi-task baseline
+        comparisons, datasets, code, and artifact signals.
+      what_remains_open: Several evidence records lack limitation sections or open
+        identifiers; stability across implementations, compute budgets, and metric
+        choices remains underspecified.
     consensus:
     - CAD evaluation increasingly combines code executability, geometric validity,
-      and design-intent checks rather than relying on a single geometric score.
-    - Benchmarks aggregate multiple input modalities and dataset families to test
-      generalization beyond idealized single-source settings.
-    - A recurring finding is a failure cascade from executable code to valid geometry
-      to engineering-ready design.
-    - Specialized CAD reconstruction can outperform generalist code-generating models
-      on idealized geometry but is sensitive to modality and complexity shifts.
+      and design-intent alignment rather than relying on a single reconstruction score.
+    - Multimodal inputs and multi-task unification are treated as necessary for comparing
+      specialized CAD models with general LLM/VLM systems.
+    - Reported results often depend on dataset family, input modality, and geometric
+      complexity, requiring stratified or multi-metric reporting.
     disagreements:
-    - 'Evaluation focus differs: some work prioritizes geometric fidelity and program
-      validity, others target manufacturability, functionality, and assemblability,
-      and others target robustness to ambiguous prompts.'
-    - 'Interaction mode differs: one body assumes one-shot generation, while another
-      introduces proactive clarification before code synthesis.'
-    - 'Representation and input scope differ: mesh/point-cloud reverse engineering,
-      text/image-to-CAD generation, and multi-task unification coexist.'
-    - 'Judging differs: deterministic geometric and code checks are used in some protocols,
-      while VLM-judged rubrics are used for design-intent evaluation.'
+    - 'Evaluation targets differ: idealized geometric reconstruction metrics versus
+      manufacturability, functionality, assemblability, and engineering readiness.'
+    - 'Interaction mode differs: direct generation versus proactive clarification
+      and agentic specification before program synthesis.'
+    - 'Judgment mechanism differs: deterministic geometric checks versus VLM rubric
+      judges with human validation.'
     open_questions:
-    - Do current metrics predict whether a generated CAD model is actually usable
-      for downstream engineering edits, manufacturing, or assembly?
-    - Are model rankings stable when metric weights, input modality, and geometric
-      complexity change?
-    - How should VLM-based design-intent judgments be calibrated and validated against
-      human expert evaluations at scale?
-    - What failure boundaries remain hidden by missing code, datasets, and limitations
-      in several frontier papers?
+    - How stable are model rankings across geometric complexity, modality shift, and
+      metric choices in unified CAD benchmarks?
+    - What verification evidence connects VLM-based design-intent scores to reliable
+      human engineering judgment?
+    - Do current CAD benchmark distributions cover the manufacturing and assembly
+      settings where CAD generation is expected to be useful?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 基准任务与数据集设计
-      解决的问题: 构建共享多模态CAD任务和数据集，使生成与逆向工程主张在受控几何复杂度和对象多样性下可比较。
-      尚未覆盖: 任务分布是否覆盖真实工程流程、装配约束和长尾几何；多数可见论文未提供显式局限说明及数据或代码发布证据。
-    - 路线: 指标与压力测试设计
-      解决的问题: 在总分之外组合几何保真度、可执行性、程序紧凑性、无效比例和设计意图评分，暴露失败级联。
-      尚未覆盖: 代理指标与下游设计或制造决策的一致性尚未建立；VLM评判可靠性和指标间排名稳定性仍未解决。
-    - 路线: 可比基线与报告规范
-      解决的问题: 提供公共模型基线和基准划分，使专用与通用模型在多个CAD任务上可审计。
-      尚未覆盖: 结论是否在实现、算力预算和数据集版本变化下稳定；若干高排名论文缺少可见的代码、数据集或局限说明。
-    - 路线: 多模态多任务统一评测
-      解决的问题: 在文本、图像、草图和点云输入上测试单一框架执行重建、生成和问答任务。
-      尚未覆盖: 统一多任务可能牺牲单项工程标准；跨任务干扰和细粒度设计需求覆盖证据仍然不足。
+    - 路线: 统一CAD基准与任务设计
+      解决的问题: 通过共享数据集和任务套件，使文本、图像、草图、网格、点云等输入下的CAD程序生成、重建和问答可比较。
+      尚未覆盖: 复杂可编辑装配体、工程就绪设计以及超出理想化或精选输入的分布偏移覆盖仍不明确。
+    - 路线: 几何与设计意图的指标协议
+      解决的问题: 在总分之外检验可执行性、几何保真度、有效性、程序紧凑性、可制造性、功能性和可装配性。
+      尚未覆盖: 代理指标、VLM评分标准与人工工程或下游制造决策之间的一致性尚未验证。
+    - 路线: 多阶段与交互式评估
+      解决的问题: 通过代码检查、几何检查、设计意图对齐和澄清交互，分离失败级联和模糊规格问题。
+      尚未覆盖: 澄清带来的交互开销与鲁棒性收益尚未与跨基准排名稳定性或实际部署关联。
+    - 路线: 可比基线与报告工件
+      解决的问题: 通过任务特定与多任务基线对比、数据集、代码和工件信号支持结果审计。
+      尚未覆盖: 多条证据缺少局限性说明或开放标识符；跨实现、算力预算和指标选择的结果稳定性仍不足。
     共识:
-    - CAD评估愈发同时结合代码可执行性、几何有效性和设计意图检查，而非依赖单一几何分数。
-    - 基准通过聚合多种输入模态与数据族来测试泛化能力，减少理想化单一来源偏差。
-    - 反复出现从可执行代码到有效几何再到工程就绪设计的失败级联。
-    - 专用CAD重建在理想几何上可能优于通用代码生成模型，但对模态和复杂度变化敏感。
+    - CAD评估越来越多地同时考虑代码可执行性、几何有效性和设计意图对齐，而不是只依赖单一重建分数。
+    - 多模态输入和多任务统一被视为比较专用CAD模型与通用LLM/VLM系统的必要条件。
+    - 报告结果常随数据集家族、输入模态和几何复杂度变化，需要分层或多指标报告。
     分歧:
-    - 评测重点不同：部分工作关注几何保真度与程序有效性，部分关注可制造性、功能性和可装配性，还有部分关注歧义提示鲁棒性。
-    - 交互模式不同：一些研究假设一次性生成，另一些引入生成前主动澄清。
-    - 表示与输入范围不同：网格/点云逆向工程、文本/图像到CAD生成、多任务统一路径并存。
-    - 判定方式不同：部分协议使用确定性几何/代码检查，部分采用VLM评分标准评判设计意图。
+    - 评估目标不同：理想化几何重建指标与可制造性、功能性、可装配性、工程就绪度之间存在差异。
+    - 交互模式不同：直接生成与生成前主动澄清、智能体规格构建之间存在差异。
+    - 判断机制不同：确定性几何检查与经人工验证的VLM评分标准之间存在差异。
     开放问题:
-    - 当前指标能否预测生成CAD模型在下游工程编辑、制造或装配中的实际可用性？
-    - 当指标权重、输入模态和几何复杂度变化时，模型排名是否保持稳定？
-    - 基于VLM的设计意图判定如何在大规模人工专家评估下校准和验证？
-    - 前沿论文缺失的代码、数据和局限说明可能掩盖哪些失败边界？
+    - 在不同几何复杂度、模态转换和指标选择下，统一CAD基准中的模型排名有多稳定？
+    - 哪些验证证据能把基于VLM的设计意图评分与可靠的人工工程判断联系起来？
+    - 当前CAD基准分布是否覆盖了CAD生成预期有用的制造与装配场景？
   synthesis_status: llm
   generation_notes: []
 - id: system
@@ -365,7 +339,7 @@ topics:
   description: Runnable CAD systems, toolkits, agents, pipelines, plugins, or design
     platforms.
   description_zh: ''
-  paper_count: 211
+  paper_count: 212
   top_tags:
   - CV
   - AI
@@ -379,10 +353,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 42.1
-    recency: 79.9
-    reproducibility: 39.7
-    topical_relevance: 26.8
+    methodology_quality: 42.2
+    recency: 80.0
+    reproducibility: 39.6
+    topical_relevance: 26.7
   top_papers:
   - id: cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026
     title: 'CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation'
@@ -429,106 +403,101 @@ topics:
     score: 67.4
     url: https://arxiv.org/abs/2602.03045v2
   related_work_outline:
-  - 'Mainstream direction: The current top evidence centers on end-to-end CAD program
-    generation and unified multimodal benchmarks, producing executable parametric
-    CAD programs from text, image, mesh, sketch, or point-cloud inputs.'
-  - 'Shared research pattern: Systems couple programmatic CAD generation with staged
-    verification using code execution, geometric metrics such as Chamfer distance
-    or IoU, invalid ratios, and design-intent checks.'
-  - 'Key differences: Work differs in input modality, generation mechanism, evaluation
-    target, and interaction mode, spanning LLM/VLM script generation, hybrid optimization,
-    stepwise reverse engineering, and proactive clarification.'
-  - 'Trend evolution: Available top-ranked evidence is concentrated in 2026, so the
-    visible trend is within the current frontier: from single-task reconstruction
-    toward unified multimodal, multi-task CAD systems and stronger engineering-readiness
-    evaluation.'
-  - 'Open questions: Deployment across CAD kernels, latency and user cost of interactive
-    agents, VLM judge validity, out-of-distribution robustness, and independent reproduction
-    remain evidence gaps.'
+  - 'Mainstream direction: the current frontier is multimodal and language-driven
+    generation of parametric CAD programs, with systems producing executable scripts
+    and accepting text, image, mesh, sketch, and point-cloud inputs.'
+  - 'Shared research pattern: methods decompose CAD construction into hierarchical
+    or stepwise trajectories and use structure alignment, parameter grounding, or
+    geometric feedback to improve executability, structural consistency, and parameter
+    accuracy.'
+  - 'Key differences: unified multimodal models pursue end-to-end multi-task coverage,
+    specialized reconstruction methods emphasize geometric optimization, and agentic
+    pipelines insert clarification before synthesis; evaluation ranges from geometric
+    fidelity to manufacturability and design intent.'
+  - 'Trend evolution: available top evidence is concentrated in 2026, so the observable
+    evolution is within the current frontier, with movement toward unified multimodal
+    evaluation, engineering-ready design-intent checks, and pre-generation clarification.'
+  - 'Open questions: reliability under deployment hardware and user-specific setting
+    changes, cross-environment reproduction, VLM-judge validation, and missing limitation
+    or artifact details remain verification gaps.'
   related_work_outline_zh:
-  - 主流方向：当前高排名证据集中于端到端CAD程序生成和统一多模态基准，从文本、图像、网格、草图或点云输入生成可执行参数化CAD程序。
-  - 研究共性：系统常将程序化CAD生成与分阶段验证结合，使用代码执行、Chamfer距离或IoU、无效比例以及设计意图检查作为质量信号。
-  - 关键差异：工作在输入模态、生成机制、评测目标和交互模式上不同，涵盖LLM/VLM脚本生成、混合优化、逐步逆向工程和主动澄清。
-  - 趋势演进：可用高排名证据集中在2026年，可见趋势限于当前前沿：从单任务重建转向统一多模态多任务CAD系统和更强的工程化评测。
-  - 开放问题：跨CAD内核部署、交互式智能体的延迟与用户成本、VLM评判器有效性、分布外鲁棒性和独立复现仍是证据缺口。
+  - 主流方向：当前前沿集中在多模态和语言驱动的参数化CAD程序生成，系统输出可执行脚本并处理文本、图像、网格、草图、点云等输入。
+  - 研究共性：将CAD构建过程分解为层次化或逐步轨迹，使用结构对齐、参数接地或几何反馈来提升可执行性、结构一致性和参数精度。
+  - 关键差异：统一多模态模型追求端到端覆盖多任务，专用重建方法强调几何优化，智能体方法则在生成前加入澄清交互；评测从几何保真度扩展到可制造性与设计意图。
+  - 趋势演进：现有高证据文献集中在2026年，趋势仍属当前前沿：多模态统一评测、工程就绪设计意图校验以及生成前主动澄清正在形成。
+  - 开放问题：系统在部署硬件和用户设置变化下的可靠性、跨环境独立复现、VLM评判器验证以及缺失的局限性与工件信息仍是证据缺口。
   literature_review:
     line_of_work_matrix:
-    - line: Runnable end-to-end CAD generation pipelines
-      what_it_solves: Turns text, image, mesh, sketch, or point-cloud inputs into
-        executable parametric CAD programs through LLM/VLM generation, hybrid optimization,
-        or stepwise reverse engineering.
-      what_remains_open: Reliability under external deployment, different CAD kernels,
-        hardware changes, and user-defined engineering constraints is not yet demonstrated
-        in the evidence packet.
-    - line: Interactive and stepwise CAD serving/agent systems
-      what_it_solves: Reduces specification ambiguity and improves geometric validity
-        through proactive clarification or intermediate geometry comparison during
-        construction.
-      what_remains_open: Latency, closed-loop interaction cost, and trade-offs between
-        speed, fidelity, and controllability are not characterized in the packet.
-    - line: Reproducible CAD benchmark and evaluation artifacts
-      what_it_solves: Provides standardized datasets, input modalities, metrics, and
-        staged evaluation protocols for comparing CAD generation systems.
-      what_remains_open: Independent reproduction across teams and infrastructure
-        remains under-supported; visible code, dataset, and limitation evidence is
-        uneven in the packet.
+    - line: Unified multimodal CAD systems
+      what_it_solves: Handle heterogeneous CAD tasks such as point-to-CAD reconstruction,
+        text/image-to-CAD generation, and CAD question answering in one framework.
+      what_remains_open: Robustness under modality shift, deployment changes, and
+        user-specific settings remains unresolved.
+    - line: Hierarchical and grounded text-to-CAD pipelines
+      what_it_solves: Improve structural consistency and parameter accuracy by aligning
+        construction-tree trajectories and grounding natural-language selections to
+        geometric primitives.
+      what_remains_open: Handling ambiguous real-world specifications and independent
+        reproduction across teams and datasets remains open.
+    - line: Optimization-based mesh/image-to-CAD reconstruction
+      what_it_solves: Recover editable parametric CAD sequences by incrementally fitting
+        operations with geometric feedback.
+      what_remains_open: Scaling to complex designs and preserving reliability across
+        infrastructure and hardware changes remain open.
+    - line: Evaluation suites for CAD program generation
+      what_it_solves: Compare executability, geometric fidelity, program compactness,
+        manufacturability, functionality, and assemblability.
+      what_remains_open: Validating VLM judges at scale, metric consistency, and artifact
+        availability remain verification gaps.
     consensus:
-    - Executable parametric CAD program generation is treated as the central task,
-      with code executability and geometric fidelity as common quality signals.
-    - 'Staged evaluation is emerging: code check, geometric check, and design-intent
-      or engineering-readiness checks expose a failure cascade toward usable CAD models.'
-    - Multiple input modalities such as text, images, meshes, sketches, and point
-      clouds are being unified into common CAD pipelines or benchmarks.
-    - Feedback loops, whether through intermediate geometry comparison or proactive
-      user clarification, improve robustness, validity, or design alignment.
+    - Across the evidence, systems generate parametric CAD programs as executable
+      scripts rather than only meshes, making editability and validity core goals.
+    - Methods agree that decomposing CAD construction into hierarchical or stepwise
+      trajectories improves structural consistency and parameter accuracy.
+    - Multi-stage evaluation separating code executability, geometric fidelity, and
+      design-intent alignment is becoming a shared practice.
     disagreements:
-    - 'Evaluation target differs: some work optimizes geometric fidelity and invalid
-      ratio, while other work targets functionality, manufacturability, and assemblability.'
-    - 'Generation mechanism differs: LLM/VLM script generation, hybrid program optimization,
-      stepwise reverse engineering, and agentic clarification rely on different control
-      and supervision signals.'
-    - Input and interaction assumptions differ across text-only specification, image/mesh/point-cloud
-      reconstruction, multimodal question answering, and interactive clarification.
-    - Benchmark evidence shows model rankings change across metrics, suggesting geometric
-      fidelity objectives and engineering-readiness criteria are not fully aligned.
+    - 'Representation and input differ: some systems use unified multimodal end-to-end
+      models, while others keep specialized optimization pipelines for mesh or image
+      inputs.'
+    - 'Interaction mode differs: some systems synthesize directly from a prompt, while
+      agentic pipelines add clarification turns before code generation.'
+    - 'Evaluation targets differ: some focus on geometric reconstruction and executability,
+      while others emphasize manufacturability, assemblability, and robustness to
+      ambiguous prompts.'
     open_questions:
-    - How do these systems behave on unseen CAD kernels, script dialects, hardware
-      environments, or user-specific engineering constraints?
-    - What latency, cost, and user burden do proactive clarification and stepwise
-      reverse engineering introduce in interactive design?
-    - Can VLM-based judges approximate human design-intent verification outside curated
-      benchmark settings?
-    - How do current methods handle noisy, partial, or out-of-distribution inputs
-      beyond idealized multimodal benchmarks?
-    - What independent reproduction results exist beyond visible code, dataset, and
-      repository signals in the packet?
+    - How well do current text-to-CAD and reconstruction systems retain validity and
+      performance under hardware changes, unseen user settings, and modality shifts?
+    - What verification gaps arise from missing limitation details and uneven code
+      or dataset artifact availability across the evidence?
+    - Can VLM judges and unified benchmarks be independently validated for engineering-ready
+      design intent without overfitting to specific rubrics or datasets?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 可运行的端到端CAD生成流水线
-      解决的问题: 将文本、图像、网格、草图或点云输入转化为可执行参数化CAD程序，覆盖LLM/VLM生成、混合优化或逐步逆向工程。
-      尚未覆盖: 在外部部署、不同CAD内核、硬件变化和用户定义的工程约束下是否可靠，仍缺乏证据。
-    - 路线: 交互式与逐步式CAD服务/智能体系统
-      解决的问题: 通过主动澄清或构建过程中的中间几何比较，减少规格歧义并提高几何有效性。
-      尚未覆盖: 延迟、闭环交互成本以及速度、保真度和可控性之间的权衡，在证据包中未被刻画。
-    - 路线: 可复现的CAD基准与评测工件
-      解决的问题: 提供标准化数据集、输入模态、指标和分阶段评测协议，以比较不同CAD生成系统。
-      尚未覆盖: 跨团队和基础设施的独立复现仍缺乏；证据包中可见的代码、数据集和局限性说明不均衡。
+    - 路线: 统一多模态CAD系统
+      解决的问题: 在单一框架内完成点云到CAD重建、文本/图像到CAD生成和CAD问答等异构任务。
+      尚未覆盖: 模态切换鲁棒性、部署环境变化和用户特定设置下的稳定性仍不明确。
+    - 路线: 层次化与接地式文本到CAD流水线
+      解决的问题: 通过构建树轨迹对齐和将自然语言选择接地到几何基元，提升结构一致性与参数精度。
+      尚未覆盖: 真实世界模糊规格处理以及跨团队、跨数据集的独立复现仍未解决。
+    - 路线: 基于优化的网格/图像到CAD重建
+      解决的问题: 利用几何反馈逐步拟合操作，恢复可编辑的参数化CAD序列。
+      尚未覆盖: 在复杂设计上的扩展性以及基础设施和硬件变化下的可靠性仍待验证。
+    - 路线: CAD程序生成评测套件
+      解决的问题: 比较可执行性、几何保真度、程序紧凑性、可制造性、功能性和可装配性等。
+      尚未覆盖: VLM评判器在大规模场景下的可靠性、指标一致性和工件可获取性仍是验证缺口。
     共识:
-    - 可执行参数化CAD程序生成是核心任务，代码可执行性和几何保真度是共同的质量信号。
-    - 分阶段评测正在形成：代码检查、几何检查和设计意图或工程就绪检查能暴露从生成到可用CAD模型的失败级联。
-    - 文本、图像、网格、草图和点云等多模态输入正在汇聚到统一的CAD流水线或基准中。
-    - 通过中间几何比较或主动用户澄清形成的反馈回路，能提升鲁棒性、有效性与设计对齐。
+    - 证据中的系统普遍以可执行参数化CAD程序而非仅网格为输出目标，将可编辑性和有效性作为核心目标。
+    - 方法普遍认为将CAD构建过程分解为层次化或逐步轨迹有助于提升结构一致性和参数精度。
+    - 区分代码可执行性、几何保真度和设计意图对齐的多阶段评测正在成为共同实践。
     分歧:
-    - 评测目标不同：有的工作关注几何保真度和无效比例，有的工作关注功能性、可制造性和可装配性。
-    - 生成机制不同：LLM/VLM脚本生成、混合程序优化、逐步逆向工程和主动澄清依赖不同的控制与监督信号。
-    - 输入与交互假设不同：文本规格、图像/网格/点云重建、多模态问答和交互式澄清对用户输入设定不同假设。
-    - 基准证据显示模型排名随指标变化，说明几何保真目标与工程就绪标准并不完全一致。
+    - 表示与输入不同：一些系统采用统一多模态端到端模型，另一些保留针对网格或图像输入的专用优化流程。
+    - 交互模式不同：一些系统从提示直接合成结果，另一些智能体流水线在生成代码前增加澄清轮次。
+    - 评测目标不同：一些关注几何重建和可执行性，另一些强调可制造性、可装配性和对模糊提示的鲁棒性。
     开放问题:
-    - 这些系统在未见过的CAD内核、脚本方言、硬件环境或用户特定工程约束下表现如何？
-    - 主动澄清和逐步逆向工程在交互式设计中引入多少延迟、成本和用户负担？
-    - VLM评判器能否在受控基准之外替代或逼近人类设计意图验证？
-    - 当前方法如何处理超出理想化多模态基准的噪声、局部或分布外输入？
-    - 在证据包的可见代码、数据集和仓库信号之外，有哪些独立复现结果？
+    - 当前文本到CAD和重建系统在硬件变化、不可见用户设置和模态转换下能否保持有效性和性能仍缺少证据。
+    - 局限性描述和代码/数据集工件获取不均会带来哪些验证缺口仍不明确。
+    - VLM评判器与统一基准能否在不依赖特定评分标准或数据集的条件下被独立验证其工程就绪设计意图仍待确认。
   synthesis_status: llm
   generation_notes: []
 - id: theory
@@ -537,7 +506,7 @@ topics:
   description: Geometric modeling theory, representation analysis, constraints, or
     formal design reasoning.
   description_zh: ''
-  paper_count: 146
+  paper_count: 147
   top_tags:
   - CV
   - AI
@@ -552,9 +521,9 @@ topics:
     citation_velocity: 0.0
     graph_prestige: 0.0
     methodology_quality: 54.4
-    recency: 83.1
+    recency: 83.2
     reproducibility: 37.8
-    topical_relevance: 31.9
+    topical_relevance: 31.8
   top_papers:
   - id: cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026
     title: 'CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation'
@@ -602,108 +571,97 @@ topics:
     score: 66.0
     url: https://arxiv.org/abs/2605.10865v2
   related_work_outline:
-  - 'Mainstream direction: The bounded evidence centers on AI-assisted programmatic
-    CAD and text-to-CAD generation, with benchmark-driven evaluation of geometric
-    fidelity, executability, and design intent; formal geometric representation and
-    constraint grounding appear mainly as engineering mechanisms rather than standalone
-    theory.'
-  - 'Shared research pattern: Papers cast CAD modeling as generation of executable
-    programs or editable B-Rep/parametric sequences, and evaluate by combining code
-    execution, geometric error/fidelity, and validity; B-Rep or parametric representations
-    are used to preserve editability.'
-  - 'Key differences: Work differs in evaluation target, including geometry/code metrics
-    versus manufacturability, functionality, assemblability, and industrial part-family
-    generalization; in representation/supervision, including CadQuery scripts, construction-tree
-    grounding, B-Rep primitives, or differentiable Bézier patches with point, text,
-    image, or 3D supervision; and in interaction mode, including one-shot generation
-    versus proactive clarification.'
-  - 'Trend evolution: Ranked evidence is concentrated in 2026, so the visible trend
-    is within the current frontier: from single-modal or idealized CAD generation
-    toward multimodal, editable B-Rep text-to-CAD on real/industrial parts, with agentic
-    clarification and engineering-grade benchmarks.'
-  - 'Open questions: How well do rankings and failure modes transfer across modalities,
-    geometry complexity, and unseen part families; which representation and grounding
-    choices best preserve fine design intent; what formal constraints explain the
-    executable-code-to-valid-geometry-to-engineering-ready failure cascade; and how
-    to close code/data/limitation reproducibility gaps.'
+  - 'Mainstream direction: The current frontier centers on programmatic CAD generation
+    from text, images, or 3D data, with benchmark construction and executable-program
+    evaluation dominating over standalone formal geometric theory.'
+  - 'Shared research pattern: Methods separate geometric or surface fidelity from
+    syntactic executability, and increasingly decompose CAD generation into structured,
+    grounded, or interactive reasoning stages.'
+  - 'Key differences: Representations include CadQuery scripts, hierarchical construction
+    trees, Bézier/B-Rep patches, and latent sequence models; evaluations target reconstruction
+    metrics, executability, or design-intent rubrics.'
+  - 'Trend evolution: The available evidence shows a recent shift from single-task
+    generation metrics toward multimodal, engineering-ready benchmarks and agentic
+    clarification or self-specification workflows.'
+  - 'Open questions: Generalization beyond seen part families and input-modality shifts,
+    alignment between evaluation metrics and usable CAD, and formal validation of
+    fidelity or guarantee assumptions remain unresolved.'
   related_work_outline_zh:
-  - 主流方向：以AI辅助程序化CAD与文本到CAD生成为主，围绕几何保真度、可执行性和设计意图进行基准化评测；形式化几何表示与约束接地多作为工程机制出现，独立理论证据较弱。
-  - 研究共性：将CAD建模表述为可执行程序或可编辑B-Rep/参数化序列的生成；评测普遍结合代码执行、几何误差/保真度和生成有效性；强调B-Rep/参数化表示以保留可编辑性。
-  - 关键差异：评测目标不同，几何/代码指标对比可制造性、功能性、可装配性与零件族泛化；表示与监督不同，CadQuery脚本、构建树对齐、B-Rep基元或可微分曲面，配合点级、文本、图像或3D监督；交互不同，一次性生成对比主动澄清。
-  - 趋势演进：高声量证据集中在2026年，可见趋势处于当前前沿：从单模态/理想化CAD生成转向多模态、可编辑B-Rep、真实工业零件族文本到CAD，并引入主动澄清智能体和工程级基准。
-  - 开放问题：模态与复杂度迁移、未见零件族泛化、指标排名一致性、表示与接地选择对制造性与装配性的影响、可执行代码到工程可用设计的失败级联的形式解释，以及代码/数据复现缺口。
+  - 主流方向：当前前沿集中在从文本、图像或三维输入进行程序化CAD生成，并侧重基准构建和可执行程序评测，而非独立的几何建模形式理论。
+  - 研究共性：方法普遍区分几何/表面保真度与语法可执行性，并越来越多地将CAD生成分解为结构化、接地或交互式推理阶段。
+  - 关键差异：表示方式涵盖CadQuery脚本、层次构建树、Bézier/B-Rep面片和潜在序列模型；评测目标涵盖重建指标、可执行性或设计意图评分。
+  - 趋势演进：现有证据显示前沿从单任务生成指标走向多模态、面向工程可用的基准，以及主动澄清或自我规格化的工作流。
+  - 开放问题：对未见零件族和输入模态变化的泛化、评测指标与可用CAD的一致性，以及保真度或保证性假设的形式验证仍未解决。
   literature_review:
     line_of_work_matrix:
-    - line: Unified CAD benchmarking and evaluation
-      what_it_solves: Provides shared samples, tasks, and metrics for comparing model-generated
-        CAD programs and editable B-Reps across modalities, geometric complexity,
-        and design criteria.
-      what_remains_open: Transfer of rankings and metrics across modality shift and
-        unseen part families remains uncertain; several artifacts show incomplete
-        code/data/repository signals, so reproducibility and generalization are not
-        yet verifiable.
-    - line: Text-conditioned CAD program synthesis
-      what_it_solves: Generates executable parametric CAD programs or construction
-        sequences from natural language via structure alignment, parameter grounding,
-        and targeted clarification when prompts are ambiguous.
-      what_remains_open: Fine-grained engineering constraints such as manufacturability,
-        functionality, and assemblability, and generalization to unseen industrial
-        part families, have only limited evidence.
-    - line: Representation-level generative CAD models
-      what_it_solves: Generates editable B-Rep or parametric CAD sequences from latent,
-        point-level, image, or multimodal supervision using state-space models or
-        differentiable parametric surfaces.
-      what_remains_open: Long-sequence validity under geometric complexity, scaling
-        with weak non-CAD supervision, and consistency of editability across modalities
-        remain open.
+    - line: Benchmark-driven evaluation for programmatic CAD
+      what_it_solves: Provides unified evaluation of code executability, geometric
+        fidelity, and design-intent alignment across multimodal inputs and part families.
+      what_remains_open: Metric consistency, downstream engineering validity, and
+        generalization to unseen part families remain verification gaps.
+    - line: Editable B-Rep and parametric-surface generative modeling
+      what_it_solves: Learns editable CAD from weak or point-level supervision while
+        reducing reliance on dense CAD-specific annotations.
+      what_remains_open: Robustness under modality shift, long-sequence scalability,
+        and preservation of complex operations such as sweeps and lofts remain uncertain.
+    - line: Hierarchical text-to-CAD program synthesis and grounding
+      what_it_solves: Aligns natural-language structure and parameter references to
+        parametric CAD spans through progressive reasoning and grounding.
+      what_remains_open: Shortcut learning, fine-grained parameter accuracy, and transfer
+        beyond curated text-to-CAD datasets remain unresolved.
+    - line: Specification clarification and agentic program generation
+      what_it_solves: Reduces ambiguous prompts and invalid CAD code by resolving
+        missing or conflicting requirements before code synthesis.
+      what_remains_open: Interaction overhead, coverage of engineering constraints,
+        and generalization across diverse prompts are underexplored.
     consensus:
-    - Executable CAD programs and editable B-Rep/parametric representations are treated
-      as the core output, rather than meshes alone.
-    - Evaluation combines code execution, geometric error/fidelity, and generation
-      validity.
-    - Frontier models tend to capture coarse outer geometry but miss fine structure,
-      grounded parameters, or engineering design intent.
+    - Executable code is a weak proxy for valid geometry or engineering-ready design;
+      multi-stage evaluation is required.
+    - Frontier models recover coarse shapes but degrade on fine 3D structure and complex
+      operations, while fine-tuned or specialized models improve in-distribution but
+      remain limited out-of-distribution.
+    - Evaluation is moving beyond geometric reconstruction toward design intent, manufacturability,
+      and assemblability.
     disagreements:
-    - 'Evaluation target: geometry/code metrics versus manufacturability, functionality,
-      assemblability, and industrial part-family generalization.'
-    - 'Representation and supervision: CadQuery scripts and construction-tree alignment
-      versus B-Rep primitive grounding versus differentiable Bézier patches; point-level
-      supervision versus text/image/3D inputs.'
-    - 'Interaction and architecture: one-shot synthesis versus proactive clarification;
-      LLM/VLM versus state-space, GAN, or differentiable tessellation.'
+    - Whether reconstruction fidelity, executability, or design-intent rubrics should
+      dominate evaluation; model rankings change across these metrics.
+    - Whether supervision should come from CAD-specific annotated sequences, unannotated
+      3D point data, or natural-language and agentic interactions.
+    - Whether generation should be one-shot, hierarchical, latent-space, or interactive
+      clarification-driven.
     open_questions:
-    - Do current benchmark findings transfer across input modality shifts, geometry
-      complexity levels, and unseen industrial part families?
-    - Which representation and grounding choices most reliably preserve fine-grained
-      design intent, manufacturability, and assemblability?
-    - What formal constraints or assumptions could explain the failure cascade from
-      executable code to valid geometry to engineering-ready CAD?
-    - Can open code, datasets, and documented limitations close the generalization
-      and reproducibility gaps visible in this evidence packet?
+    - Which proxy best predicts engineering-ready, manufacturable CAD under limited
+      benchmark coverage?
+    - How can models preserve complex operations and recover fine structure under
+      modality shift and unseen part families?
+    - What formal assumptions or constraints are needed for theoretical guarantees
+      to match empirical CAD generation behavior?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 统一CAD基准与评测基础设施
-      解决的问题: 提供共享样本、任务和指标，比较模型生成的CAD程序与可编辑B-Rep在模态、几何复杂度和设计标准下的表现。
-      尚未覆盖: 指标排名在模态转换和未见零件族上的迁移性；部分代码/数据/仓库信号不完整，复现与泛化验证存在缺口。
-    - 路线: 文本条件CAD程序合成
-      解决的问题: 从自然语言生成可执行参数化CAD程序或构建序列，通过结构对齐、参数接地和按需澄清减少歧义。
-      尚未覆盖: 细粒度工程约束（可制造性、功能性、可装配性）及对未见工业零件族的稳健泛化仍缺少充分证据。
-    - 路线: 表示级生成式CAD模型
-      解决的问题: 从潜在表示、点级、图像或多模态输入生成可编辑B-Rep或参数化CAD序列；使用状态空间模型或可微分参数曲面。
-      尚未覆盖: 复杂几何下的长序列有效性、弱标注监督的扩展性、以及跨模态可编辑性一致性尚未充分验证。
+    - 路线: 面向程序化CAD的基准评测
+      解决的问题: 在多模态输入和零件族上统一评测代码可执行性、几何保真度和设计意图对齐。
+      尚未覆盖: 指标一致性、下游工程有效性以及对未见零件族的泛化仍存在验证缺口。
+    - 路线: 可编辑B-Rep与参数曲面生成建模
+      解决的问题: 从弱监督或点级监督学习可编辑CAD，减少对密集CAD标注的依赖。
+      尚未覆盖: 模态变换下的鲁棒性、长序列扩展性，以及扫掠、放样等复杂操作的保留仍不确定。
+    - 路线: 层次化文本到CAD程序合成与接地
+      解决的问题: 通过渐进推理和接地，将自然语言结构与参数指代对齐到参数化CAD跨度。
+      尚未覆盖: 捷径学习、细粒度参数准确性以及跨数据集的迁移仍未解决。
+    - 路线: 规格澄清与智能体式程序生成
+      解决的问题: 在代码合成前解析遗漏或冲突需求，减少模糊提示和无效CAD代码。
+      尚未覆盖: 交互开销、工程约束覆盖以及对多样提示的泛化尚未充分探索。
     共识:
-    - 共同将可执行CAD程序与可编辑B-Rep/参数化表示作为核心输出，而非仅输出网格。
-    - 评测普遍结合代码执行、几何误差/保真度和生成有效性。
-    - 前沿模型常能恢复粗略外形，但在细部结构、参数接地或工程设计意图上不足。
+    - 可执行代码并不能很好地代表几何有效或工程可用设计，需要多阶段评测。
+    - 前沿模型能恢复粗略外形，但细部三维结构和复杂操作会退化；微调或专用模型分布内性能提升，分布外仍然有限。
+    - 评测正从几何重建扩展到设计意图、可制造性和可装配性。
     分歧:
-    - 评测重心不同：几何/代码指标与可制造性、功能性、可装配性、工业零件族泛化。
-    - 表示与监督不同：CadQuery脚本与构建树对齐、B-Rep基元接地、可微分贝塞尔曲面；点级监督与文本/图像/3D多模态监督。
-    - 交互与架构不同：一次性生成与先澄清再生成；LLM/VLM与状态空间模型、生成对抗网络、可微分曲面细分。
+    - 应以重建保真度、可执行性还是设计意图评分作为主要评测目标；不同指标下模型排名会发生变化。
+    - 监督信号应来自CAD专用标注序列、未标注三维点数据，还是自然语言与智能体交互。
+    - 生成方式应为单步、层次化、潜在空间还是交互澄清驱动。
     开放问题:
-    - 当前基准发现能否迁移到输入模态变化、几何复杂度变化和未见工业零件族？
-    - 哪种表示与接地选择能更稳定地保留细粒度设计意图、可制造性和可装配性？
-    - 哪些形式约束或假设能解释从可执行代码到有效几何再到工程可用设计的失败级联？
-    - 公开代码、数据集和局限性说明能否弥补当前泛化与复现性验证缺口？
+    - 在基准覆盖有限的前提下，哪种代理指标最能预测工程可用、可制造的CAD？
+    - 模型如何在模态变化和未见零件族下保留复杂操作并恢复细部结构？
+    - 需要哪些形式化假设或约束，才能使理论保证与经验性CAD生成行为一致？
   synthesis_status: llm
   generation_notes: []
 - id: survey
@@ -772,132 +730,101 @@ topics:
     score: 38.5
     url: https://arxiv.org/abs/1812.05583
   related_work_outline:
-  - 'Mainstream direction: AI-driven generation, reconstruction, and understanding
-    of CAD models, with a strong focus on geometric deep learning for structured representations.'
-  - 'Shared research pattern: Most works adopt deep neural networks to learn from
-    geometric data (B-rep, mesh, point cloud) and rely heavily on synthetic data for
-    training, aiming to automate or assist CAD workflows.'
-  - 'Key differences: They diverge in geometric representation (B-rep vs. mesh vs.
-    point cloud), generation paradigm (autoregressive, reinforcement learning, GNN),
-    and task setup (generation, reconstruction, alignment, interaction).'
-  - 'Trend evolution: The field is shifting from classical geometry processing toward
-    learning-based methods, with recent emphasis on complex topology generation, controllability,
-    and multimodal interaction; the evidence spans 2016–2026, indicating a sustained
-    frontier within the current deep learning era.'
-  - 'Open questions: How to generalize across diverse CAD formats, how to evaluate
-    topological validity consistently, and how to reduce reliance on synthetic data
-    remain unresolved.'
+  - 'Mainstream direction: The packet centers on learned CAD geometry generation and
+    reconstruction rather than actual survey or taxonomy papers; survey-level claims
+    are not directly evidenced by the available top papers.'
+  - 'Shared research pattern: Work represents CAD objects as structured B-reps, meshes,
+    or hierarchical parts, then uses deep generative or reinforcement learning to
+    infer topology and geometry.'
+  - 'Key differences: Methods differ in output representation, supervision such as
+    synthetic versus real or reinforcement versus generative, and interaction level
+    from single-image part decomposition to long-horizon CAD UI interactions.'
+  - 'Trend evolution: Within the available recent frontier, evidence shifts from alignment
+    and reconstruction toward generative B-rep/mesh synthesis and CAD UI interaction
+    benchmarks, while earlier evidence remains sparse.'
+  - 'Open questions: How survey and taxonomy conclusions should be systematically
+    derived when primary evidence is method-centric and unevenly reported remains
+    unresolved.'
   related_work_outline_zh:
-  - 主流方向：AI驱动的CAD模型生成、重建与理解，重点关注面向结构化表示的几何深度学习。
-  - 研究共性：多数工作采用深度神经网络从几何数据（B-rep、网格、点云）中学习，并严重依赖合成数据进行训练，目标是自动化或辅助CAD工作流。
-  - 关键差异：在几何表示（B-rep vs 网格 vs 点云）、生成范式（自回归、强化学习、图神经网络）和任务设定（生成、重建、对齐、交互）上存在分歧。
-  - 趋势演进：领域正从传统几何处理转向基于学习的方法，近期更关注复杂拓扑生成、可控性及多模态交互；证据时间跨度为2016–2026年，表明该方向处于当前深度学习前沿的持续演进中。
-  - 开放问题：如何跨不同CAD格式泛化，如何一致地评估拓扑有效性，以及如何减少对合成数据的依赖等问题尚未解决。
+  - 主流方向：证据包集中于学习式CAD几何生成与重建，而非综述或分类论文；现有顶会论文未直接支撑综述级结论。
+  - 研究共性：工作将CAD对象表示为结构化B-rep、网格或层级部件，并使用深度生成或强化学习推断拓扑与几何。
+  - 关键差异：方法在输出表示、监督方式（合成与真实、强化学习与生成式）以及交互层级上不同，从单图像部件分解到长程UI交互均有涉及。
+  - 趋势演进：在可用的近期前沿内，证据从对齐/重建向生成式B-rep/网格合成和CAD UI交互基准演进；早期证据稀疏。
+  - 开放问题：当主要证据以方法为中心且报告不完整时，如何系统生成综述/分类学结论仍有待解决。
   literature_review:
     line_of_work_matrix:
-    - line: B-rep generation and geometric modeling
-      what_it_solves: Generating topologically valid and geometrically complex boundary
-        representation models, which are the standard in industrial CAD.
-      what_remains_open: Generalization to other CAD formats and verification on large-scale
-        industrial datasets; the provided evidence does not discuss limitations or
-        failure modes.
-    - line: 3D reconstruction from point clouds
-      what_it_solves: Reconstructing structured 3D building models from unstructured
-        point clouds, potentially using polyhedron-based graph neural networks.
-      what_remains_open: No methodology or results are available in the evidence packet,
-        so the specific capabilities and limitations cannot be assessed.
-    - line: Controllable CAD model generation
-      what_it_solves: Enabling user control over the generation process through hierarchical
-        neural coding, which could support design exploration.
-      what_remains_open: The evidence lacks details on the control mechanisms, evaluation
-        metrics, and any constraints on the types of controllable edits.
-    - line: Dataset creation for manufacturing processes
-      what_it_solves: Providing a multimodal dataset (Slice-100K) for extrusion-based
-        3D printing, which can facilitate learning-based slicing and toolpath planning.
-      what_remains_open: The downstream model performance and the dataset's coverage
-        of manufacturing variability are not discussed in the evidence.
-    - line: Structured deformable mesh generation
-      what_it_solves: Generating deformable meshes with structural part information,
-        which is useful for animation and shape editing.
-      what_remains_open: No analysis is provided, so the extent of structure preservation
-        and the ability to handle diverse topologies are unknown.
-    - line: Unsupervised part decomposition
-      what_it_solves: Decomposing 3D objects into hierarchical parts from a single
-        RGB image without part-level supervision, reducing annotation cost.
-      what_remains_open: The evidence contains no implementation details or results,
-        making it impossible to evaluate the decomposition quality or scalability.
-    - line: CAD interaction learning from video
-      what_it_solves: Learning long-horizon CAD UI interactions from video demonstrations,
-        with the aim of automating complex design sequences.
-      what_remains_open: Only a high-level description is present; the action space,
-        success rate, and generalization to unseen CAD tools are not evidenced.
-    - line: Scene alignment and recomposition
-      what_it_solves: Aligning CAD models to 3D scans using deep reinforcement learning
-        (Learning-based ICP), which handles clutter and viewpoint variations.
-      what_remains_open: The method is trained only on synthetic data; its performance
-        on real-world scans with high diversity and noise is not fully validated in
-        the evidence.
+    - line: Taxonomy and roadmap synthesis
+      what_it_solves: Mapping fragmented AI4CAD subareas such as B-rep and mesh generation,
+        point-cloud reconstruction, and UI interaction into directions and research
+        gaps.
+      what_remains_open: The evidence packet lacks actual survey or taxonomy text,
+        so systematic coverage and synthesis criteria cannot be verified.
+    - line: Comparative evaluation synthesis
+      what_it_solves: Summarizing how different evaluation choices across CAD generation
+        and reconstruction baselines shape conclusions.
+      what_remains_open: Most records lack comparable metrics, baselines, or limitation
+        details, so cross-setting compatibility is a verification gap.
+    - line: Open problem and gap mapping
+      what_it_solves: Connecting method-level evidence to unresolved issues in topology
+        validity, geometric complexity, and real-world CAD interaction.
+      what_remains_open: Prioritization of gaps is absent because only a few papers
+        provide enough methodology and result detail.
+    - line: Structured CAD representation learning
+      what_it_solves: Representing CAD objects as B-rep wireframes, meshes, or hierarchical
+        parts and learning to infer topology and geometry.
+      what_remains_open: Many entries lack reported methods, results, or limitations,
+        so representation generalization boundaries cannot be assessed.
     consensus:
-    - Deep learning is the primary tool for processing CAD-related geometric data.
-    - Synthetic data plays a crucial role in training because obtaining annotated
-      real CAD or scan data is expensive.
-    - Geometric representation choice (B-rep, mesh, point cloud) is a central design
-      decision that influences model capabilities.
+    - AI4CAD work converges on structured representations that preserve topology,
+      such as B-rep wireframes, meshes, or hierarchical part decompositions.
+    - Learning-based methods are evaluated on synthetic and real scene data, with
+      gains expressed as improved topological validity, geometric complexity, or robustness
+      to occlusion.
+    - 'Reproducibility signals are uneven: some entries expose artifacts or links,
+      while methodology, metric, and limitation fields are often missing.'
     disagreements:
-    - 'Representation type: some works operate on B-rep structures, while others use
-      meshes or point clouds, leading to different strengths in topological vs. geometric
-      fidelity.'
-    - 'Task granularity: the papers target different stages of the CAD pipeline—generation
-      from scratch, reconstruction from sensors, alignment with scenes, or interaction
-      with CAD UIs—which makes direct comparison difficult.'
-    - 'Evaluation setting: some rely on purely synthetic benchmarks, whereas others
-      incorporate real scanned data; the lack of a common evaluation protocol limits
-      comparability.'
+    - 'Output representations differ: B-rep wireframe and surface factorization, mesh
+      deformation, point-cloud building reconstruction, and video-derived UI interaction
+      workflows coexist.'
+    - 'Supervision and interaction mode differ: synthetic-only reinforcement alignment,
+      generative modeling, and video demonstration learning imply different label
+      and control assumptions.'
+    - 'Evaluation targets differ: topological validity, geometric complexity, scene
+      alignment robustness, and benchmark coverage are not unified into a common survey
+      metric.'
     open_questions:
-    - Can a unified representation support both generative and discriminative tasks
-      across the CAD pipeline?
-    - What are the minimal annotation requirements to adapt synthetic-trained models
-      to real manufacturing or design scenarios?
-    - How should topological validity be measured and enforced in a learning-based
-      generation system?
+    - Which AI4CAD representation and evaluation settings are compatible enough to
+      support a reliable comparative survey?
+    - What systematic evidence would connect generative CAD methods to priority research
+      gaps in B-rep and mesh generation or CAD interaction?
+    - How can surveys account for missing limitations, baselines, and metrics without
+      treating their absence as proof of absence?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: B-rep生成与几何建模
-      解决的问题: 生成具有拓扑有效性和几何复杂度的边界表示模型，这是工业CAD的标准格式。
-      尚未覆盖: 对其他CAD格式的泛化及在大规模工业数据集上的验证；证据包中未讨论局限性或失败模式。
-    - 路线: 基于点云的三维重建
-      解决的问题: 从非结构化点云重建结构化三维建筑模型，可能使用多面体图神经网络。
-      尚未覆盖: 证据包中没有方法或结果，无法评估具体能力和局限性。
-    - 路线: 可控CAD模型生成
-      解决的问题: 通过层次神经编码实现对生成过程的用户控制，可能支持设计探索。
-      尚未覆盖: 证据缺少控制机制、评价指标以及可控编辑类型的限制等细节。
-    - 路线: 面向制造过程的数据集构建
-      解决的问题: 提供面向挤出式3D打印的多模态数据集（Slice-100K），可促进基于学习的切片和路径规划。
-      尚未覆盖: 证据未讨论下游模型性能及数据集对制造变异性的覆盖。
-    - 路线: 结构化可变形网格生成
-      解决的问题: 生成带有结构部件信息的可变形网格，适用于动画和形状编辑。
-      尚未覆盖: 未提供分析，结构保持程度和处理多样化拓扑的能力未知。
-    - 路线: 无监督部件分解
-      解决的问题: 从单张RGB图像无监督地分解出3D物体的层次化部件，减少标注成本。
-      尚未覆盖: 证据不含实现细节或结果，无法评估分解质量或可扩展性。
-    - 路线: 从视频学习CAD交互
-      解决的问题: 从视频演示中学习长时程CAD UI交互，旨在自动化复杂设计序列。
-      尚未覆盖: 仅有高层次描述；动作空间、成功率及对未知CAD工具的泛化能力未提供证据。
-    - 路线: 场景对齐与重组
-      解决的问题: 使用深度强化学习（Learning-based ICP）将CAD模型与3D扫描对齐，处理杂波和视角变化。
-      尚未覆盖: 方法仅用合成数据训练；在高度多样化和噪声的真实扫描上的性能未在证据中充分验证。
+    - 路线: 分类体系与路线图综合
+      解决的问题: 把AI4CAD中B-rep/网格生成、点云重建、UI交互等碎片化子方向整理为研究脉络和缺口。
+      尚未覆盖: 证据包中缺少真实综述或分类学文本，无法验证覆盖范围和综合标准。
+    - 路线: 对比评测综合
+      解决的问题: 归纳CAD生成与重建中不同基线和评测选择如何影响结论。
+      尚未覆盖: 多数记录缺少可比较的指标、基线和局限性字段，跨设置兼容性只能视为待核验缺口。
+    - 路线: 开放问题与缺口映射
+      解决的问题: 把方法级证据转化为拓扑有效性、几何复杂性和真实CAD交互等未解决问题。
+      尚未覆盖: 缺少缺口优先排序依据，只有少量论文提供方法和结果细节。
+    - 路线: 结构化CAD表示学习
+      解决的问题: 将CAD对象表达为B-rep线框、网格或层级部件，并学习推断拓扑与几何。
+      尚未覆盖: 许多条目没有方法、结果或局限性信息，难以判断表示泛化边界。
     共识:
-    - 深度学习是处理CAD相关几何数据的主要工具。
-    - 合成数据在训练中扮演关键角色，因为获取标注的真实CAD或扫描数据代价高昂。
-    - 几何表示（B-rep、网格、点云）的选择是影响模型能力的核心设计决策。
+    - AI4CAD相关工作在结构化表示上趋向一致，用B-rep线框、网格或层级部件保持拓扑并支持生成或重建。
+    - 学习式方法普遍在合成与真实场景数据上验证，常以拓扑有效性、几何复杂度或遮挡鲁棒性作为优势信号。
+    - 复现信息不均衡：部分条目显示代码或数据资源，但方法、指标和局限性字段大量缺失，限制综述强度。
     分歧:
-    - 表示类型：有的工作操作B-rep结构，有的使用网格或点云，导致在拓扑保真度与几何保真度上各有侧重。
-    - 任务粒度：论文覆盖CAD管线的不同阶段——从零生成、传感器重建、场景对齐到CAD UI交互——使得直接比较困难。
-    - 评测设置：有的依赖纯合成基准，有的纳入真实扫描数据；缺乏统一的评测协议限制了可比性。
+    - 输出表示不同：B-rep线框/曲面实例化、网格变形、点云建筑重建和视频驱动的UI交互流程并存。
+    - 监督信号与交互方式不同：合成数据训练的强化学习对齐、生成式建模和视频示范学习依赖不同标签与控制假设。
+    - 评测目标不同：拓扑有效性、几何复杂度、场景对齐鲁棒性和基准覆盖尚未统一到共同综述口径。
     开放问题:
-    - 能否用统一的表示同时支持CAD管线中的生成和判别任务？
-    - 将合成数据训练的模型适配到真实制造或设计场景所需的最小标注是什么？
-    - 在基于学习的生成系统中，应如何衡量和强制拓扑有效性？
+    - 哪些AI4CAD表示和评测设置足够兼容，能够支撑可靠的对比性综述？
+    - 哪些系统证据能把生成式CAD方法连接到B-rep/网格生成与CAD交互的优先研究缺口？
+    - 综述如何处理未报告局限性及缺失基线和指标信息，而不把缺失等同于不存在？
   synthesis_status: llm
   generation_notes: []
 - id: application
@@ -969,128 +896,99 @@ topics:
     score: 64.7
     url: https://arxiv.org/abs/2607.23191v1
   related_work_outline:
-  - 'Mainstream direction: Recovering and generating editable parametric CAD programs
-    from geometry or images via multimodal and sequence models, evaluated by geometric
-    similarity and program validity.'
-  - 'Shared research pattern: Represent CAD as parametric command/code sequences;
-    use end-to-end or iterative generation; validate with geometric similarity, syntax
-    validity, and benchmark comparisons.'
-  - 'Key differences: Input modality, generation paradigm, supervision signal, and
-    evaluation emphasis vary; some use mesh/point clouds, some use images/text/sketches,
-    and some optimize incremental geometric feedback.'
-  - 'Trend evolution: Top evidence is concentrated in 2025-2026, so the visible trend
-    is within the current frontier: from single-task mesh-to-CAD toward unified multimodal
-    CAD models, synthetic data evolution, and diagnostic evaluation.'
-  - 'Open questions: Cross-dataset/real-world generalization, long-sequence validity,
-    design-intent conditioning without circular metrics, and missing limitation/code/dataset
-    details remain verification gaps.'
+  - 'Mainstream direction: Recent work centers on recovering editable parametric CAD
+    programs or code from meshes, images, point clouds, and sketches rather than predicting
+    raw meshes alone.'
+  - 'Shared research pattern: Models map multimodal geometry or text/image inputs
+    into structured CAD construction sequences or executable code, then evaluate with
+    geometric similarity plus program validity or syntax metrics.'
+  - 'Key differences: Representations, supervision, and evaluation vary: parametric
+    operations versus executable code versus multimodal tokens; hybrid optimization,
+    offline reinforcement learning, self-supervised reconstruction, VLM fine-tuning,
+    and program evolution are all present.'
+  - 'Trend evolution: Within the 2025-2026 frontier, single-task mesh/image-to-CAD
+    reconstruction is expanding toward unified multimodal multi-task models and editable
+    code generation, with benchmarks and datasets co-evolving.'
+  - 'Open questions: Cross-benchmark transfer, real-world input robustness, long-sequence
+    validity, design-intent conditioning, metric circularity, and missing code/data/limitation
+    evidence remain verification gaps.'
   related_work_outline_zh:
-  - 主流方向：从几何或图像恢复并生成可编辑的参数化CAD程序，使用多模态与序列模型，并以几何相似度和程序有效性评估。
-  - 研究共性：将CAD表示为参数化命令/代码序列，采用端到端或迭代生成，并用几何相似度、语法有效性和基准对比验证。
-  - 关键差异：输入模态、生成范式、监督信号和评估重点不同；部分方法处理网格/点云，部分处理图像/文本/草图，部分优化增量几何反馈。
-  - 趋势演进：高排名证据集中在2025-2026年，可见趋势处于当前前沿：从单任务网格到CAD，走向统一多模态CAD模型、合成数据演化和可诊断评估。
-  - 开放问题：跨数据集与真实世界泛化、长序列有效性、无循环指标的设计意图条件化，以及缺失的局限性/代码/数据集细节仍是验证缺口。
+  - 主流方向：近期研究集中于从网格、图像、点云和草图恢复可编辑的参数化CAD程序或代码，而非仅预测网格。
+  - 研究共性：模型将多模态几何或文本/图像输入映射为结构化CAD构建序列或可执行代码，并用几何相似度与程序有效性或语法指标评测。
+  - 关键差异：表示形式、监督信号和评测目标不同：参数化操作、可执行代码或多模态token；混合优化、离线强化学习、自监督重建、VLM微调和程序演化并存。
+  - 趋势演进：在2025-2026前沿内，单任务网格/图像到CAD重建正扩展为统一多模态多任务模型与可编辑代码生成，数据集和基准同步演进。
+  - 开放问题：跨基准迁移、真实输入鲁棒性、长序列有效性、设计意图条件化、指标循环性以及代码/数据/限制说明缺失仍是验证缺口。
   literature_review:
     line_of_work_matrix:
-    - line: Parametric CAD reverse engineering from mesh/image geometry
-      what_it_solves: Recovering editable CAD construction sequences from mesh, point
-        cloud, or image inputs.
-      what_remains_open: Cross-benchmark and real-world image generalization, complex
-        geometric coverage, and explicit limitation reporting.
-    - line: Stepwise geometry-guided reconstruction and reinforcement learning
-      what_it_solves: Improving reconstruction accuracy by comparing intermediate
-        geometries or using alignment rewards during sequential CAD construction.
-      what_remains_open: Whether incremental feedback transfers across datasets, parts,
-        and computational budgets.
-    - line: Unified multi-modal multi-task CAD models and benchmarks
-      what_it_solves: Handling reconstruction, generation, and CAD question answering
-        in one model with shared evaluation.
-      what_remains_open: Whether joint training and unified evaluation robustly improve
-        over task-specific systems and generalize beyond Fusion360/UniCAD.
-    - line: Long-sequence parametric CAD generative modeling
-      what_it_solves: Scaling generative models to longer parametric command sequences
-        with high validity.
-      what_remains_open: Diversity, editability, and validity guarantees beyond the
-        newly introduced long-sequence dataset.
-    - line: Program evolution and synthetic data generation
-      what_it_solves: Creating complex executable CAD programs and large paired code-geometry
-        training sets.
-      what_remains_open: Whether evolved synthetic complexity matches real mechanical/industrial
-        distribution and unseen operations.
-    - line: Causal diagnosis of conditioning and evaluation metrics
-      what_it_solves: Testing whether design-intent headers affect CAD program completion
-        and whether metrics are circular.
-      what_remains_open: Coverage is limited to certain intents, a single model checkpoint,
-        and domain-specific header extraction.
+    - line: Geometry or multimodal input to editable parametric CAD reconstruction
+      what_it_solves: Recovers editable CAD construction sequences or programs from
+        meshes, images, point clouds, and orthographic views.
+      what_remains_open: Transfer across benchmarks, complex-part validity, real-world
+        image robustness, and independence of evaluation metrics remain unresolved.
+    - line: Unified multimodal multi-task CAD modeling and benchmark construction
+      what_it_solves: Replaces task-specific pipelines with one model and one evaluation
+        suite for heterogeneous CAD tasks such as reconstruction, generation, and
+        question answering.
+      what_remains_open: Evidence is missing for whether unified gains persist across
+        datasets, institutions, and task boundaries beyond the reported benchmarks.
+    - line: Editable CAD code generation from visual input
+      what_it_solves: Produces executable CAD code such as CadQuery/Python with high
+        syntax validity and 3D solid similarity from images.
+      what_remains_open: Robustness outside the training distribution is only partially
+        demonstrated for real-world images and unseen operations.
+    - line: Design-intent conditioning and evaluation validity in CAD program completion
+      what_it_solves: Diagnoses whether models use design-intent headers and introduces
+        independent geometry-assertion metrics to reduce metric circularity.
+      what_remains_open: Evidence is limited to one model family, one CAD program
+        domain, completion settings, and intents not at the generation floor.
     consensus:
-    - All lines treat CAD as editable parametric programs or code rather than only
-      raw geometry.
-    - Evaluation emphasizes geometric similarity and/or program validity instead of
-      treating free-form text generation as success.
-    - Recent work combines modern sequence or multimodal architectures with large
-      paired datasets or benchmarks.
-    - There is strong emphasis on producing executable, valid outputs, not just plausible
-      sketches.
+    - Editable parametric CAD structures, whether sequences, programs, or code, are
+      preferred because they preserve design operations and downstream editability.
+    - Recent methods treat CAD creation as sequence or multimodal generation and evaluate
+      through a combination of geometric fidelity and program validity or syntax.
+    - Dataset and benchmark construction is tightly coupled to model development,
+      but reproducible artifacts and complete limitation details are often missing.
     disagreements:
-    - 'Input coverage differs: some approaches consume mesh or point clouds, while
-      others target images, text, sketches, or mixed multimodal prompts.'
-    - 'Generation strategy differs: direct end-to-end decoding, iterative program
-      evolution, stepwise reinforcement learning, optimization, and GAN-latent generation
-      are used.'
-    - 'Supervision differs: geometric feedback, offline RL rewards, syntactic validity,
-      design-intent headers, and adversarial generation provide different training
-      signals.'
-    - 'Evaluation target differs: volumetric/chamfer similarity, invalid ratio, syntax
-      rate, benchmark generalization, and design-intent adherence are weighted differently.'
-    - 'Deployment emphasis differs: some focus on open-source code generation, some
-      on unified benchmarks/models, others on data synthesis or diagnostic analysis.'
+    - 'Representation differs: parametric operation sequences versus executable CadQuery/Python
+      code versus end-to-end multimodal tokens.'
+    - 'Supervision differs: hybrid geometry-driven optimization, offline reinforcement
+      learning with geometric rewards, self-supervised reconstruction plus generation,
+      VLM fine-tuning, and program evolution.'
+    - 'Evaluation target differs: volumetric IoU and Chamfer distance versus syntax
+      rate and 3D solid similarity versus design-intent adherence measured by executable
+      geometric assertions.'
     open_questions:
-    - Do reported gains on DeepCAD, Fusion 360, MCB, or CADENA-Bench transfer to mechanical
-      engineering, manufacturing, and real-world CAD objects?
-    - How can long parametric sequence generation guarantee validity and editability
-      without relying on dataset-specific metrics?
-    - Can design-intent conditioning be evaluated without circular regex/header extraction
-      and across intents not at a generation floor?
-    - What is the impact of missing code, dataset artifacts, and limitation statements
-      on reproducibility and negative-result reporting?
-    - Which multimodal or unified training scheme can improve heterogeneous CAD tasks
-      without overfitting a single benchmark?
+    - How well do reconstruction and generation gains transfer across DeepCAD, Fusion
+      360, MCB, CADENA-Bench, UniCAD, and GenCAD-Code evaluation settings?
+    - Can design-intent conditioning be evaluated without circular metrics and across
+      more model families and CAD domains?
+    - Why is real-world image and unseen-operation robustness only partial, and what
+      missing code, dataset, baseline, and limitation evidence would clarify this?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 网格/图像到参数化CAD的逆向工程
-      解决的问题: 从网格、点云或图像恢复可编辑CAD构造序列。
-      尚未覆盖: 跨数据集与真实世界图像泛化、复杂几何覆盖、显式局限性说明。
-    - 路线: 逐步几何引导重建与强化学习
-      解决的问题: 通过中间几何比较或对齐奖励提升顺序式CAD构建精度。
-      尚未覆盖: 增量反馈能否跨数据集、零件和计算预算迁移。
-    - 路线: 统一多模态多任务CAD模型与基准
-      解决的问题: 在单一模型中处理重建、生成和CAD问答，并提供统一评估。
-      尚未覆盖: 联合训练和统一评估是否稳健超越任务专用系统并泛化到Fusion360/UniCAD之外。
-    - 路线: 长序列参数化CAD生成建模
-      解决的问题: 将生成模型扩展到更长的参数化命令序列并保持有效性。
-      尚未覆盖: 新序列数据集之外的多样性、可编辑性与有效性保证。
-    - 路线: 程序演化与合成数据生成
-      解决的问题: 创建复杂可执行CAD程序和成对的代码-几何训练数据。
-      尚未覆盖: 演化合成复杂度是否匹配真实机械/工业分布与未见操作。
-    - 路线: 条件化与评估指标的因果诊断
-      解决的问题: 检验设计意图头是否影响CAD程序补全，并诊断指标循环性。
-      尚未覆盖: 意图、模型检查点有限，且依赖域内头解析。
+    - 路线: 几何或多模态输入到可编辑参数化CAD重建
+      解决的问题: 从网格、图像、点云和正交视图恢复可编辑的CAD构建序列或程序。
+      尚未覆盖: 跨基准迁移、复杂零件有效性、真实图像鲁棒性以及评测指标独立性仍未解决。
+    - 路线: 统一多模态多任务CAD建模与基准构建
+      解决的问题: 用单一模型和统一评测套件替代面向重建、生成、问答等任务的专用流水线。
+      尚未覆盖: 尚缺证据说明统一收益能否跨数据集、机构和任务边界持续成立。
+    - 路线: 从视觉输入生成可编辑CAD代码
+      解决的问题: 从图像生成高语法正确率和高三维实体相似度的CadQuery/Python等可执行CAD代码。
+      尚未覆盖: 训练分布之外的鲁棒性仅在真实图像和未见操作上部分展示。
+    - 路线: CAD程序补全中的设计意图条件化与评测有效性
+      解决的问题: 诊断模型是否使用设计意图头，并引入独立几何断言指标以降低指标循环性。
+      尚未覆盖: 证据局限于单一模型家族、单一CAD程序领域、补全场景及不在生成下限的意图。
     共识:
-    - 所有路线都倾向将CAD表示为可编辑参数化程序或代码，而非仅生成原始几何。
-    - 评估方法重视几何相似度和/或程序有效性，而非仅依据文本生成质量。
-    - 近期工作结合现代序列或多模态架构与大规模配对数据或基准。
-    - 普遍强调输出可执行且有效，而不是只生成表面合理的草图。
+    - 研究倾向于输出可编辑参数化CAD程序、序列或代码，而非仅输出网格，以保留设计操作和可编辑性。
+    - 近期方法把CAD创建视为序列或多模态生成，并结合几何保真度与程序有效性或语法正确性进行评测。
+    - 数据集和基准与模型开发紧密耦合，但可复现工件和完整限制说明常缺失。
     分歧:
-    - 输入覆盖不同：部分面向网格或点云，部分面向图像、文本、草图或混合多模态提示。
-    - 生成策略不同：端到端解码、迭代程序演化、步进强化学习、优化和GAN潜在生成并存。
-    - 监督信号不同：几何反馈、离线强化学习奖励、语法有效性、设计意图头和对抗生成训练各有侧重。
-    - 评测目标不同：体积/倒角相似度、无效率、语法率、基准泛化和设计意图一致性权重不同。
-    - 部署侧重不同：开源代码生成、统一基准/模型、数据合成和诊断分析强调不同。
+    - 表示形式不同：参数化操作序列、可执行CadQuery/Python代码或端到端多模态token。
+    - 监督范式不同：几何驱动的混合优化、带几何奖励的离线强化学习、自监督重建加生成、VLM微调和程序演化。
+    - 评测目标不同：体积IoU和Chamfer距离、语法率与三维实体相似度、基于可执行几何断言的设计意图一致性。
     开放问题:
-    - DeepCAD、Fusion 360、MCB或CADENA-Bench上的提升能否迁移到机械工程、制造和真实CAD对象？
-    - 长参数化序列生成能否在不依赖数据集特定指标的情况下保证有效性与可编辑性？
-    - 能否在不产生循环解析的情况下评测设计意图条件化，并覆盖非生成下限意图？
-    - 缺失的代码、数据集工件和局限性说明对可复现性与阴性结果报告有何影响？
-    - 哪种多模态或统一训练策略能提升异构CAD任务而不在单一基准上过拟合？
+    - 在DeepCAD、Fusion 360、MCB、CADENA-Bench、UniCAD和GenCAD-Code等评测设置之间，重建与生成提升如何迁移？
+    - 设计意图条件化能否在无循环指标的情况下评测，并扩展到更多模型家族和CAD领域？
+    - 真实图像与未见操作的鲁棒性为何仅为部分迹象，缺失的代码、数据集、基线和限制证据会如何澄清这一点？
   synthesis_status: llm
   generation_notes: []

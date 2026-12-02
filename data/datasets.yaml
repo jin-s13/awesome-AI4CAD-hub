@@ -1621,3 +1621,23 @@
   notes_zh: 派生自论文：CAD-WAM：面向文本到CAD生成的几何预判
   year: 2026
   preview: /assets/papers/cad-wam-anticipating-geometry-for-text-to-cad-generation-2026/teaser.png
+- id: paper-pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  name: PySWBench
+  description: Large language models (LLMs) and agents can now generate CAD models
+    from text descriptions and engineering drawings, making the assessment of their
+    modeling capabilities increasingly important. Geometric similarity captures overall
+    shape di...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2611.40526v1
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: PySWBench: A Native CAD Generation Benchmark with Agentic
+    Evaluation'
+  related_papers:
+  - id: pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+    title: 'PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation'
+    url: https://arxiv.org/abs/2611.40526v1
+  year: 2026
+  preview: /assets/placeholder.svg

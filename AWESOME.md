@@ -117,6 +117,7 @@ A curated hub for AI papers, datasets, projects, and research for CAD, parametri
 | 2026 | 37.8 | method | [SketchGen: Generating Constrained CAD Sketches](https://proceedings.neurips.cc/paper_files/paper/2021/file/28891cb4ab421830acc36b1f5fd6c91e-Paper.pdf) |  |
 | 2026 | 37.6 | method | [TraceCAD: Trace-Guided Repair for Agentic CAD Generation](https://arxiv.org/abs/2608.03062v1) | LLM-based CAD agents produce executable parametric programs, but their correction loops may lose evidence about satisfied requirements, faulty operations, and prior repairs. We in... |
 | 2026 | 37.2 | method | [CvxNet: Learnable Convex Decomposition](https://openaccess.thecvf.com/content_CVPR_2020/papers/Deng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.pdf) |  |
+| 2026 | 36.9 | method | [PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation](https://arxiv.org/abs/2611.40526v1) | Large language models (LLMs) and agents can now generate CAD models from text descriptions and engineering drawings, making the assessment of their modeling capabilities increasin... |
 | 2026 | 36 | method | [Compatibility and Accuracy Verification of CADmesh-Based Complex Geometry Modeling in Geant4](https://arxiv.org/abs/2606.06508v1) | Evaluates CADmesh (STL/OBJ) import in Geant4, showing 100% success, low volume error, and a general interface reducing code lines. |
 | 2026 | 35.6 | method | [SplineNet: An Isogeometric Deep Learning Method for Complex Shells](https://arxiv.org/abs/2607.06026v1) | SplineNet integrates isogeometric analysis with deep learning for seamless CAD/CAE of complex shell structures using spline representations. |
 | 2026 | 35.4 | method | [HPNet: Deep Primitive Segmentation Using Hybrid Representations](http://openaccess.thecvf.com/content/ICCV2021/papers/Yan_HPNet_Deep_Primitive_Segmentation_Using_Hybrid_Representations_ICCV_2021_paper.pdf) |  |
@@ -337,4 +338,4 @@ A curated hub for AI papers, datasets, projects, and research for CAD, parametri
 
 ---
 
-Total papers: **325**.
+Total papers: **326**.

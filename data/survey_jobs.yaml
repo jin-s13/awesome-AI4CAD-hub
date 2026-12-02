@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-01T13:25:54Z'
+generated_at: '2026-12-02T17:29:23Z'
 jobs:
 - id: method
   topic_id: method
@@ -319,6 +319,7 @@ jobs:
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
   - icad-search-based-algorithm-for-cad-reconstruction-2026
   - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
   top_tags:
   - CV
   - AI
@@ -328,11 +329,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 273406eb05175d11
+  prompt_hash: 43d4681fedc521ad
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-01T13:25:57Z'
+  updated_at: '2026-12-02T17:30:37Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -600,6 +601,7 @@ jobs:
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
   - icad-search-based-algorithm-for-cad-reconstruction-2026
   - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
   top_tags:
   - CV
   - AI
@@ -609,11 +611,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: bc6467e6f46a20e8
+  prompt_hash: 8c4b3fcf46c3764d
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-01T13:25:57Z'
+  updated_at: '2026-12-02T17:30:22Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -830,6 +832,7 @@ jobs:
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
   - icad-search-based-algorithm-for-cad-reconstruction-2026
   - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
   top_tags:
   - CV
   - AI
@@ -839,11 +842,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: c85baa0a9ed3788a
+  prompt_hash: 6a2aacb426a330d7
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-01T13:25:57Z'
+  updated_at: '2026-12-02T17:31:37Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -995,6 +998,7 @@ jobs:
   - aqua2cad-observation-guided-point-cloud-correction-and-com-2026
   - controllable-cad-generation-and-interactive-editing-of-fluid-2026
   - cad-from-code-a-programmatic-data-engine-for-cad-synthesis-2026
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
   top_tags:
   - CV
   - AI
@@ -1004,11 +1008,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: 223a06cf30768aa3
+  prompt_hash: 4b3268598511bf89
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-01T13:25:57Z'
+  updated_at: '2026-12-02T17:31:37Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1070,11 +1074,11 @@ jobs:
   - RO
   - CV
   - AI
-  prompt_hash: 3dbd2cb846fd9a32
+  prompt_hash: 81b57bc1a92ff3b6
   status: done
-  attempts: 104
+  attempts: 1
   error: ''
-  updated_at: '2026-12-01T13:25:57Z'
+  updated_at: '2026-12-02T17:32:40Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1249,8 +1253,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: 2ddfb82e1fb4aa73
+  prompt_hash: 5b4994172067c814
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-01T13:25:57Z'
+  updated_at: '2026-12-02T17:32:25Z'

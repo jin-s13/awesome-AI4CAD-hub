@@ -1639,5 +1639,9 @@
   - id: pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
     title: 'PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation'
     url: https://arxiv.org/abs/2611.40526v1
+    title_zh: PySWBench：原生CAD生成基准与智能体化评估
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026/teaser.png
+  name_zh: PySWBench
+  description_zh: 大语言模型（LLMs）和智能体现在能够从文本描述和工程图纸生成CAD模型，因此对其建模能力的评估日益重要。几何相似性可以捕捉整体形状差异，但很少能揭示具体设计需求是否得到满足，以及建模错误出现在何处。我们提出了PySWBench，一个面向常见机械零件的原生CAD基准，涵盖从文本到CAD、从图纸到CAD以及族内修改任务。我们的数据管道从SolidWorks零件恢复建模程序，并验证重建后的模型，同时PySW提供建模和检查工具。一个评估智能体结合建模程序、执行日志和原生模型来检查设计需求，评估六个过程维度，并追踪错误来源及其下游影响。我们在150个零件和40个修改任务上评估了七个LLM，同时评估了两种模型与两种智能体框架的搭配组合。所有模型在图纸上的需求满足率均低于文本，其中需求解释和尺寸设置是共同的薄弱环节。过程分析将部分尺寸和轮廓错误与需求理解错误联系起来，并展示了规划错误如何影响后续特征构建。基于反馈的修订提高了需求满足率，但收益取决于模型与框架的配对，并且可能伴随新的错误。与人工标注相比，我们的评估器在两个测试集上分别达到99.35%和93.67%的准确率，且在所评估方法中具有最低的漏报率和误报率。
+  notes_zh: 派生自论文：PySWBench：原生CAD生成基准与智能体化评估

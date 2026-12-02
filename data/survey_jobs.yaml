@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-02T17:29:23Z'
+generated_at: '2026-12-02T19:28:25Z'
 jobs:
 - id: method
   topic_id: method
@@ -331,9 +331,9 @@ jobs:
   - CG
   prompt_hash: 43d4681fedc521ad
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-02T17:30:37Z'
+  updated_at: '2026-12-02T19:28:29Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -613,9 +613,9 @@ jobs:
   - CG
   prompt_hash: 8c4b3fcf46c3764d
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-02T17:30:22Z'
+  updated_at: '2026-12-02T19:28:29Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -844,9 +844,9 @@ jobs:
   - SY
   prompt_hash: 6a2aacb426a330d7
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-02T17:31:37Z'
+  updated_at: '2026-12-02T19:28:29Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1010,9 +1010,9 @@ jobs:
   - MA
   prompt_hash: 4b3268598511bf89
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-02T17:31:37Z'
+  updated_at: '2026-12-02T19:28:29Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1076,9 +1076,9 @@ jobs:
   - AI
   prompt_hash: 81b57bc1a92ff3b6
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-02T17:32:40Z'
+  updated_at: '2026-12-02T19:28:29Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1255,6 +1255,6 @@ jobs:
   - HC
   prompt_hash: 5b4994172067c814
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-02T17:32:25Z'
+  updated_at: '2026-12-02T19:28:30Z'

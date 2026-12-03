@@ -25,6 +25,11 @@
     title: 'DepthBenchCAD: When Does Deeper Auditing Yield More Reliable Conclusions?'
     url: https://arxiv.org/abs/2609.15122v1
     title_zh: DepthBenchCAD：深度审计何时能带来更可靠的结论？
+  - id: vista-cad-vision-informed-structured-text-to-parametric-cad-2026
+    title: 'VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic
+      Verification'
+    url: https://arxiv.org/abs/2612.02631v1
+    title_zh: VISTA-CAD：视觉信息引导的结构化文本到参数化CAD与确定性验证
   year: 2026
   preview: /assets/papers/benchcad-a-comprehensive-industry-standard-benchmark-for-p-2026/teaser.png
   description_zh: BenchCAD包含17900个CadQuery程序，覆盖106个工业零件族，用于评估多模态LLM的程序化CAD能力。
@@ -1645,3 +1650,27 @@
   name_zh: PySWBench
   description_zh: 大语言模型（LLMs）和智能体现在能够从文本描述和工程图纸生成CAD模型，因此对其建模能力的评估日益重要。几何相似性可以捕捉整体形状差异，但很少能揭示具体设计需求是否得到满足，以及建模错误出现在何处。我们提出了PySWBench，一个面向常见机械零件的原生CAD基准，涵盖从文本到CAD、从图纸到CAD以及族内修改任务。我们的数据管道从SolidWorks零件恢复建模程序，并验证重建后的模型，同时PySW提供建模和检查工具。一个评估智能体结合建模程序、执行日志和原生模型来检查设计需求，评估六个过程维度，并追踪错误来源及其下游影响。我们在150个零件和40个修改任务上评估了七个LLM，同时评估了两种模型与两种智能体框架的搭配组合。所有模型在图纸上的需求满足率均低于文本，其中需求解释和尺寸设置是共同的薄弱环节。过程分析将部分尺寸和轮廓错误与需求理解错误联系起来，并展示了规划错误如何影响后续特征构建。基于反馈的修订提高了需求满足率，但收益取决于模型与框架的配对，并且可能伴随新的错误。与人工标注相比，我们的评估器在两个测试集上分别达到99.35%和93.67%的准确率，且在所评估方法中具有最低的漏报率和误报率。
   notes_zh: 派生自论文：PySWBench：原生CAD生成基准与智能体化评估
+- id: paper-primasm-a-benchmark-and-learning-framework-for-primitive-ge-2026
+  name: PrimAsm
+  description: In parametric CAD, assembly intent is specified through primitive geometric
+    constraints, such as coincident and concentric relations between boundary-representation
+    (B-Rep) entities. Existing learning-based assembly methods predict either g...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2612.03120v1
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: PrimAsm: A Benchmark and Learning Framework for Primitive
+    Geometric Constraint Prediction in CAD Assembly'
+  related_papers:
+  - id: primasm-a-benchmark-and-learning-framework-for-primitive-ge-2026
+    title: 'PrimAsm: A Benchmark and Learning Framework for Primitive Geometric Constraint
+      Prediction in CAD Assembly'
+    url: https://arxiv.org/abs/2612.03120v1
+    title_zh: PrimAsm：CAD装配中基本几何约束预测的基准与学习框架
+  name_zh: PrimAsm
+  description_zh: 在参数化CAD中，装配意图通过基本几何约束（例如边界表示（B-Rep）实体之间的重合关系和同心关系）来指定。现有基于学习的装配方法预测的是全局零件位姿或关节/配合标签，而不是几何约束求解器所使用的特定B-Rep实体之间的基本关系。我们提出基本几何约束预测这一结构化任务：输入位于其局部坐标系中的两个B-Rep零件，无需访问其装配后的相对位姿，预测一组带类型的跨零件面-对面约束及其相关对齐属性。我们构建了PrimAsm，这是一个大规模基准，包含88.4万个导出为STEP格式的CAD零件实例，以及180万个由设计师编写的原生零件间约束，涵盖七种基本类型。我们进一步提出GeCoNet，它结合了拓扑感知的B-Rep编码器、学习得到的类型无关Top-K面提议模块，以及类型感知的关系解码器，用于预测候选跨零件面-对面约束的类型及相关对齐属性。在PrimAsm的面级评估轨道上，GeCoNet与AAGNet结合实现了73.02%的召回率和54.48%的CoverAcc。在推理时，GeCoNet几乎不受输入零件独立旋转的影响，在额外随机平移下仅出现适度下降，且无需重新训练或微调。
+  notes_zh: 派生自论文：PrimAsm：CAD装配中基本几何约束预测的基准与学习框架
+  year: 2026
+  preview: /assets/placeholder.svg

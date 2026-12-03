@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-02T19:28:17Z'
+generated_at: '2026-12-03T23:05:36Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2451,4 +2451,28 @@ assignments:
   - theory
   - system
   confidence: 0.68
+  evidence: method
+- paper_id: vista-cad-vision-informed-structured-text-to-parametric-cad-2026
+  primary: benchmark
+  secondary:
+  - system
+  - method
+  - application
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: primasm-a-benchmark-and-learning-framework-for-primitive-ge-2026
+  primary: benchmark
+  secondary:
+  - method
+  - system
+  - theory
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: brepfacetgen-reverse-engineering-b-reps-by-generative-face-2026
+  primary: method
+  secondary:
+  - system
+  - application
+  - benchmark
+  confidence: 0.37
   evidence: method

@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-03T23:05:36Z'
+generated_at: '2026-12-04T12:19:43Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2476,3 +2476,19 @@ assignments:
   - benchmark
   confidence: 0.37
   evidence: method
+- paper_id: comica-a-system-for-collaborative-multimodal-iteration-in-c-2026
+  primary: system
+  secondary:
+  - benchmark
+  - method
+  - theory
+  confidence: 0.66
+  evidence: system
+- paper_id: cadagentbench-benchmarking-llm-agents-on-end-to-end-mechani-2026
+  primary: benchmark
+  secondary:
+  - method
+  - application
+  - system
+  confidence: 0.67
+  evidence: benchmark

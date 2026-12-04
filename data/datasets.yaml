@@ -1673,4 +1673,4 @@
   description_zh: 在参数化CAD中，装配意图通过基本几何约束（例如边界表示（B-Rep）实体之间的重合关系和同心关系）来指定。现有基于学习的装配方法预测的是全局零件位姿或关节/配合标签，而不是几何约束求解器所使用的特定B-Rep实体之间的基本关系。我们提出基本几何约束预测这一结构化任务：输入位于其局部坐标系中的两个B-Rep零件，无需访问其装配后的相对位姿，预测一组带类型的跨零件面-对面约束及其相关对齐属性。我们构建了PrimAsm，这是一个大规模基准，包含88.4万个导出为STEP格式的CAD零件实例，以及180万个由设计师编写的原生零件间约束，涵盖七种基本类型。我们进一步提出GeCoNet，它结合了拓扑感知的B-Rep编码器、学习得到的类型无关Top-K面提议模块，以及类型感知的关系解码器，用于预测候选跨零件面-对面约束的类型及相关对齐属性。在PrimAsm的面级评估轨道上，GeCoNet与AAGNet结合实现了73.02%的召回率和54.48%的CoverAcc。在推理时，GeCoNet几乎不受输入零件独立旋转的影响，在额外随机平移下仅出现适度下降，且无需重新训练或微调。
   notes_zh: 派生自论文：PrimAsm：CAD装配中基本几何约束预测的基准与学习框架
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/primasm-a-benchmark-and-learning-framework-for-primitive-ge-2026/teaser.png

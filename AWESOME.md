@@ -121,10 +121,12 @@ A curated hub for AI papers, datasets, projects, and research for CAD, parametri
 | 2026 | 37.2 | method | [CvxNet: Learnable Convex Decomposition](https://openaccess.thecvf.com/content_CVPR_2020/papers/Deng_CvxNet_Learnable_Convex_Decomposition_CVPR_2020_paper.pdf) |  |
 | 2026 | 37 | method | [VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification](https://arxiv.org/abs/2612.02631v1) | Large language models (LLMs) can generate parametric CAD programs from text and images, but the generated programs often contain geometric errors. These errors can be made worse b... |
 | 2026 | 36.9 | method | [PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation](https://arxiv.org/abs/2611.40526v1) | Large language models (LLMs) and agents can now generate CAD models from text descriptions and engineering drawings, making the assessment of their modeling capabilities increasin... |
+| 2026 | 36.2 | method | [COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design](https://arxiv.org/abs/2612.05143v1) | We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an... |
 | 2026 | 36 | method | [Compatibility and Accuracy Verification of CADmesh-Based Complex Geometry Modeling in Geant4](https://arxiv.org/abs/2606.06508v1) | Evaluates CADmesh (STL/OBJ) import in Geant4, showing 100% success, low volume error, and a general interface reducing code lines. |
 | 2026 | 35.6 | method | [SplineNet: An Isogeometric Deep Learning Method for Complex Shells](https://arxiv.org/abs/2607.06026v1) | SplineNet integrates isogeometric analysis with deep learning for seamless CAD/CAE of complex shell structures using spline representations. |
 | 2026 | 35.4 | method | [HPNet: Deep Primitive Segmentation Using Hybrid Representations](http://openaccess.thecvf.com/content/ICCV2021/papers/Yan_HPNet_Deep_Primitive_Segmentation_Using_Hybrid_Representations_ICCV_2021_paper.pdf) |  |
 | 2026 | 35.4 | method | [Learning Shape Abstractions by Assembling Volumetric Primitives](https://openaccess.thecvf.com/content_cvpr_2017/papers/Tulsiani_Learning_Shape_Abstractions_CVPR_2017_paper.pdf) |  |
+| 2026 | 33.7 | method | [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/abs/2612.06015v1) | Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulati... |
 | 2026 | 33 | method | [Encoded but Not Actionable: Auditing the Decode-Generate-Steer Gap in Frozen LLMs for Geometric Constraints](https://arxiv.org/abs/2608.17843v1) | Large language models (LLMs) have demonstrated strong performance on structured reasoning tasks, but what they encode and whether it informs model behavior remain unclear. We inve... |
 | 2026 | 32.7 | method | [Engineering Sketch Generation for Computer-Aided Design](https://openaccess.thecvf.com/content/CVPR2021W/SketchDL/papers/Willis_Engineering_Sketch_Generation_for_Computer-Aided_Design_CVPRW_2021_paper.pdf) |  |
 | 2026 | 32.7 | method | [VQ-CAD: Computer-Aided Design model generation with vector quantized diffusion](https://www.sciencedirect.com/science/article/pii/S016783962400061X) |  |
@@ -341,4 +343,4 @@ A curated hub for AI papers, datasets, projects, and research for CAD, parametri
 
 ---
 
-Total papers: **329**.
+Total papers: **331**.

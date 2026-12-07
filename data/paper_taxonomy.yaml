@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-06T05:05:36Z'
+generated_at: '2026-12-07T05:31:53Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2471,9 +2471,9 @@ assignments:
 - paper_id: brepfacetgen-reverse-engineering-b-reps-by-generative-face-2026
   primary: method
   secondary:
+  - benchmark
   - system
   - application
-  - benchmark
   confidence: 0.37
   evidence: method
 - paper_id: comica-a-system-for-collaborative-multimodal-iteration-in-c-2026
@@ -2492,3 +2492,11 @@ assignments:
   - system
   confidence: 0.67
   evidence: benchmark
+- paper_id: one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
+  primary: method
+  secondary:
+  - survey
+  - application
+  - benchmark
+  confidence: 0.66
+  evidence: method

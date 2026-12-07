@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-06T05:05:45Z'
+generated_at: '2026-12-07T05:31:59Z'
 jobs:
 - id: method
   topic_id: method
@@ -325,6 +325,7 @@ jobs:
   - brepfacetgen-reverse-engineering-b-reps-by-generative-face-2026
   - comica-a-system-for-collaborative-multimodal-iteration-in-c-2026
   - cadagentbench-benchmarking-llm-agents-on-end-to-end-mechani-2026
+  - one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
   top_tags:
   - CV
   - AI
@@ -334,11 +335,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: f51b709ae64bf7be
+  prompt_hash: 444f17ba3f138271
   status: done
-  attempts: 3
+  attempts: 1
   error: ''
-  updated_at: '2026-12-06T05:05:49Z'
+  updated_at: '2026-12-07T05:33:03Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -612,6 +613,7 @@ jobs:
   - brepfacetgen-reverse-engineering-b-reps-by-generative-face-2026
   - comica-a-system-for-collaborative-multimodal-iteration-in-c-2026
   - cadagentbench-benchmarking-llm-agents-on-end-to-end-mechani-2026
+  - one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
   top_tags:
   - CV
   - AI
@@ -621,11 +623,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: deedc2cb0c90804b
+  prompt_hash: 49f926700c15c59a
   status: done
-  attempts: 3
+  attempts: 1
   error: ''
-  updated_at: '2026-12-06T05:05:50Z'
+  updated_at: '2026-12-07T05:32:59Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -859,9 +861,9 @@ jobs:
   - SY
   prompt_hash: 129181fab8160d9d
   status: done
-  attempts: 3
+  attempts: 4
   error: ''
-  updated_at: '2026-12-06T05:05:50Z'
+  updated_at: '2026-12-07T05:32:59Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1027,9 +1029,9 @@ jobs:
   - MA
   prompt_hash: 9c1b803339642571
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-06T05:06:49Z'
+  updated_at: '2026-12-07T05:32:59Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1086,16 +1088,17 @@ jobs:
   - marr-revisited-2d-3d-alignment-via-surface-normal-predictio-2016
   - scene-recomposition-by-learning-based-icp-2018
   - encoded-but-not-actionable-auditing-the-decode-generate-ste-2026
+  - one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
   top_tags:
   - GR
   - RO
   - CV
   - AI
-  prompt_hash: 81b57bc1a92ff3b6
+  prompt_hash: 597bb967bf8d8662
   status: done
-  attempts: 6
+  attempts: 1
   error: ''
-  updated_at: '2026-12-06T05:05:50Z'
+  updated_at: '2026-12-07T05:34:03Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1264,6 +1267,7 @@ jobs:
   - vista-cad-vision-informed-structured-text-to-parametric-cad-2026
   - brepfacetgen-reverse-engineering-b-reps-by-generative-face-2026
   - cadagentbench-benchmarking-llm-agents-on-end-to-end-mechani-2026
+  - one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
   top_tags:
   - CV
   - LG
@@ -1273,8 +1277,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: bce72c1fa8ed9cb4
+  prompt_hash: 46aaa33a3644837d
   status: done
-  attempts: 3
+  attempts: 1
   error: ''
-  updated_at: '2026-12-06T05:05:50Z'
+  updated_at: '2026-12-07T05:34:30Z'

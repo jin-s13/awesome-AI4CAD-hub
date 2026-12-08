@@ -30,7 +30,7 @@ citation signals, TLDRs, deep analysis notes, and literature-review style summar
 
 - Papers indexed: **332**
 - Datasets indexed: **64**
-- Papers with deep analysis: **132**
+- Papers with deep analysis: **133**
 - Papers matched with OpenAlex metadata: **0**
 - Research runs: **0**
 

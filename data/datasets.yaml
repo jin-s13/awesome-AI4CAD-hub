@@ -1674,3 +1674,29 @@
   notes_zh: 派生自论文：PrimAsm：CAD装配中基本几何约束预测的基准与学习框架
   year: 2026
   preview: /assets/papers/primasm-a-benchmark-and-learning-framework-for-primitive-ge-2026/teaser.png
+- id: paper-vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
+  name: VidCADeau
+  description: Recovering editable parametric CAD models from video requires inferring
+    not only object geometry but also the modeling operations supported by different
+    viewpoints. We introduce VidCADeau, an operation-grounded framework that generates
+    exec...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2612.10776v1
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: VidCADeau: Operation-Grounded Video-to-CAD Generation
+    with Human-Derived Camera Motion'
+  related_papers:
+  - id: vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
+    title: 'VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived
+      Camera Motion'
+    url: https://arxiv.org/abs/2612.10776v1
+    title_zh: VidCADeau：基于操作锚定的视频到CAD生成，利用源自人类手持检查的相机运动
+  name_zh: VidCADeau
+  description_zh: 从视频中恢复可编辑的参数化CAD模型，不仅需要推断对象几何形状，还需要推断不同视点所支持的建模操作。我们提出了VidCADeau，一个基于操作锚定的框架，可从移动相机观测中生成可执行的CadQuery程序。我们的方法将姿态条件下的多视图编码器与因果操作条件下的视觉检索相结合，使自回归代码模型能够访问与不断演化的CAD程序相关的视觉证据。为了进一步锚定该过程，我们引入了从经验证编辑的源CAD程序中推导出的反事实监督，在训练期间提供空间证据目标和操作视图可观测性监督。我们还利用从真实人类手持检查中重建的相机轨迹，构建了一个包含9,796段合成100帧CAD视频的数据集。在1,088个独立验证有效的参考对象上，我们的完整模型取得了严格计分有效性$95.08
+    \pm 1.88\%$，真值帧F-score@0.05为$0.2045 \pm 0.0169$（两个独立训练种子的平均值$\pm$样本标准差），在四种主要VidCADeau配置和四种外部基线中平均值为最高。通过在原始坐标系中评估几何形状，我们明确考虑了对象尺度和放置的差异，补充了传统的形状归一化评估。
+  notes_zh: 派生自论文：VidCADeau：基于操作锚定的视频到CAD生成，利用源自人类手持检查的相机运动
+  year: 2026
+  preview: /assets/placeholder.svg

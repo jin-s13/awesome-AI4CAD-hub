@@ -1699,4 +1699,4 @@
     \pm 1.88\%$，真值帧F-score@0.05为$0.2045 \pm 0.0169$（两个独立训练种子的平均值$\pm$样本标准差），在四种主要VidCADeau配置和四种外部基线中平均值为最高。通过在原始坐标系中评估几何形状，我们明确考虑了对象尺度和放置的差异，补充了传统的形状归一化评估。
   notes_zh: 派生自论文：VidCADeau：基于操作锚定的视频到CAD生成，利用源自人类手持检查的相机运动
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026/teaser.png

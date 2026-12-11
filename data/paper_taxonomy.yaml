@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-10T12:22:59Z'
+generated_at: '2026-12-11T13:04:51Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2539,4 +2539,28 @@ assignments:
   - system
   - theory
   confidence: 0.67
+  evidence: method
+- paper_id: brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
+  primary: benchmark
+  secondary:
+  - method
+  - theory
+  - survey
+  confidence: 0.66
+  evidence: benchmark
+- paper_id: verireconformer-primitive-feature-decoupling-with-explicit-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - survey
+  confidence: 0.37
+  evidence: method
+- paper_id: 3d-coding-foundations-representations-methods-benchmarks-2026
+  primary: method
+  secondary:
+  - benchmark
+  - application
+  - system
+  confidence: 0.68
   evidence: method

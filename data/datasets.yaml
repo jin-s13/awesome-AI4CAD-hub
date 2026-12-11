@@ -1135,6 +1135,11 @@
   - id: uv-net-learning-from-boundary-representations-2020
     title: 'UV-Net: Learning from Boundary Representations'
     url: https://arxiv.org/abs/2006.10211
+  - id: verireconformer-primitive-feature-decoupling-with-explicit-2026
+    title: 'VeriReconFormer: Primitive-Feature Decoupling with Explicit Topology and
+      Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset'
+    url: https://arxiv.org/abs/2612.16564v1
+    title_zh: VeriReconFormer：在VeriBRep数据集上通过显式拓扑与长度进行基元-特征解耦的B-Rep到CAD序列重建
   name_zh: UV-Net
   description_zh: 我们提出了UV-Net，一种新颖的神经网络架构和表示方法，旨在直接处理来自3D CAD模型的边界表示（B-rep）数据。B-rep格式广泛应用于设计、仿真和制造行业，以实现复杂而精确的CAD建模操作。然而，由于数据结构的复杂性及其对连续非欧几里得几何实体和离散拓扑实体的支持，B-rep数据在使用现代机器学习时面临一些独特挑战。在本文中，我们提出了一种统一的B-rep数据表示方法，该方法利用曲线和曲面的U和V参数域来建模几何，并利用邻接图显式建模拓扑。这产生了一种独特且高效的网络架构UV-Net，它以计算和内存高效的方式耦合了图像卷积神经网络和图卷积神经网络。为了辅助未来研究，我们提供了一个合成标注的B-rep数据集SolidLetters，该数据集源自人工设计的字体，并在几何和拓扑上具有变化。最后，我们证明UV-Net能够在五个数据集上泛化到监督和无监督任务，同时优于点云、体素和网格等替代3D形状表示。
   notes_zh: 派生自论文：UV-Net：从边界表示中学习
@@ -1700,3 +1705,48 @@
   notes_zh: 派生自论文：VidCADeau：基于操作锚定的视频到CAD生成，利用源自人类手持检查的相机运动
   year: 2026
   preview: /assets/papers/vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026/teaser.png
+- id: paper-verireconformer-primitive-feature-decoupling-with-explicit-2026
+  name: VeriReconFormer
+  description: Recovering a parametric CAD model from its boundary representation
+    means inferring the sequence of modelling operations behind a shape that stores
+    only its final geometry, and that sequence is what makes a model editable rather
+    than merely ...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2612.16564v1
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: VeriReconFormer: Primitive-Feature Decoupling with Explicit
+    Topology and Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset'
+  related_papers:
+  - id: verireconformer-primitive-feature-decoupling-with-explicit-2026
+    title: 'VeriReconFormer: Primitive-Feature Decoupling with Explicit Topology and
+      Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset'
+    url: https://arxiv.org/abs/2612.16564v1
+    title_zh: VeriReconFormer：在VeriBRep数据集上通过显式拓扑与长度进行基元-特征解耦的B-Rep到CAD序列重建
+  name_zh: VeriReconFormer
+  description_zh: 从边界表示恢复参数化CAD模型，意味着推断一个只存储最终几何形状背后的建模操作序列；正是这一序列使模型可编辑，而不仅仅是可查看。近期的序列生成器能够生成此类操作，但问题的三个属性仍留给网络自行学习：应当约束哪些面与哪些面相互关注的拓扑结构、宏观基元与微观特征之间的尺度分离，以及序列长度。本文提出VeriReconFormer，将这三个属性设为显式而非学习得到。BRepFormer将四种几何偏置注入图引导Transformer的注意力分数：拓扑距离、欧氏距离、法向量夹角和边凸性。它将这些偏置与一个独立于拓扑图的网格空间模态配对，并通过门控早期融合与交叉注意力晚期融合与B-Rep特征对齐。一个经边际松弛去相关损失训练的非对称投影头，将尺度分离转变为架构约束而非涌现属性。SeqDecoder从可学习查询中并行解码每个位置，因此每一步都不依赖其前一步，并通过预测命令上的软门控偏置选择每一步的参数空间。专门的长度头提供终止位置作为监督目标；过度生成率在300K子集上从24.10%降至0.18%，在一百万数据上降至0.04%，同时命令准确率和几何质量保持不变。在VeriBRep的一百万数据对上，VeriReconFormer在全部七项指标上均优于Brep2Seq和UV-Net，将特征参数准确率从69.52%提升至80.81%，精确命令序列匹配率达到93.61%，体积IoU达到0.8158。
+  notes_zh: 派生自论文：VeriReconFormer：在VeriBRep数据集上通过显式拓扑与长度进行基元-特征解耦的B-Rep到CAD序列重建
+  year: 2026
+  preview: /assets/placeholder.svg
+- id: paper-3d-coding-foundations-representations-methods-benchmarks-2026
+  name: 3D Coding
+  description: Modern 3D generative models produce realistic meshes, radiance fields,
+    and Gaussian splats, but these outputs lack explicit structure for editing, simulation,
+    and manufacturing. 3D coding instead represents spatial and dynamic content as
+    ex...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2612.17181v1
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: 3D Coding: Foundations, Representations, Methods, Benchmarks,
+    and Applications'
+  related_papers:
+  - id: 3d-coding-foundations-representations-methods-benchmarks-2026
+    title: '3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications'
+    url: https://arxiv.org/abs/2612.17181v1
+  year: 2026
+  preview: /assets/placeholder.svg

@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-10T12:23:06Z'
+generated_at: '2026-12-11T13:04:57Z'
 jobs:
 - id: method
   topic_id: method
@@ -331,6 +331,9 @@ jobs:
   - cadeau-multimodal-generation-of-cad-models-from-text-and-im-2026
   - vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
   - unicon-unified-constraint-set-learning-for-parametric-cad-a-2026
+  - brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
+  - verireconformer-primitive-feature-decoupling-with-explicit-2026
+  - 3d-coding-foundations-representations-methods-benchmarks-2026
   top_tags:
   - CV
   - AI
@@ -340,11 +343,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 0d9a4d2b46c8dd48
+  prompt_hash: 5d7d87625eaccc6c
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-10T12:23:09Z'
+  updated_at: '2026-12-11T13:06:10Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -624,6 +627,9 @@ jobs:
   - cadeau-multimodal-generation-of-cad-models-from-text-and-im-2026
   - vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
   - unicon-unified-constraint-set-learning-for-parametric-cad-a-2026
+  - brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
+  - verireconformer-primitive-feature-decoupling-with-explicit-2026
+  - 3d-coding-foundations-representations-methods-benchmarks-2026
   top_tags:
   - CV
   - AI
@@ -633,11 +639,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 99c9a376c100bbb3
+  prompt_hash: 476dc0d8a2be8fe7
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-10T12:23:09Z'
+  updated_at: '2026-12-11T13:05:59Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -864,6 +870,7 @@ jobs:
   - cadeau-multimodal-generation-of-cad-models-from-text-and-im-2026
   - vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
   - unicon-unified-constraint-set-learning-for-parametric-cad-a-2026
+  - 3d-coding-foundations-representations-methods-benchmarks-2026
   top_tags:
   - CV
   - AI
@@ -873,11 +880,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: d8a5392e478f64fb
+  prompt_hash: 7802d3fdf9a0a3ae
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-10T12:23:09Z'
+  updated_at: '2026-12-11T13:07:27Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1034,6 +1041,8 @@ jobs:
   - comica-a-system-for-collaborative-multimodal-iteration-in-c-2026
   - compact-csg-abstraction-of-3d-shapes-with-differentiable-hal-2026
   - unicon-unified-constraint-set-learning-for-parametric-cad-a-2026
+  - brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
+  - verireconformer-primitive-feature-decoupling-with-explicit-2026
   top_tags:
   - CV
   - AI
@@ -1043,11 +1052,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: 9132861d79de214e
+  prompt_hash: 55458415376e5160
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-10T12:23:09Z'
+  updated_at: '2026-12-11T13:07:25Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1106,16 +1115,18 @@ jobs:
   - encoded-but-not-actionable-auditing-the-decode-generate-ste-2026
   - one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
   - compact-csg-abstraction-of-3d-shapes-with-differentiable-hal-2026
+  - brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
+  - verireconformer-primitive-feature-decoupling-with-explicit-2026
   top_tags:
   - GR
   - RO
   - CV
   - AI
-  prompt_hash: 73fca9101f61c92d
+  prompt_hash: bb52c865d3827ed3
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-10T12:23:09Z'
+  updated_at: '2026-12-11T13:08:37Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1288,6 +1299,7 @@ jobs:
   - samcad-text-guided-understanding-of-cad-drawings-across-ras-2026
   - cadeau-multimodal-generation-of-cad-models-from-text-and-im-2026
   - vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
+  - 3d-coding-foundations-representations-methods-benchmarks-2026
   top_tags:
   - CV
   - LG
@@ -1297,8 +1309,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: 421b244d2d7eb0f2
+  prompt_hash: fef7ead89157c49b
   status: done
-  attempts: 2
+  attempts: 1
   error: ''
-  updated_at: '2026-12-10T12:23:09Z'
+  updated_at: '2026-12-11T13:08:47Z'

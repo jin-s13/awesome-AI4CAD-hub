@@ -1729,7 +1729,7 @@
   description_zh: 从边界表示恢复参数化CAD模型，意味着推断一个只存储最终几何形状背后的建模操作序列；正是这一序列使模型可编辑，而不仅仅是可查看。近期的序列生成器能够生成此类操作，但问题的三个属性仍留给网络自行学习：应当约束哪些面与哪些面相互关注的拓扑结构、宏观基元与微观特征之间的尺度分离，以及序列长度。本文提出VeriReconFormer，将这三个属性设为显式而非学习得到。BRepFormer将四种几何偏置注入图引导Transformer的注意力分数：拓扑距离、欧氏距离、法向量夹角和边凸性。它将这些偏置与一个独立于拓扑图的网格空间模态配对，并通过门控早期融合与交叉注意力晚期融合与B-Rep特征对齐。一个经边际松弛去相关损失训练的非对称投影头，将尺度分离转变为架构约束而非涌现属性。SeqDecoder从可学习查询中并行解码每个位置，因此每一步都不依赖其前一步，并通过预测命令上的软门控偏置选择每一步的参数空间。专门的长度头提供终止位置作为监督目标；过度生成率在300K子集上从24.10%降至0.18%，在一百万数据上降至0.04%，同时命令准确率和几何质量保持不变。在VeriBRep的一百万数据对上，VeriReconFormer在全部七项指标上均优于Brep2Seq和UV-Net，将特征参数准确率从69.52%提升至80.81%，精确命令序列匹配率达到93.61%，体积IoU达到0.8158。
   notes_zh: 派生自论文：VeriReconFormer：在VeriBRep数据集上通过显式拓扑与长度进行基元-特征解耦的B-Rep到CAD序列重建
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/verireconformer-primitive-feature-decoupling-with-explicit-2026/teaser.png
 - id: paper-3d-coding-foundations-representations-methods-benchmarks-2026
   name: 3D Coding
   description: Modern 3D generative models produce realistic meshes, radiance fields,
@@ -1748,5 +1748,12 @@
   - id: 3d-coding-foundations-representations-methods-benchmarks-2026
     title: '3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications'
     url: https://arxiv.org/abs/2612.17181v1
+    title_zh: 3D 编程：基础、表示、方法、基准与应用
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/3d-coding-foundations-representations-methods-benchmarks-2026/teaser.png
+  name_zh: 3D 编程
+  description_zh: 现代 3D 生成模型能生成逼真的网格、辐射场和高斯溅射，但这些输出缺乏用于编辑、模拟和制造的显式结构。3D 编程则将空间和动态内容表示为可执行程序，由宿主软件将其转化为几何、外观和行为。该领域发展迅速，但仍分散在不同社区之间，缺乏统一的表述和评估标准。本文对
+    3D 编程进行了统一表述和分类，涵盖草图、参数化 CAD、程序化几何、着色器、铰接物理、交互式场景、动画脚本和世界状态转换。针对生成、重建、编辑和库学习，我们将代码预训练、监督微调、执行引导的强化学习以及可微分或符号搜索与多轮编程智能体及
+    Code World Models 联系起来。我们整理了 50 个数据集和 71 个基准，确定了导致报告分数难以比较的四个因素（执行过滤、额外目标线索、共享程序模板和几何归一化），并提出了一种反事实协议，用于测试生成的程序在编辑后是否保持其设计意图。最后，我们分析了在工程、BIM、机器人与自动驾驶、Web
+    3D 与游戏以及视觉媒体中的应用，并讨论了前沿模型、快速与深思熟虑的推理、数据规模化、评估，以及与原生 3D 生成、视频世界模型和具身 AI 的联系等开放问题。
+  notes_zh: 派生自论文：3D 编程：基础、表示、方法、基准与应用

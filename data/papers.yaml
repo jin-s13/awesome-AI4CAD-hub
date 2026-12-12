@@ -2807,7 +2807,7 @@
     status: planned
     run_status: planned
     report: resource/cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026/research.md
-    queued_at: '2026-12-11T13:04:53Z'
+    queued_at: '2026-12-12T13:10:53Z'
   seed_expanded: true
   taxonomy:
     primary: benchmark
@@ -3434,7 +3434,7 @@
     status: planned
     run_status: planned
     report: resource/cadfit-precise-mesh-to-cad-program-generation-with-hybrid-o-2026/research.md
-    queued_at: '2026-12-11T13:04:53Z'
+    queued_at: '2026-12-12T13:10:53Z'
   seed_expanded: true
   taxonomy:
     primary: benchmark
@@ -11973,7 +11973,7 @@
     status: planned
     run_status: planned
     report: resource/towards-high-fidelity-cad-generation-via-llm-driven-program-2026/research.md
-    queued_at: '2026-12-11T13:04:53Z'
+    queued_at: '2026-12-12T13:10:53Z'
   seed_expanded: true
   taxonomy:
     primary: method
@@ -47637,7 +47637,7 @@
     status: planned
     run_status: planned
     report: resource/hiercad-hierarchical-text-to-cad-design-via-structure-align-2026/research.md
-    queued_at: '2026-12-11T13:04:53Z'
+    queued_at: '2026-12-12T13:10:53Z'
 - id: text-aided-multi-modal-panoptic-symbol-spotting-for-cad-floo-2026
   title: Text-Aided Multi-Modal Panoptic Symbol Spotting for CAD Floor Plan Drawings
   authors:
@@ -57743,3 +57743,8 @@
     - system
     confidence: 0.68
     evidence: method
+  title_cn: 3D 编程：基础、表示、方法、基准与应用
+  abstract_cn: 现代 3D 生成模型能生成逼真的网格、辐射场和高斯溅射，但这些输出缺乏用于编辑、模拟和制造的显式结构。3D 编程则将空间和动态内容表示为可执行程序，由宿主软件将其转化为几何、外观和行为。该领域发展迅速，但仍分散在不同社区之间，缺乏统一的表述和评估标准。本文对
+    3D 编程进行了统一表述和分类，涵盖草图、参数化 CAD、程序化几何、着色器、铰接物理、交互式场景、动画脚本和世界状态转换。针对生成、重建、编辑和库学习，我们将代码预训练、监督微调、执行引导的强化学习以及可微分或符号搜索与多轮编程智能体及
+    Code World Models 联系起来。我们整理了 50 个数据集和 71 个基准，确定了导致报告分数难以比较的四个因素（执行过滤、额外目标线索、共享程序模板和几何归一化），并提出了一种反事实协议，用于测试生成的程序在编辑后是否保持其设计意图。最后，我们分析了在工程、BIM、机器人与自动驾驶、Web
+    3D 与游戏以及视觉媒体中的应用，并讨论了前沿模型、快速与深思熟虑的推理、数据规模化、评估，以及与原生 3D 生成、视频世界模型和具身 AI 的联系等开放问题。

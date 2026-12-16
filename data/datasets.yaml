@@ -597,6 +597,10 @@
       in Computer-Aided Design'
     url: ''
     title_zh: HG-CAD：面向计算机辅助设计的层级图学习用于材料预测与推荐
+  - id: mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
+    title: 'MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation'
+    url: https://arxiv.org/abs/2612.24648v1
+    title_zh: MATE-CAD：面向CAD生成的机械装配测试与评估
   year: 2020
   preview: /assets/papers/fusion-360-gallery-a-dataset-and-environment-for-programmat-2020/teaser.png
   name_zh: HG-CAD
@@ -1757,3 +1761,25 @@
     Code World Models 联系起来。我们整理了 50 个数据集和 71 个基准，确定了导致报告分数难以比较的四个因素（执行过滤、额外目标线索、共享程序模板和几何归一化），并提出了一种反事实协议，用于测试生成的程序在编辑后是否保持其设计意图。最后，我们分析了在工程、BIM、机器人与自动驾驶、Web
     3D 与游戏以及视觉媒体中的应用，并讨论了前沿模型、快速与深思熟虑的推理、数据规模化、评估，以及与原生 3D 生成、视频世界模型和具身 AI 的联系等开放问题。
   notes_zh: 派生自论文：3D 编程：基础、表示、方法、基准与应用
+- id: paper-can-vision-language-models-follow-the-references-in-architec-2026
+  name: Can Vision-Language Models Follow the References in Architectural Drawings?
+    A Benchmark of Grounded Links
+  description: 'Drawing sets are read by following links: a dimension gives the distance
+    between two elements, a code names a door, a callout bubble opens a detail on
+    another sheet. No drawing benchmark scores such links with boxes at both ends.
+    We present...'
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2612.24993v1
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: Can Vision-Language Models Follow the References in
+    Architectural Drawings? A Benchmark of Grounded Links'
+  related_papers:
+  - id: can-vision-language-models-follow-the-references-in-architec-2026
+    title: Can Vision-Language Models Follow the References in Architectural Drawings?
+      A Benchmark of Grounded Links
+    url: https://arxiv.org/abs/2612.24993v1
+  year: 2026
+  preview: /assets/placeholder.svg

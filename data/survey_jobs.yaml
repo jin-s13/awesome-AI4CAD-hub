@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-16T10:45:33Z'
+generated_at: '2026-12-17T04:08:35Z'
 jobs:
 - id: method
   topic_id: method
@@ -337,6 +337,7 @@ jobs:
   - can-vision-language-models-follow-the-references-in-architec-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
+  - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   top_tags:
   - CV
   - AI
@@ -346,11 +347,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 2fcbeee61d53c808
+  prompt_hash: 80e5e62639e64e02
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-16T10:46:33Z'
+  updated_at: '2026-12-17T04:09:35Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -636,6 +637,7 @@ jobs:
   - can-vision-language-models-follow-the-references-in-architec-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
+  - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   top_tags:
   - CV
   - AI
@@ -645,11 +647,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 01fede53a54eea70
+  prompt_hash: 6ead51a13476cee2
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-16T10:46:38Z'
+  updated_at: '2026-12-17T04:09:34Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -880,6 +882,7 @@ jobs:
   - can-vision-language-models-follow-the-references-in-architec-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
+  - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   top_tags:
   - CV
   - AI
@@ -889,11 +892,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: c6dd47001a83e20d
+  prompt_hash: db0df3c0338196c6
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-16T10:47:34Z'
+  updated_at: '2026-12-17T04:10:32Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1053,6 +1056,7 @@ jobs:
   - brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
   - verireconformer-primitive-feature-decoupling-with-explicit-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
+  - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   top_tags:
   - CV
   - AI
@@ -1062,11 +1066,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: d8e2e05050589f89
+  prompt_hash: 84e164d6282e2892
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-16T10:47:58Z'
+  updated_at: '2026-12-17T04:10:31Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1134,9 +1138,9 @@ jobs:
   - AI
   prompt_hash: bb52c865d3827ed3
   status: done
-  attempts: 6
+  attempts: 7
   error: ''
-  updated_at: '2026-12-16T10:47:34Z'
+  updated_at: '2026-12-17T04:10:31Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1323,6 +1327,6 @@ jobs:
   - HC
   prompt_hash: afaa6a1bde03a6d3
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-16T10:48:45Z'
+  updated_at: '2026-12-17T04:10:31Z'

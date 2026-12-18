@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-17T04:08:35Z'
+generated_at: '2026-12-18T03:28:27Z'
 jobs:
 - id: method
   topic_id: method
@@ -338,6 +338,8 @@ jobs:
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
+  - breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026
+  - augmentation-induced-invariances-for-contrastive-boundary-re-2026
   top_tags:
   - CV
   - AI
@@ -347,11 +349,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 80e5e62639e64e02
+  prompt_hash: 35d2f8af90850d52
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-17T04:09:35Z'
+  updated_at: '2026-12-18T03:29:45Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -638,6 +640,8 @@ jobs:
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
+  - breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026
+  - augmentation-induced-invariances-for-contrastive-boundary-re-2026
   top_tags:
   - CV
   - AI
@@ -647,11 +651,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 6ead51a13476cee2
+  prompt_hash: 7b5d8dfadb18ee71
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-17T04:09:34Z'
+  updated_at: '2026-12-18T03:29:43Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -883,6 +887,8 @@ jobs:
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
+  - breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026
+  - augmentation-induced-invariances-for-contrastive-boundary-re-2026
   top_tags:
   - CV
   - AI
@@ -892,11 +898,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: db0df3c0338196c6
+  prompt_hash: 1408af5b5d959833
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-17T04:10:32Z'
+  updated_at: '2026-12-18T03:30:49Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1057,6 +1063,8 @@ jobs:
   - verireconformer-primitive-feature-decoupling-with-explicit-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   - numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
+  - breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026
+  - augmentation-induced-invariances-for-contrastive-boundary-re-2026
   top_tags:
   - CV
   - AI
@@ -1066,11 +1074,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: 84e164d6282e2892
+  prompt_hash: 42b00b144e3903ce
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-17T04:10:31Z'
+  updated_at: '2026-12-18T03:31:04Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1138,9 +1146,9 @@ jobs:
   - AI
   prompt_hash: bb52c865d3827ed3
   status: done
-  attempts: 7
+  attempts: 8
   error: ''
-  updated_at: '2026-12-17T04:10:31Z'
+  updated_at: '2026-12-18T03:30:49Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1327,6 +1335,6 @@ jobs:
   - HC
   prompt_hash: afaa6a1bde03a6d3
   status: done
-  attempts: 2
+  attempts: 3
   error: ''
-  updated_at: '2026-12-17T04:10:31Z'
+  updated_at: '2026-12-18T03:30:49Z'

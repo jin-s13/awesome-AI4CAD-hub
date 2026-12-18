@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-17T04:08:29Z'
+generated_at: '2026-12-18T03:28:22Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2596,3 +2596,19 @@ assignments:
   - benchmark
   confidence: 0.68
   evidence: method
+- paper_id: breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - theory
+  confidence: 0.67
+  evidence: method
+- paper_id: augmentation-induced-invariances-for-contrastive-boundary-re-2026
+  primary: system
+  secondary:
+  - benchmark
+  - theory
+  - method
+  confidence: 0.66
+  evidence: system

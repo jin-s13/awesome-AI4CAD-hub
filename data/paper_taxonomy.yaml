@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-18T03:28:22Z'
+generated_at: '2026-12-19T03:23:46Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2485,13 +2485,13 @@ assignments:
   confidence: 0.66
   evidence: system
 - paper_id: cadagentbench-benchmarking-llm-agents-on-end-to-end-mechani-2026
-  primary: benchmark
+  primary: method
   secondary:
-  - method
+  - benchmark
+  - theory
   - application
-  - system
-  confidence: 0.67
-  evidence: benchmark
+  confidence: 0.68
+  evidence: method
 - paper_id: one-parametric-cad-for-a-whole-part-family-training-free-jo-2026
   primary: method
   secondary:
@@ -2575,9 +2575,9 @@ assignments:
 - paper_id: numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   primary: method
   secondary:
+  - benchmark
   - system
   - theory
-  - benchmark
   confidence: 0.68
   evidence: method
 - paper_id: mate-cad-mechanical-assembly-testing-and-evaluation-for-cad-2026

@@ -1808,4 +1808,4 @@
     prompts）并调用分割工具进行迭代细化。为评估局部细化的全局影响，我们引入一种新颖的3D执行反馈机制，比较当前完整的3D分区与候选3D分区，指导智能体的分区更新和终止决策。此外，我们构建了一个多轮工具交互轨迹数据集用于监督微调（SFT），随后通过基于3D执行奖励的组相对策略优化（GRPO）优化智能体的点提示策略。大量实验表明，BrepRevise在表面实例分割准确率和B-rep重建质量方面均优于最先进方法。
   notes_zh: 派生自论文：BrepRevise：基于3D反馈引导的表面实例细化的智能体网格到B-rep重建
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026/teaser.png

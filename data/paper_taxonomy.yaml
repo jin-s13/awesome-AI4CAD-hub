@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-19T03:23:46Z'
+generated_at: '2026-12-20T03:02:43Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2591,9 +2591,9 @@ assignments:
 - paper_id: numbers-matter-rethinking-numerical-reasoning-for-cad-gener-2026
   primary: method
   secondary:
+  - benchmark
   - system
   - theory
-  - benchmark
   confidence: 0.68
   evidence: method
 - paper_id: breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026

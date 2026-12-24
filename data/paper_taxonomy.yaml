@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-23T04:20:26Z'
+generated_at: '2026-12-24T04:23:57Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2636,3 +2636,11 @@ assignments:
   - method
   confidence: 0.37
   evidence: benchmark
+- paper_id: torchcad-a-differentiable-implicit-geometry-kernel-2026
+  primary: method
+  secondary:
+  - system
+  - theory
+  - benchmark
+  confidence: 0.36
+  evidence: method

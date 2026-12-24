@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-23T04:20:33Z'
+generated_at: '2026-12-24T04:24:02Z'
 jobs:
 - id: method
   topic_id: method
@@ -343,6 +343,7 @@ jobs:
   - physcad-physics-grounded-text-to-cad-benchmarking-and-prefe-2026
   - reft-recursive-reconstruction-of-parametric-feature-trees-f-2026
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
+  - torchcad-a-differentiable-implicit-geometry-kernel-2026
   top_tags:
   - CV
   - AI
@@ -352,11 +353,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 6709df459940420d
+  prompt_hash: 9a0ce1dd152c3ff9
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-23T04:21:33Z'
+  updated_at: '2026-12-24T04:25:06Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -648,6 +649,7 @@ jobs:
   - physcad-physics-grounded-text-to-cad-benchmarking-and-prefe-2026
   - reft-recursive-reconstruction-of-parametric-feature-trees-f-2026
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
+  - torchcad-a-differentiable-implicit-geometry-kernel-2026
   top_tags:
   - CV
   - AI
@@ -657,11 +659,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 4f6fbaaf0e1655c0
+  prompt_hash: b0e12b64d4d65171
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-23T04:21:44Z'
+  updated_at: '2026-12-24T04:25:11Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -895,6 +897,7 @@ jobs:
   - breprevise-agentic-mesh-to-b-rep-reconstruction-via-3d-feed-2026
   - augmentation-induced-invariances-for-contrastive-boundary-re-2026
   - physcad-physics-grounded-text-to-cad-benchmarking-and-prefe-2026
+  - torchcad-a-differentiable-implicit-geometry-kernel-2026
   top_tags:
   - CV
   - AI
@@ -904,11 +907,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: 1408af5b5d959833
+  prompt_hash: 68ccec176c62f1d9
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-23T04:21:33Z'
+  updated_at: '2026-12-24T04:26:00Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1075,6 +1078,7 @@ jobs:
   - physcad-physics-grounded-text-to-cad-benchmarking-and-prefe-2026
   - reft-recursive-reconstruction-of-parametric-feature-trees-f-2026
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
+  - torchcad-a-differentiable-implicit-geometry-kernel-2026
   top_tags:
   - CV
   - AI
@@ -1084,11 +1088,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: 016ffc4d71bcebd0
+  prompt_hash: 03d6ac22e9fd09e1
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-23T04:22:28Z'
+  updated_at: '2026-12-24T04:25:51Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1157,9 +1161,9 @@ jobs:
   - AI
   prompt_hash: d616bb8e528ac29a
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-23T04:22:51Z'
+  updated_at: '2026-12-24T04:25:51Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1347,6 +1351,6 @@ jobs:
   - HC
   prompt_hash: fd4435965d694db2
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-23T04:23:31Z'
+  updated_at: '2026-12-24T04:25:51Z'

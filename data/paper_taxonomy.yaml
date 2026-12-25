@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-24T04:23:57Z'
+generated_at: '2026-12-25T04:06:10Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2643,4 +2643,12 @@ assignments:
   - theory
   - benchmark
   confidence: 0.36
+  evidence: method
+- paper_id: where-ribs-meet-walls-junction-evidence-for-cad-agents-on-p-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - application
+  confidence: 0.68
   evidence: method

@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-25T04:06:10Z'
+generated_at: '2026-12-26T04:01:29Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2652,3 +2652,11 @@ assignments:
   - application
   confidence: 0.68
   evidence: method
+- paper_id: cadflow-evaluating-multimodal-agents-on-productivity-tasks-2026
+  primary: benchmark
+  secondary:
+  - application
+  - method
+  - system
+  confidence: 0.68
+  evidence: benchmark

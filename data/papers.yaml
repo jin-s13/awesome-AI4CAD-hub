@@ -123,16 +123,16 @@
       rank_range: 42
       profiles:
         balanced:
-          rank: 136
+          rank: 137
           score: 43.2
         citation_heavy:
           rank: 139
           score: 43.8
         method_repro_heavy:
-          rank: 170
+          rank: 173
           score: 49.1
         frontier_heavy:
-          rank: 128
+          rank: 131
           score: 57.4
         topic_heavy:
           rank: 140
@@ -692,7 +692,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 29
+      rank_range: 32
       profiles:
         balanced:
           rank: 104
@@ -701,7 +701,7 @@
           rank: 103
           score: 52.0
         method_repro_heavy:
-          rank: 121
+          rank: 124
           score: 53.4
         frontier_heavy:
           rank: 92
@@ -898,16 +898,16 @@
       rank_range: 40
       profiles:
         balanced:
-          rank: 168
+          rank: 171
           score: 39.4
         citation_heavy:
-          rank: 157
+          rank: 158
           score: 39.2
         method_repro_heavy:
-          rank: 188
+          rank: 191
           score: 46.9
         frontier_heavy:
-          rank: 148
+          rank: 151
           score: 54.6
         topic_heavy:
           rank: 165
@@ -1070,7 +1070,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 35
+      rank_range: 37
       profiles:
         balanced:
           rank: 77
@@ -1079,7 +1079,7 @@
           rank: 77
           score: 55.5
         method_repro_heavy:
-          rank: 104
+          rank: 106
           score: 54.6
         frontier_heavy:
           rank: 73
@@ -1280,7 +1280,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 35
+      rank_range: 34
       profiles:
         balanced:
           rank: 110
@@ -1289,7 +1289,7 @@
           rank: 116
           score: 49.2
         method_repro_heavy:
-          rank: 90
+          rank: 91
           score: 56.3
         frontier_heavy:
           rank: 94
@@ -1908,7 +1908,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 61
+      rank_range: 64
       profiles:
         balanced:
           rank: 96
@@ -1917,7 +1917,7 @@
           rank: 93
           score: 53.2
         method_repro_heavy:
-          rank: 142
+          rank: 145
           score: 51.6
         frontier_heavy:
           rank: 93
@@ -2312,7 +2312,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 46
+      rank_range: 49
       profiles:
         balanced:
           rank: 102
@@ -2321,7 +2321,7 @@
           rank: 91
           score: 53.5
         method_repro_heavy:
-          rank: 134
+          rank: 137
           score: 52.2
         frontier_heavy:
           rank: 88
@@ -2807,7 +2807,7 @@
     status: planned
     run_status: planned
     report: resource/cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026/research.md
-    queued_at: '2026-12-26T04:01:33Z'
+    queued_at: '2026-12-27T03:49:06Z'
   seed_expanded: true
   taxonomy:
     primary: benchmark
@@ -3434,7 +3434,7 @@
     status: planned
     run_status: planned
     report: resource/cadfit-precise-mesh-to-cad-program-generation-with-hybrid-o-2026/research.md
-    queued_at: '2026-12-26T04:01:33Z'
+    queued_at: '2026-12-27T03:49:06Z'
   seed_expanded: true
   taxonomy:
     primary: benchmark
@@ -4192,19 +4192,19 @@
       rank_range: 45
       profiles:
         balanced:
-          rank: 210
+          rank: 213
           score: 36.0
         citation_heavy:
-          rank: 179
+          rank: 181
           score: 36.0
         method_repro_heavy:
-          rank: 201
+          rank: 204
           score: 45.9
         frontier_heavy:
-          rank: 165
+          rank: 168
           score: 52.8
         topic_heavy:
-          rank: 203
+          rank: 205
           score: 26.9
     keyword_scores:
       AI for CAD: 0
@@ -4571,7 +4571,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 55
+      rank_range: 58
       profiles:
         balanced:
           rank: 113
@@ -4580,7 +4580,7 @@
           rank: 107
           score: 51.1
         method_repro_heavy:
-          rank: 155
+          rank: 158
           score: 50.6
         frontier_heavy:
           rank: 106
@@ -5189,7 +5189,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 66
+      rank_range: 69
       profiles:
         balanced:
           rank: 87
@@ -5198,7 +5198,7 @@
           rank: 78
           score: 55.5
         method_repro_heavy:
-          rank: 132
+          rank: 135
           score: 52.7
         frontier_heavy:
           rank: 79
@@ -5385,7 +5385,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 41
+      rank_range: 42
       profiles:
         balanced:
           rank: 58
@@ -5394,7 +5394,7 @@
           rank: 52
           score: 60.0
         method_repro_heavy:
-          rank: 83
+          rank: 84
           score: 57.2
         frontier_heavy:
           rank: 56
@@ -5585,7 +5585,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 16
+      rank_range: 17
       profiles:
         balanced:
           rank: 85
@@ -5594,7 +5594,7 @@
           rank: 89
           score: 54.1
         method_repro_heavy:
-          rank: 92
+          rank: 93
           score: 56.3
         frontier_heavy:
           rank: 76
@@ -5944,19 +5944,19 @@
       rank_range: 59
       profiles:
         balanced:
-          rank: 294
+          rank: 300
           score: 26.7
         citation_heavy:
-          rank: 266
+          rank: 272
           score: 27.8
         method_repro_heavy:
-          rank: 299
+          rank: 306
           score: 33.1
         frontier_heavy:
-          rank: 240
+          rank: 247
           score: 44.8
         topic_heavy:
-          rank: 271
+          rank: 277
           score: 20.7
     keyword_scores:
       AI for CAD: 3
@@ -6535,22 +6535,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 62
+      rank_range: 61
       profiles:
         balanced:
-          rank: 287
+          rank: 293
           score: 27.9
         citation_heavy:
-          rank: 248
+          rank: 254
           score: 28.8
         method_repro_heavy:
-          rank: 276
+          rank: 281
           score: 35.9
         frontier_heavy:
-          rank: 225
+          rank: 232
           score: 46.2
         topic_heavy:
-          rank: 272
+          rank: 278
           score: 20.6
     keyword_scores:
       AI for CAD: 0
@@ -6705,7 +6705,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 26
+      rank_range: 28
       profiles:
         balanced:
           rank: 91
@@ -6714,7 +6714,7 @@
           rank: 83
           score: 55.0
         method_repro_heavy:
-          rank: 100
+          rank: 102
           score: 55.3
         frontier_heavy:
           rank: 74
@@ -7746,19 +7746,19 @@
       rank_range: 76
       profiles:
         balanced:
-          rank: 265
+          rank: 269
           score: 30.3
         citation_heavy:
-          rank: 237
+          rank: 243
           score: 29.8
         method_repro_heavy:
-          rank: 243
+          rank: 246
           score: 40.6
         frontier_heavy:
-          rank: 201
+          rank: 207
           score: 48.2
         topic_heavy:
-          rank: 277
+          rank: 283
           score: 20.4
     keyword_scores:
       AI for CAD: 0
@@ -7917,19 +7917,19 @@
       rank_range: 49
       profiles:
         balanced:
-          rank: 322
+          rank: 329
           score: 20.8
         citation_heavy:
-          rank: 327
+          rank: 334
           score: 21.2
         method_repro_heavy:
-          rank: 320
+          rank: 327
           score: 27.6
         frontier_heavy:
-          rank: 286
+          rank: 293
           score: 40.0
         topic_heavy:
-          rank: 335
+          rank: 342
           score: 13.8
     keyword_scores:
       AI for CAD: 0
@@ -8700,7 +8700,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 49
+      rank_range: 51
       profiles:
         balanced:
           rank: 123
@@ -8709,10 +8709,10 @@
           rank: 115
           score: 49.7
         method_repro_heavy:
-          rank: 158
+          rank: 161
           score: 50.4
         frontier_heavy:
-          rank: 109
+          rank: 110
           score: 60.6
         topic_heavy:
           rank: 115
@@ -9305,7 +9305,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 42
+      rank_range: 41
       profiles:
         balanced:
           rank: 112
@@ -9314,7 +9314,7 @@
           rank: 114
           score: 49.8
         method_repro_heavy:
-          rank: 84
+          rank: 85
           score: 57.1
         frontier_heavy:
           rank: 90
@@ -9684,19 +9684,19 @@
       rank_range: 66
       profiles:
         balanced:
-          rank: 310
+          rank: 317
           score: 23.3
         citation_heavy:
-          rank: 307
+          rank: 314
           score: 23.8
         method_repro_heavy:
-          rank: 305
+          rank: 312
           score: 31.2
         frontier_heavy:
-          rank: 262
+          rank: 269
           score: 42.3
         topic_heavy:
-          rank: 328
+          rank: 335
           score: 15.6
     keyword_scores:
       AI for CAD: 0
@@ -10518,19 +10518,19 @@
       rank_range: 76
       profiles:
         balanced:
-          rank: 266
+          rank: 270
           score: 30.3
         citation_heavy:
-          rank: 238
+          rank: 244
           score: 29.8
         method_repro_heavy:
-          rank: 244
+          rank: 247
           score: 40.6
         frontier_heavy:
-          rank: 202
+          rank: 208
           score: 48.2
         topic_heavy:
-          rank: 278
+          rank: 284
           score: 20.4
     keyword_scores:
       AI for CAD: 0
@@ -10697,19 +10697,19 @@
       rank_range: 66
       profiles:
         balanced:
-          rank: 311
+          rank: 318
           score: 23.3
         citation_heavy:
-          rank: 308
+          rank: 315
           score: 23.8
         method_repro_heavy:
-          rank: 306
+          rank: 313
           score: 31.2
         frontier_heavy:
-          rank: 263
+          rank: 270
           score: 42.3
         topic_heavy:
-          rank: 329
+          rank: 336
           score: 15.6
     keyword_scores:
       AI for CAD: 0
@@ -10870,19 +10870,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 87
+      rank_range: 90
       profiles:
         balanced:
-          rank: 176
+          rank: 179
           score: 38.8
         citation_heavy:
           rank: 147
           score: 41.9
         method_repro_heavy:
-          rank: 231
+          rank: 234
           score: 42.0
         frontier_heavy:
-          rank: 157
+          rank: 160
           score: 54.2
         topic_heavy:
           rank: 144
@@ -11476,7 +11476,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 46
+      rank_range: 49
       profiles:
         balanced:
           rank: 111
@@ -11485,7 +11485,7 @@
           rank: 102
           score: 52.2
         method_repro_heavy:
-          rank: 143
+          rank: 146
           score: 51.6
         frontier_heavy:
           rank: 99
@@ -11680,7 +11680,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 23
+      rank_range: 22
       profiles:
         balanced:
           rank: 127
@@ -11689,10 +11689,10 @@
           rank: 125
           score: 46.6
         method_repro_heavy:
-          rank: 124
+          rank: 127
           score: 53.2
         frontier_heavy:
-          rank: 111
+          rank: 112
           score: 60.1
         topic_heavy:
           rank: 134
@@ -11973,7 +11973,7 @@
     status: planned
     run_status: planned
     report: resource/towards-high-fidelity-cad-generation-via-llm-driven-program-2026/research.md
-    queued_at: '2026-12-26T04:01:33Z'
+    queued_at: '2026-12-27T03:49:06Z'
   seed_expanded: true
   taxonomy:
     primary: method
@@ -12100,19 +12100,19 @@
       rank_range: 64
       profiles:
         balanced:
-          rank: 297
+          rank: 303
           score: 25.8
         citation_heavy:
-          rank: 284
+          rank: 291
           score: 26.2
         method_repro_heavy:
-          rank: 285
+          rank: 292
           score: 34.7
         frontier_heavy:
-          rank: 245
+          rank: 252
           score: 44.6
         topic_heavy:
-          rank: 309
+          rank: 316
           score: 17.5
     keyword_scores:
       AI for CAD: 0
@@ -12672,22 +12672,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 122
+      rank_range: 123
       profiles:
         balanced:
-          rank: 158
+          rank: 160
           score: 40.7
         citation_heavy:
-          rank: 221
+          rank: 224
           score: 31.6
         method_repro_heavy:
-          rank: 103
+          rank: 105
           score: 54.9
         frontier_heavy:
-          rank: 181
+          rank: 186
           score: 50.0
         topic_heavy:
-          rank: 225
+          rank: 228
           score: 24.5
   grade: skip
   taxonomy:
@@ -12794,22 +12794,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 128
+      rank_range: 132
       profiles:
         balanced:
-          rank: 178
+          rank: 181
           score: 38.7
         citation_heavy:
-          rank: 247
+          rank: 253
           score: 28.9
         method_repro_heavy:
-          rank: 172
+          rank: 175
           score: 49.1
         frontier_heavy:
-          rank: 300
+          rank: 307
           score: 38.2
         topic_heavy:
-          rank: 216
+          rank: 219
           score: 25.3
   grade: skip
   taxonomy:
@@ -12930,19 +12930,19 @@
       rank_range: 94
       profiles:
         balanced:
-          rank: 267
+          rank: 271
           score: 30.2
         citation_heavy:
-          rank: 228
+          rank: 232
           score: 30.7
         method_repro_heavy:
-          rank: 254
+          rank: 258
           score: 39.6
         frontier_heavy:
-          rank: 173
+          rank: 177
           score: 52.2
         topic_heavy:
-          rank: 245
+          rank: 250
           score: 22.4
   grade: skip
   taxonomy:
@@ -13066,22 +13066,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 132
+      rank_range: 134
       profiles:
         balanced:
-          rank: 174
+          rank: 177
           score: 39.0
         citation_heavy:
-          rank: 226
+          rank: 230
           score: 30.8
         method_repro_heavy:
-          rank: 114
+          rank: 117
           score: 54.1
         frontier_heavy:
-          rank: 170
+          rank: 174
           score: 52.6
         topic_heavy:
-          rank: 246
+          rank: 251
           score: 22.4
   grade: skip
   taxonomy:
@@ -13205,19 +13205,19 @@
       rank_range: 88
       profiles:
         balanced:
-          rank: 273
+          rank: 277
           score: 29.6
         citation_heavy:
-          rank: 287
+          rank: 294
           score: 26.1
         method_repro_heavy:
-          rank: 234
+          rank: 237
           score: 41.4
         frontier_heavy:
-          rank: 214
+          rank: 221
           score: 47.0
         topic_heavy:
-          rank: 302
+          rank: 309
           score: 18.1
   grade: skip
   taxonomy:
@@ -13340,22 +13340,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 101
+      rank_range: 105
       profiles:
         balanced:
-          rank: 252
+          rank: 255
           score: 31.9
         citation_heavy:
-          rank: 317
+          rank: 324
           score: 22.4
         method_repro_heavy:
-          rank: 233
+          rank: 236
           score: 41.6
         frontier_heavy:
-          rank: 334
+          rank: 341
           score: 30.3
         topic_heavy:
-          rank: 293
+          rank: 299
           score: 19.3
   grade: skip
   taxonomy:
@@ -13465,19 +13465,19 @@
       rank_range: 12
       profiles:
         balanced:
-          rank: 337
+          rank: 344
           score: 16.4
         citation_heavy:
-          rank: 347
+          rank: 354
           score: 13.9
         method_repro_heavy:
-          rank: 335
+          rank: 342
           score: 21.9
         frontier_heavy:
-          rank: 345
+          rank: 352
           score: 22.4
         topic_heavy:
-          rank: 346
+          rank: 353
           score: 10.7
   grade: skip
   taxonomy:
@@ -13587,19 +13587,19 @@
       rank_range: 12
       profiles:
         balanced:
-          rank: 336
+          rank: 343
           score: 16.4
         citation_heavy:
-          rank: 346
+          rank: 353
           score: 13.9
         method_repro_heavy:
-          rank: 334
+          rank: 341
           score: 21.9
         frontier_heavy:
-          rank: 344
+          rank: 351
           score: 22.4
         topic_heavy:
-          rank: 345
+          rank: 352
           score: 10.7
   grade: skip
   taxonomy:
@@ -13721,22 +13721,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 115
+      rank_range: 119
       profiles:
         balanced:
-          rank: 184
+          rank: 187
           score: 38.3
         citation_heavy:
-          rank: 232
+          rank: 237
           score: 30.4
         method_repro_heavy:
-          rank: 187
+          rank: 190
           score: 47.0
         frontier_heavy:
-          rank: 299
+          rank: 306
           score: 38.2
         topic_heavy:
-          rank: 202
+          rank: 204
           score: 27.3
   grade: skip
   taxonomy:
@@ -13859,22 +13859,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 102
+      rank_range: 106
       profiles:
         balanced:
-          rank: 233
+          rank: 236
           score: 34.3
         citation_heavy:
-          rank: 296
+          rank: 303
           score: 25.5
         method_repro_heavy:
-          rank: 215
+          rank: 218
           score: 44.3
         frontier_heavy:
-          rank: 317
+          rank: 324
           score: 35.3
         topic_heavy:
-          rank: 260
+          rank: 266
           score: 21.7
   grade: skip
   taxonomy:
@@ -13999,22 +13999,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 118
+      rank_range: 122
       profiles:
         balanced:
-          rank: 177
+          rank: 180
           score: 38.8
         citation_heavy:
-          rank: 243
+          rank: 249
           score: 29.3
         method_repro_heavy:
-          rank: 164
+          rank: 167
           score: 49.9
         frontier_heavy:
-          rank: 282
+          rank: 289
           score: 40.4
         topic_heavy:
-          rank: 218
+          rank: 221
           score: 25.1
   grade: skip
   taxonomy:
@@ -14136,22 +14136,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 104
+      rank_range: 108
       profiles:
         balanced:
-          rank: 187
+          rank: 190
           score: 37.9
         citation_heavy:
-          rank: 233
+          rank: 238
           score: 30.1
         method_repro_heavy:
-          rank: 183
+          rank: 186
           score: 47.4
         frontier_heavy:
-          rank: 287
+          rank: 294
           score: 40.0
         topic_heavy:
-          rank: 210
+          rank: 212
           score: 26.2
   grade: skip
   taxonomy:
@@ -14273,22 +14273,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 103
       profiles:
         balanced:
-          rank: 239
+          rank: 242
           score: 33.9
         citation_heavy:
-          rank: 293
+          rank: 300
           score: 25.8
         method_repro_heavy:
-          rank: 194
+          rank: 197
           score: 46.5
         frontier_heavy:
-          rank: 267
+          rank: 274
           score: 42.3
         topic_heavy:
-          rank: 287
+          rank: 293
           score: 19.5
   grade: skip
   taxonomy:
@@ -14408,22 +14408,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 69
+      rank_range: 68
       profiles:
         balanced:
-          rank: 290
+          rank: 296
           score: 27.7
         citation_heavy:
-          rank: 244
+          rank: 250
           score: 29.2
         method_repro_heavy:
-          rank: 286
+          rank: 293
           score: 34.7
         frontier_heavy:
-          rank: 221
+          rank: 228
           score: 46.5
         topic_heavy:
-          rank: 242
+          rank: 247
           score: 22.5
   grade: skip
   taxonomy:
@@ -14531,22 +14531,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 122
+      rank_range: 126
       profiles:
         balanced:
-          rank: 222
+          rank: 225
           score: 34.8
         citation_heavy:
-          rank: 302
+          rank: 309
           score: 24.5
         method_repro_heavy:
-          rank: 184
+          rank: 187
           score: 47.3
         frontier_heavy:
-          rank: 306
+          rank: 313
           score: 37.5
         topic_heavy:
-          rank: 290
+          rank: 296
           score: 19.5
   grade: skip
   taxonomy:
@@ -14652,22 +14652,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 98
+      rank_range: 102
       profiles:
         balanced:
-          rank: 257
+          rank: 260
           score: 31.4
         citation_heavy:
-          rank: 321
+          rank: 328
           score: 22.0
         method_repro_heavy:
-          rank: 228
+          rank: 231
           score: 42.4
         frontier_heavy:
-          rank: 326
+          rank: 333
           score: 33.2
         topic_heavy:
-          rank: 308
+          rank: 315
           score: 17.7
   grade: skip
   taxonomy:
@@ -14783,22 +14783,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 125
       profiles:
         balanced:
-          rank: 191
+          rank: 194
           score: 37.8
         citation_heavy:
-          rank: 217
+          rank: 220
           score: 31.6
         method_repro_heavy:
-          rank: 129
+          rank: 132
           score: 52.9
         frontier_heavy:
-          rank: 137
+          rank: 140
           score: 56.3
         topic_heavy:
-          rank: 252
+          rank: 257
           score: 22.2
   grade: skip
   taxonomy:
@@ -14905,22 +14905,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 109
+      rank_range: 110
       profiles:
         balanced:
-          rank: 300
+          rank: 307
           score: 25.7
         citation_heavy:
-          rank: 274
+          rank: 281
           score: 27.2
         method_repro_heavy:
-          rank: 283
+          rank: 290
           score: 34.8
         frontier_heavy:
-          rank: 191
+          rank: 197
           score: 49.3
         topic_heavy:
-          rank: 298
+          rank: 305
           score: 18.7
   grade: skip
   generation_notes:
@@ -15044,22 +15044,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 113
+      rank_range: 116
       profiles:
         balanced:
-          rank: 227
+          rank: 230
           score: 34.4
         citation_heavy:
-          rank: 279
+          rank: 286
           score: 26.8
         method_repro_heavy:
-          rank: 178
+          rank: 181
           score: 48.0
         frontier_heavy:
-          rank: 229
+          rank: 236
           score: 45.9
         topic_heavy:
-          rank: 291
+          rank: 297
           score: 19.4
   grade: skip
   taxonomy:
@@ -15176,22 +15176,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 103
       profiles:
         balanced:
-          rank: 240
+          rank: 243
           score: 33.9
         citation_heavy:
-          rank: 294
+          rank: 301
           score: 25.8
         method_repro_heavy:
-          rank: 195
+          rank: 198
           score: 46.5
         frontier_heavy:
-          rank: 268
+          rank: 275
           score: 42.3
         topic_heavy:
-          rank: 288
+          rank: 294
           score: 19.5
   grade: skip
   taxonomy:
@@ -15310,19 +15310,19 @@
       rank_range: 84
       profiles:
         balanced:
-          rank: 341
+          rank: 348
           score: 15.2
         citation_heavy:
-          rank: 324
+          rank: 331
           score: 21.5
         method_repro_heavy:
-          rank: 336
+          rank: 343
           score: 20.8
         frontier_heavy:
-          rank: 257
+          rank: 264
           score: 42.9
         topic_heavy:
-          rank: 337
+          rank: 344
           score: 13.3
   grade: skip
   taxonomy:
@@ -15452,19 +15452,19 @@
       rank_range: 9
       profiles:
         balanced:
-          rank: 343
+          rank: 350
           score: 14.5
         citation_heavy:
-          rank: 343
+          rank: 350
           score: 17.2
         method_repro_heavy:
-          rank: 345
+          rank: 352
           score: 16.7
         frontier_heavy:
-          rank: 343
+          rank: 350
           score: 25.8
         topic_heavy:
-          rank: 336
+          rank: 343
           score: 13.8
   grade: skip
   taxonomy:
@@ -15602,22 +15602,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 93
+      rank_range: 95
       profiles:
         balanced:
-          rank: 306
+          rank: 313
           score: 24.7
         citation_heavy:
-          rank: 281
+          rank: 288
           score: 26.8
         method_repro_heavy:
-          rank: 309
+          rank: 316
           score: 30.5
         frontier_heavy:
-          rank: 341
+          rank: 348
           score: 27.4
         topic_heavy:
-          rank: 248
+          rank: 253
           score: 22.4
     keyword_scores:
       AI for CAD: 0
@@ -15802,19 +15802,19 @@
       rank_range: 10
       profiles:
         balanced:
-          rank: 321
+          rank: 328
           score: 21.0
         citation_heavy:
-          rank: 331
+          rank: 338
           score: 20.6
         method_repro_heavy:
-          rank: 325
+          rank: 332
           score: 25.3
         frontier_heavy:
-          rank: 331
+          rank: 338
           score: 31.6
         topic_heavy:
-          rank: 321
+          rank: 328
           score: 16.3
     keyword_scores:
       AI for CAD: 3
@@ -15975,22 +15975,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 129
+      rank_range: 134
       profiles:
         balanced:
-          rank: 231
+          rank: 234
           score: 34.4
         citation_heavy:
-          rank: 231
+          rank: 235
           score: 30.7
         method_repro_heavy:
-          rank: 245
+          rank: 248
           score: 40.6
         frontier_heavy:
-          rank: 330
+          rank: 337
           score: 31.8
         topic_heavy:
-          rank: 201
+          rank: 203
           score: 27.5
     keyword_scores:
       AI for CAD: 4
@@ -16154,19 +16154,19 @@
       rank_range: 7
       profiles:
         balanced:
-          rank: 348
+          rank: 355
           score: 9.0
         citation_heavy:
-          rank: 348
+          rank: 355
           score: 11.3
         method_repro_heavy:
-          rank: 349
+          rank: 356
           score: 7.4
         frontier_heavy:
-          rank: 349
+          rank: 356
           score: 10.8
         topic_heavy:
-          rank: 342
+          rank: 349
           score: 11.4
   grade: skip
   taxonomy:
@@ -16299,7 +16299,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 91
+      rank_range: 94
       profiles:
         balanced:
           rank: 97
@@ -16308,10 +16308,10 @@
           rank: 79
           score: 55.4
         method_repro_heavy:
-          rank: 154
+          rank: 157
           score: 50.7
         frontier_heavy:
-          rank: 123
+          rank: 125
           score: 58.1
         topic_heavy:
           rank: 63
@@ -16494,19 +16494,19 @@
       rank_range: 72
       profiles:
         balanced:
-          rank: 345
+          rank: 352
           score: 13.4
         citation_heavy:
-          rank: 338
+          rank: 345
           score: 19.5
         method_repro_heavy:
-          rank: 339
+          rank: 346
           score: 19.7
         frontier_heavy:
-          rank: 273
+          rank: 280
           score: 41.7
         topic_heavy:
-          rank: 344
+          rank: 351
           score: 10.9
   grade: skip
   taxonomy:
@@ -16636,19 +16636,19 @@
       rank_range: 1
       profiles:
         balanced:
-          rank: 350
+          rank: 357
           score: 7.5
         citation_heavy:
-          rank: 349
+          rank: 356
           score: 9.5
         method_repro_heavy:
-          rank: 350
+          rank: 357
           score: 6.6
         frontier_heavy:
-          rank: 350
+          rank: 357
           score: 10.4
         topic_heavy:
-          rank: 349
+          rank: 356
           score: 9.2
   grade: skip
   taxonomy:
@@ -16780,19 +16780,19 @@
       rank_range: 22
       profiles:
         balanced:
-          rank: 346
+          rank: 353
           score: 12.4
         citation_heavy:
-          rank: 345
+          rank: 352
           score: 15.5
         method_repro_heavy:
-          rank: 348
+          rank: 355
           score: 10.1
         frontier_heavy:
-          rank: 347
+          rank: 354
           score: 14.7
         topic_heavy:
-          rank: 326
+          rank: 333
           score: 15.8
   grade: skip
   taxonomy:
@@ -17377,7 +17377,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 107
+      rank_range: 110
       profiles:
         balanced:
           rank: 101
@@ -17386,10 +17386,10 @@
           rank: 68
           score: 57.2
         method_repro_heavy:
-          rank: 161
+          rank: 164
           score: 50.2
         frontier_heavy:
-          rank: 118
+          rank: 120
           score: 58.7
         topic_heavy:
           rank: 54
@@ -17602,7 +17602,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 81
+      rank_range: 84
       profiles:
         balanced:
           rank: 122
@@ -17611,10 +17611,10 @@
           rank: 106
           score: 51.4
         method_repro_heavy:
-          rank: 175
+          rank: 178
           score: 48.8
         frontier_heavy:
-          rank: 142
+          rank: 145
           score: 55.6
         topic_heavy:
           rank: 94
@@ -18253,7 +18253,7 @@
           rank: 87
           score: 55.0
         method_repro_heavy:
-          rank: 89
+          rank: 90
           score: 56.4
         frontier_heavy:
           rank: 97
@@ -18699,7 +18699,7 @@
           rank: 95
           score: 53.2
         method_repro_heavy:
-          rank: 93
+          rank: 94
           score: 56.3
         frontier_heavy:
           rank: 78
@@ -18872,22 +18872,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 125
       profiles:
         balanced:
-          rank: 188
+          rank: 191
           score: 37.8
         citation_heavy:
-          rank: 214
+          rank: 217
           score: 31.6
         method_repro_heavy:
-          rank: 126
+          rank: 129
           score: 52.9
         frontier_heavy:
-          rank: 134
+          rank: 137
           score: 56.3
         topic_heavy:
-          rank: 249
+          rank: 254
           score: 22.2
   grade: skip
   taxonomy:
@@ -19009,22 +19009,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 61
+      rank_range: 63
       profiles:
         balanced:
-          rank: 291
+          rank: 297
           score: 27.6
         citation_heavy:
-          rank: 256
+          rank: 262
           score: 28.6
         method_repro_heavy:
-          rank: 296
+          rank: 303
           score: 33.4
         frontier_heavy:
-          rank: 259
+          rank: 266
           score: 42.7
         topic_heavy:
-          rank: 235
+          rank: 240
           score: 23.2
   grade: skip
   taxonomy:
@@ -19144,22 +19144,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 148
+      rank_range: 151
       profiles:
         balanced:
-          rank: 218
+          rank: 221
           score: 35.4
         citation_heavy:
-          rank: 250
+          rank: 256
           score: 28.8
         method_repro_heavy:
-          rank: 147
+          rank: 150
           score: 51.4
         frontier_heavy:
-          rank: 150
+          rank: 153
           score: 54.6
         topic_heavy:
-          rank: 295
+          rank: 301
           score: 18.9
   grade: skip
   taxonomy:
@@ -19279,19 +19279,19 @@
       rank_range: 107
       profiles:
         balanced:
-          rank: 166
+          rank: 169
           score: 39.5
         citation_heavy:
-          rank: 195
+          rank: 198
           score: 33.7
         method_repro_heavy:
-          rank: 115
+          rank: 118
           score: 54.0
         frontier_heavy:
-          rank: 126
+          rank: 129
           score: 57.5
         topic_heavy:
-          rank: 222
+          rank: 225
           score: 24.5
   grade: skip
   taxonomy:
@@ -19410,22 +19410,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 95
+      rank_range: 99
       profiles:
         balanced:
-          rank: 270
+          rank: 274
           score: 30.1
         citation_heavy:
-          rank: 333
+          rank: 340
           score: 20.4
         method_repro_heavy:
-          rank: 238
+          rank: 241
           score: 41.0
         frontier_heavy:
-          rank: 333
+          rank: 340
           score: 30.6
         topic_heavy:
-          rank: 320
+          rank: 327
           score: 16.4
   grade: skip
   taxonomy:
@@ -19549,19 +19549,19 @@
       rank_range: 107
       profiles:
         balanced:
-          rank: 167
+          rank: 170
           score: 39.5
         citation_heavy:
-          rank: 196
+          rank: 199
           score: 33.7
         method_repro_heavy:
-          rank: 116
+          rank: 119
           score: 54.0
         frontier_heavy:
-          rank: 127
+          rank: 130
           score: 57.5
         topic_heavy:
-          rank: 223
+          rank: 226
           score: 24.5
   grade: skip
   taxonomy:
@@ -19681,22 +19681,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 97
+      rank_range: 96
       profiles:
         balanced:
-          rank: 154
+          rank: 156
           score: 41.1
         citation_heavy:
-          rank: 200
+          rank: 203
           score: 33.0
         method_repro_heavy:
-          rank: 112
+          rank: 115
           score: 54.3
         frontier_heavy:
-          rank: 180
+          rank: 185
           score: 50.4
         topic_heavy:
-          rank: 209
+          rank: 211
           score: 26.2
   grade: skip
   taxonomy:
@@ -19812,22 +19812,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 94
+      rank_range: 97
       profiles:
         balanced:
-          rank: 183
+          rank: 186
           score: 38.3
         citation_heavy:
-          rank: 245
+          rank: 251
           score: 29.2
         method_repro_heavy:
-          rank: 151
+          rank: 154
           score: 51.3
         frontier_heavy:
-          rank: 239
+          rank: 246
           score: 45.2
         topic_heavy:
-          rank: 237
+          rank: 242
           score: 23.1
   grade: skip
   taxonomy:
@@ -19946,19 +19946,19 @@
       rank_range: 64
       profiles:
         balanced:
-          rank: 328
+          rank: 335
           score: 19.6
         citation_heavy:
-          rank: 339
+          rank: 346
           score: 19.5
         method_repro_heavy:
-          rank: 314
+          rank: 321
           score: 29.4
         frontier_heavy:
-          rank: 279
+          rank: 286
           score: 40.7
         topic_heavy:
-          rank: 343
+          rank: 350
           score: 11.3
   grade: skip
   taxonomy:
@@ -20078,22 +20078,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 131
+      rank_range: 135
       profiles:
         balanced:
-          rank: 237
+          rank: 240
           score: 34.0
         citation_heavy:
-          rank: 282
+          rank: 289
           score: 26.6
         method_repro_heavy:
-          rank: 174
+          rank: 177
           score: 48.9
         frontier_heavy:
-          rank: 193
+          rank: 199
           score: 49.3
         topic_heavy:
-          rank: 305
+          rank: 312
           score: 17.9
   grade: skip
   taxonomy:
@@ -20215,22 +20215,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 117
+      rank_range: 120
       profiles:
         balanced:
-          rank: 213
+          rank: 216
           score: 35.7
         citation_heavy:
-          rank: 253
+          rank: 259
           score: 28.7
         method_repro_heavy:
-          rank: 162
+          rank: 165
           score: 50.1
         frontier_heavy:
-          rank: 179
+          rank: 184
           score: 50.5
         topic_heavy:
-          rank: 279
+          rank: 285
           score: 20.3
   grade: skip
   taxonomy:
@@ -20354,19 +20354,19 @@
       rank_range: 77
       profiles:
         balanced:
-          rank: 319
+          rank: 326
           score: 22.3
         citation_heavy:
-          rank: 329
+          rank: 336
           score: 20.8
         method_repro_heavy:
-          rank: 300
+          rank: 307
           score: 33.0
         frontier_heavy:
-          rank: 264
+          rank: 271
           score: 42.3
         topic_heavy:
-          rank: 341
+          rank: 348
           score: 12.5
   grade: skip
   taxonomy:
@@ -20489,22 +20489,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 111
+      rank_range: 114
       profiles:
         balanced:
-          rank: 206
+          rank: 209
           score: 36.3
         citation_heavy:
-          rank: 242
+          rank: 248
           score: 29.4
         method_repro_heavy:
-          rank: 157
+          rank: 160
           score: 50.5
         frontier_heavy:
-          rank: 177
+          rank: 182
           score: 51.0
         topic_heavy:
-          rank: 268
+          rank: 274
           score: 21.1
   grade: skip
   taxonomy:
@@ -20626,19 +20626,19 @@
       rank_range: 81
       profiles:
         balanced:
-          rank: 307
+          rank: 314
           score: 24.0
         citation_heavy:
-          rank: 314
+          rank: 321
           score: 22.9
         method_repro_heavy:
-          rank: 290
+          rank: 297
           score: 34.2
         frontier_heavy:
-          rank: 251
+          rank: 258
           score: 43.5
         topic_heavy:
-          rank: 332
+          rank: 339
           score: 14.9
   grade: skip
   taxonomy:
@@ -20756,22 +20756,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 141
+      rank_range: 145
       profiles:
         balanced:
-          rank: 181
+          rank: 184
           score: 38.4
         citation_heavy:
-          rank: 234
+          rank: 240
           score: 30.0
         method_repro_heavy:
-          rank: 206
+          rank: 209
           score: 45.4
         frontier_heavy:
-          rank: 322
+          rank: 329
           score: 33.6
         topic_heavy:
-          rank: 190
+          rank: 191
           score: 28.6
   grade: skip
   taxonomy:
@@ -20887,22 +20887,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 91
+      rank_range: 95
       profiles:
         balanced:
-          rank: 269
+          rank: 273
           score: 30.2
         citation_heavy:
-          rank: 335
+          rank: 342
           score: 20.3
         method_repro_heavy:
-          rank: 248
+          rank: 251
           score: 40.5
         frontier_heavy:
-          rank: 339
+          rank: 346
           score: 29.0
         topic_heavy:
-          rank: 313
+          rank: 320
           score: 16.9
   grade: skip
   taxonomy:
@@ -21022,22 +21022,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 127
+      rank_range: 131
       profiles:
         balanced:
-          rank: 185
+          rank: 188
           score: 38.1
         citation_heavy:
-          rank: 261
+          rank: 267
           score: 28.2
         method_repro_heavy:
-          rank: 176
+          rank: 179
           score: 48.7
         frontier_heavy:
-          rank: 303
+          rank: 310
           score: 37.8
         topic_heavy:
-          rank: 221
+          rank: 224
           score: 24.6
   grade: skip
   taxonomy:
@@ -21157,22 +21157,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 112
+      rank_range: 116
       profiles:
         balanced:
-          rank: 195
+          rank: 198
           score: 37.7
         citation_heavy:
-          rank: 239
+          rank: 245
           score: 29.6
         method_repro_heavy:
-          rank: 192
+          rank: 195
           score: 46.6
         frontier_heavy:
-          rank: 304
+          rank: 311
           score: 37.8
         topic_heavy:
-          rank: 207
+          rank: 209
           score: 26.5
   grade: skip
   taxonomy:
@@ -21289,22 +21289,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 109
+      rank_range: 113
       profiles:
         balanced:
-          rank: 211
+          rank: 214
           score: 36.0
         citation_heavy:
-          rank: 269
+          rank: 275
           score: 27.6
         method_repro_heavy:
-          rank: 205
+          rank: 208
           score: 45.4
         frontier_heavy:
-          rank: 314
+          rank: 321
           score: 36.6
         topic_heavy:
-          rank: 231
+          rank: 235
           score: 24.1
   grade: skip
   taxonomy:
@@ -21409,22 +21409,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 90
+      rank_range: 93
       profiles:
         balanced:
-          rank: 281
+          rank: 286
           score: 28.4
         citation_heavy:
-          rank: 341
+          rank: 348
           score: 18.3
         method_repro_heavy:
-          rank: 251
+          rank: 255
           score: 39.9
         frontier_heavy:
-          rank: 337
+          rank: 344
           score: 29.3
         topic_heavy:
-          rank: 334
+          rank: 341
           score: 14.1
   grade: skip
   taxonomy:
@@ -21546,22 +21546,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 132
+      rank_range: 135
       profiles:
         balanced:
-          rank: 197
+          rank: 200
           score: 37.2
         citation_heavy:
-          rank: 225
+          rank: 229
           score: 30.9
         method_repro_heavy:
-          rank: 133
+          rank: 136
           score: 52.5
         frontier_heavy:
-          rank: 140
+          rank: 143
           score: 55.8
         topic_heavy:
-          rank: 265
+          rank: 271
           score: 21.3
   grade: skip
   taxonomy:
@@ -21678,22 +21678,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 94
+      rank_range: 98
       profiles:
         balanced:
-          rank: 215
+          rank: 218
           score: 35.6
         citation_heavy:
-          rank: 270
+          rank: 276
           score: 27.3
         method_repro_heavy:
-          rank: 203
+          rank: 206
           score: 45.9
         frontier_heavy:
-          rank: 297
+          rank: 304
           score: 38.4
         topic_heavy:
-          rank: 238
+          rank: 243
           score: 23.0
   grade: skip
   taxonomy:
@@ -21810,22 +21810,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 103
       profiles:
         balanced:
-          rank: 230
+          rank: 233
           score: 34.4
         citation_heavy:
-          rank: 290
+          rank: 297
           score: 25.9
         method_repro_heavy:
-          rank: 209
+          rank: 212
           score: 45.1
         frontier_heavy:
-          rank: 308
+          rank: 315
           score: 37.5
         topic_heavy:
-          rank: 264
+          rank: 270
           score: 21.4
   grade: skip
   taxonomy:
@@ -21949,22 +21949,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 103
       profiles:
         balanced:
-          rank: 229
+          rank: 232
           score: 34.4
         citation_heavy:
-          rank: 289
+          rank: 296
           score: 25.9
         method_repro_heavy:
-          rank: 208
+          rank: 211
           score: 45.1
         frontier_heavy:
-          rank: 307
+          rank: 314
           score: 37.5
         topic_heavy:
-          rank: 263
+          rank: 269
           score: 21.4
   grade: skip
   taxonomy:
@@ -22083,22 +22083,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 125
       profiles:
         balanced:
-          rank: 189
+          rank: 192
           score: 37.8
         citation_heavy:
-          rank: 215
+          rank: 218
           score: 31.6
         method_repro_heavy:
-          rank: 127
+          rank: 130
           score: 52.9
         frontier_heavy:
-          rank: 135
+          rank: 138
           score: 56.3
         topic_heavy:
-          rank: 250
+          rank: 255
           score: 22.2
   grade: skip
   taxonomy:
@@ -22206,22 +22206,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 148
+      rank_range: 151
       profiles:
         balanced:
-          rank: 217
+          rank: 220
           score: 35.4
         citation_heavy:
-          rank: 249
+          rank: 255
           score: 28.8
         method_repro_heavy:
-          rank: 146
+          rank: 149
           score: 51.4
         frontier_heavy:
-          rank: 149
+          rank: 152
           score: 54.6
         topic_heavy:
-          rank: 294
+          rank: 300
           score: 18.9
   grade: skip
   taxonomy:
@@ -22338,22 +22338,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 110
+      rank_range: 114
       profiles:
         balanced:
-          rank: 263
+          rank: 267
           score: 30.6
         citation_heavy:
-          rank: 323
+          rank: 330
           score: 21.6
         method_repro_heavy:
-          rank: 220
+          rank: 223
           score: 43.5
         frontier_heavy:
-          rank: 312
+          rank: 319
           score: 37.2
         topic_heavy:
-          rank: 330
+          rank: 337
           score: 15.6
   grade: skip
   taxonomy:
@@ -22473,22 +22473,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 102
+      rank_range: 106
       profiles:
         balanced:
-          rank: 242
+          rank: 245
           score: 33.8
         citation_heavy:
-          rank: 297
+          rank: 304
           score: 25.2
         method_repro_heavy:
-          rank: 211
+          rank: 214
           score: 44.7
         frontier_heavy:
-          rank: 313
+          rank: 320
           score: 37.1
         topic_heavy:
-          rank: 273
+          rank: 279
           score: 20.6
   grade: skip
   taxonomy:
@@ -22610,22 +22610,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 87
+      rank_range: 91
       profiles:
         balanced:
-          rank: 162
+          rank: 165
           score: 39.9
         citation_heavy:
-          rank: 205
+          rank: 208
           score: 32.7
         method_repro_heavy:
-          rank: 167
+          rank: 170
           score: 49.5
         frontier_heavy:
-          rank: 249
+          rank: 256
           score: 43.9
         topic_heavy:
-          rank: 193
+          rank: 194
           score: 28.4
   grade: skip
   taxonomy:
@@ -22750,19 +22750,19 @@
       rank_range: 17
       profiles:
         balanced:
-          rank: 320
+          rank: 327
           score: 22.1
         citation_heavy:
-          rank: 326
+          rank: 333
           score: 21.4
         method_repro_heavy:
-          rank: 319
+          rank: 326
           score: 27.7
         frontier_heavy:
-          rank: 328
+          rank: 335
           score: 32.8
         topic_heavy:
-          rank: 311
+          rank: 318
           score: 17.0
   grade: skip
   taxonomy:
@@ -22882,22 +22882,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 127
+      rank_range: 128
       profiles:
         balanced:
-          rank: 303
+          rank: 310
           score: 25.5
         citation_heavy:
-          rank: 299
+          rank: 306
           score: 25.1
         method_repro_heavy:
-          rank: 271
+          rank: 275
           score: 36.6
         frontier_heavy:
-          rank: 198
+          rank: 204
           score: 48.8
         topic_heavy:
-          rank: 325
+          rank: 332
           score: 15.9
   grade: skip
   taxonomy:
@@ -23022,22 +23022,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 84
+      rank_range: 88
       profiles:
         balanced:
-          rank: 224
+          rank: 227
           score: 34.7
         citation_heavy:
-          rank: 283
+          rank: 290
           score: 26.5
         method_repro_heavy:
-          rank: 200
+          rank: 203
           score: 46.1
         frontier_heavy:
-          rank: 284
+          rank: 291
           score: 40.1
         topic_heavy:
-          rank: 266
+          rank: 272
           score: 21.2
   grade: skip
   taxonomy:
@@ -23160,22 +23160,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 98
+      rank_range: 102
       profiles:
         balanced:
-          rank: 208
+          rank: 211
           score: 36.2
         citation_heavy:
-          rank: 262
+          rank: 268
           score: 28.0
         method_repro_heavy:
-          rank: 198
+          rank: 201
           score: 46.3
         frontier_heavy:
-          rank: 296
+          rank: 303
           score: 38.8
         topic_heavy:
-          rank: 232
+          rank: 236
           score: 23.8
   grade: skip
   taxonomy:
@@ -23292,19 +23292,19 @@
       rank_range: 18
       profiles:
         balanced:
-          rank: 316
+          rank: 323
           score: 22.7
         citation_heavy:
-          rank: 319
+          rank: 326
           score: 22.1
         method_repro_heavy:
-          rank: 318
+          rank: 325
           score: 28.1
         frontier_heavy:
-          rank: 324
+          rank: 331
           score: 33.2
         topic_heavy:
-          rank: 306
+          rank: 313
           score: 17.8
   grade: skip
   taxonomy:
@@ -23428,22 +23428,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 125
       profiles:
         balanced:
-          rank: 192
+          rank: 195
           score: 37.8
         citation_heavy:
-          rank: 218
+          rank: 221
           score: 31.6
         method_repro_heavy:
-          rank: 130
+          rank: 133
           score: 52.9
         frontier_heavy:
-          rank: 138
+          rank: 141
           score: 56.3
         topic_heavy:
-          rank: 253
+          rank: 258
           score: 22.2
   grade: skip
   taxonomy:
@@ -23565,22 +23565,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 100
+      rank_range: 104
       profiles:
         balanced:
-          rank: 200
+          rank: 203
           score: 36.7
         citation_heavy:
-          rank: 254
+          rank: 260
           score: 28.7
         method_repro_heavy:
-          rank: 191
+          rank: 194
           score: 46.6
         frontier_heavy:
-          rank: 291
+          rank: 298
           score: 39.2
         topic_heavy:
-          rank: 220
+          rank: 223
           score: 24.6
   grade: skip
   taxonomy:
@@ -23699,22 +23699,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 103
       profiles:
         balanced:
-          rank: 238
+          rank: 241
           score: 33.9
         citation_heavy:
-          rank: 292
+          rank: 299
           score: 25.8
         method_repro_heavy:
-          rank: 193
+          rank: 196
           score: 46.5
         frontier_heavy:
-          rank: 266
+          rank: 273
           score: 42.3
         topic_heavy:
-          rank: 286
+          rank: 292
           score: 19.5
   grade: skip
   taxonomy:
@@ -23832,22 +23832,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 103
       profiles:
         balanced:
-          rank: 241
+          rank: 244
           score: 33.9
         citation_heavy:
-          rank: 295
+          rank: 302
           score: 25.8
         method_repro_heavy:
-          rank: 196
+          rank: 199
           score: 46.5
         frontier_heavy:
-          rank: 269
+          rank: 276
           score: 42.3
         topic_heavy:
-          rank: 289
+          rank: 295
           score: 19.5
   grade: skip
   taxonomy:
@@ -23971,19 +23971,19 @@
       rank_range: 88
       profiles:
         balanced:
-          rank: 134
+          rank: 135
           score: 44.1
         citation_heavy:
-          rank: 158
+          rank: 159
           score: 39.2
         method_repro_heavy:
-          rank: 85
+          rank: 86
           score: 57.0
         frontier_heavy:
-          rank: 108
+          rank: 109
           score: 60.8
         topic_heavy:
-          rank: 173
+          rank: 174
           score: 30.9
   grade: skip
   taxonomy:
@@ -24104,22 +24104,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 125
       profiles:
         balanced:
-          rank: 190
+          rank: 193
           score: 37.8
         citation_heavy:
-          rank: 216
+          rank: 219
           score: 31.6
         method_repro_heavy:
-          rank: 128
+          rank: 131
           score: 52.9
         frontier_heavy:
-          rank: 136
+          rank: 139
           score: 56.3
         topic_heavy:
-          rank: 251
+          rank: 256
           score: 22.2
   grade: skip
   taxonomy:
@@ -24237,22 +24237,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 113
+      rank_range: 116
       profiles:
         balanced:
-          rank: 228
+          rank: 231
           score: 34.4
         citation_heavy:
-          rank: 280
+          rank: 287
           score: 26.8
         method_repro_heavy:
-          rank: 179
+          rank: 182
           score: 48.0
         frontier_heavy:
-          rank: 230
+          rank: 237
           score: 45.9
         topic_heavy:
-          rank: 292
+          rank: 298
           score: 19.4
   grade: skip
   taxonomy:
@@ -24372,19 +24372,19 @@
       rank_range: 96
       profiles:
         balanced:
-          rank: 143
+          rank: 144
           score: 42.4
         citation_heavy:
-          rank: 170
+          rank: 171
           score: 37.2
         method_repro_heavy:
-          rank: 96
+          rank: 97
           score: 55.9
         frontier_heavy:
-          rank: 115
+          rank: 116
           score: 59.6
         topic_heavy:
-          rank: 192
+          rank: 193
           score: 28.5
   grade: skip
   taxonomy:
@@ -24506,22 +24506,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 88
+      rank_range: 91
       profiles:
         balanced:
-          rank: 209
+          rank: 212
           score: 36.1
         citation_heavy:
-          rank: 251
+          rank: 257
           score: 28.8
         method_repro_heavy:
-          rank: 171
+          rank: 174
           score: 49.1
         frontier_heavy:
-          rank: 213
+          rank: 220
           score: 47.1
         topic_heavy:
-          rank: 259
+          rank: 265
           score: 21.8
   grade: skip
   taxonomy:
@@ -24641,19 +24641,19 @@
       rank_range: 28
       profiles:
         balanced:
-          rank: 325
+          rank: 332
           score: 20.1
         citation_heavy:
-          rank: 337
+          rank: 344
           score: 19.6
         method_repro_heavy:
-          rank: 317
+          rank: 324
           score: 28.4
         frontier_heavy:
-          rank: 311
+          rank: 318
           score: 37.3
         topic_heavy:
-          rank: 339
+          rank: 346
           score: 12.8
   grade: skip
   taxonomy:
@@ -24774,19 +24774,19 @@
       rank_range: 98
       profiles:
         balanced:
-          rank: 272
+          rank: 276
           score: 29.8
         citation_heavy:
-          rank: 209
+          rank: 212
           score: 32.1
         method_repro_heavy:
-          rank: 264
+          rank: 268
           score: 37.5
         frontier_heavy:
-          rank: 174
+          rank: 178
           score: 52.2
         topic_heavy:
-          rank: 229
+          rank: 232
           score: 24.3
   grade: skip
   taxonomy:
@@ -24912,19 +24912,19 @@
       rank_range: 100
       profiles:
         balanced:
-          rank: 148
+          rank: 150
           score: 41.8
         citation_heavy:
-          rank: 177
+          rank: 179
           score: 36.5
         method_repro_heavy:
-          rank: 98
+          rank: 100
           score: 55.5
         frontier_heavy:
-          rank: 116
+          rank: 118
           score: 59.2
         topic_heavy:
-          rank: 198
+          rank: 200
           score: 27.8
   grade: skip
   taxonomy:
@@ -25044,19 +25044,19 @@
       rank_range: 99
       profiles:
         balanced:
-          rank: 271
+          rank: 275
           score: 29.8
         citation_heavy:
-          rank: 208
+          rank: 211
           score: 32.1
         method_repro_heavy:
-          rank: 263
+          rank: 267
           score: 37.5
         frontier_heavy:
-          rank: 172
+          rank: 176
           score: 52.2
         topic_heavy:
-          rank: 228
+          rank: 231
           score: 24.3
   grade: skip
   taxonomy:
@@ -25175,22 +25175,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 109
+      rank_range: 110
       profiles:
         balanced:
-          rank: 299
+          rank: 306
           score: 25.7
         citation_heavy:
-          rank: 273
+          rank: 280
           score: 27.2
         method_repro_heavy:
-          rank: 282
+          rank: 289
           score: 34.8
         frontier_heavy:
-          rank: 190
+          rank: 196
           score: 49.3
         topic_heavy:
-          rank: 297
+          rank: 304
           score: 18.7
   grade: skip
   taxonomy:
@@ -25311,22 +25311,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 21
+      rank_range: 20
       profiles:
         balanced:
-          rank: 293
+          rank: 299
           score: 26.8
         citation_heavy:
-          rank: 291
+          rank: 298
           score: 25.8
         method_repro_heavy:
-          rank: 287
+          rank: 294
           score: 34.7
         frontier_heavy:
-          rank: 272
+          rank: 279
           score: 41.8
         topic_heavy:
-          rank: 285
+          rank: 291
           score: 19.6
   grade: skip
   taxonomy:
@@ -25445,22 +25445,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 54
+      rank_range: 56
       profiles:
         balanced:
-          rank: 292
+          rank: 298
           score: 27.0
         citation_heavy:
-          rank: 263
+          rank: 269
           score: 27.9
         method_repro_heavy:
-          rank: 301
+          rank: 308
           score: 33.0
         frontier_heavy:
-          rank: 265
+          rank: 272
           score: 42.3
         topic_heavy:
-          rank: 247
+          rank: 252
           score: 22.4
   grade: skip
   taxonomy:
@@ -25580,22 +25580,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 76
+      rank_range: 81
       profiles:
         balanced:
-          rank: 274
+          rank: 278
           score: 29.3
         citation_heavy:
-          rank: 229
+          rank: 233
           score: 30.7
         method_repro_heavy:
-          rank: 288
+          rank: 295
           score: 34.5
         frontier_heavy:
-          rank: 248
+          rank: 255
           score: 44.0
         topic_heavy:
-          rank: 212
+          rank: 214
           score: 25.6
   grade: skip
   taxonomy:
@@ -25720,19 +25720,19 @@
       rank_range: 26
       profiles:
         balanced:
-          rank: 313
+          rank: 320
           score: 23.0
         citation_heavy:
-          rank: 311
+          rank: 318
           score: 23.1
         method_repro_heavy:
-          rank: 310
+          rank: 317
           score: 30.3
         frontier_heavy:
-          rank: 288
+          rank: 295
           score: 39.4
         topic_heavy:
-          rank: 314
+          rank: 321
           score: 16.8
   grade: skip
   taxonomy:
@@ -25855,19 +25855,19 @@
       rank_range: 100
       profiles:
         balanced:
-          rank: 160
+          rank: 163
           score: 40.0
         citation_heavy:
-          rank: 220
+          rank: 223
           score: 31.6
         method_repro_heavy:
-          rank: 120
+          rank: 123
           score: 53.5
         frontier_heavy:
-          rank: 184
+          rank: 189
           score: 49.6
         topic_heavy:
-          rank: 219
+          rank: 222
           score: 24.6
   grade: skip
   taxonomy:
@@ -25988,19 +25988,19 @@
       rank_range: 26
       profiles:
         balanced:
-          rank: 314
+          rank: 321
           score: 23.0
         citation_heavy:
-          rank: 312
+          rank: 319
           score: 23.1
         method_repro_heavy:
-          rank: 311
+          rank: 318
           score: 30.3
         frontier_heavy:
-          rank: 289
+          rank: 296
           score: 39.4
         topic_heavy:
-          rank: 315
+          rank: 322
           score: 16.8
   grade: skip
   taxonomy:
@@ -26127,19 +26127,19 @@
       rank_range: 30
       profiles:
         balanced:
-          rank: 317
+          rank: 324
           score: 22.4
         citation_heavy:
-          rank: 316
+          rank: 323
           score: 22.4
         method_repro_heavy:
-          rank: 312
+          rank: 319
           score: 29.9
         frontier_heavy:
-          rank: 294
+          rank: 301
           score: 39.0
         topic_heavy:
-          rank: 324
+          rank: 331
           score: 16.0
   grade: skip
   taxonomy:
@@ -26255,22 +26255,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 109
+      rank_range: 110
       profiles:
         balanced:
-          rank: 298
+          rank: 304
           score: 25.7
         citation_heavy:
-          rank: 271
+          rank: 277
           score: 27.2
         method_repro_heavy:
-          rank: 281
+          rank: 287
           score: 34.8
         frontier_heavy:
-          rank: 189
+          rank: 194
           score: 49.3
         topic_heavy:
-          rank: 296
+          rank: 302
           score: 18.7
   grade: skip
   taxonomy:
@@ -26395,22 +26395,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 37
+      rank_range: 36
       profiles:
         balanced:
-          rank: 276
+          rank: 280
           score: 29.1
         citation_heavy:
-          rank: 255
+          rank: 261
           score: 28.6
         method_repro_heavy:
-          rank: 274
+          rank: 279
           score: 36.2
         frontier_heavy:
-          rank: 252
+          rank: 259
           score: 43.5
         topic_heavy:
-          rank: 239
+          rank: 244
           score: 22.9
   grade: skip
   taxonomy:
@@ -26528,22 +26528,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 61
+      rank_range: 59
       profiles:
         balanced:
-          rank: 254
+          rank: 257
           score: 31.6
         citation_heavy:
-          rank: 212
+          rank: 215
           score: 31.9
         method_repro_heavy:
-          rank: 258
+          rank: 262
           score: 39.1
         frontier_heavy:
-          rank: 197
+          rank: 203
           score: 49.0
         topic_heavy:
-          rank: 213
+          rank: 215
           score: 25.4
   grade: skip
   taxonomy:
@@ -26663,22 +26663,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 91
+      rank_range: 95
       profiles:
         balanced:
-          rank: 268
+          rank: 272
           score: 30.2
         citation_heavy:
-          rank: 334
+          rank: 341
           score: 20.3
         method_repro_heavy:
-          rank: 247
+          rank: 250
           score: 40.5
         frontier_heavy:
-          rank: 338
+          rank: 345
           score: 29.0
         topic_heavy:
-          rank: 312
+          rank: 319
           score: 16.9
   grade: skip
   taxonomy:
@@ -26798,22 +26798,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 104
+      rank_range: 108
       profiles:
         balanced:
-          rank: 235
+          rank: 238
           score: 34.2
         citation_heavy:
-          rank: 298
+          rank: 305
           score: 25.2
         method_repro_heavy:
-          rank: 219
+          rank: 222
           score: 43.7
         frontier_heavy:
-          rank: 323
+          rank: 330
           score: 33.5
         topic_heavy:
-          rank: 257
+          rank: 262
           score: 22.1
   grade: skip
   taxonomy:
@@ -26935,19 +26935,19 @@
       rank_range: 105
       profiles:
         balanced:
-          rank: 159
+          rank: 162
           score: 40.1
         citation_heavy:
-          rank: 192
+          rank: 195
           score: 34.4
         method_repro_heavy:
-          rank: 109
+          rank: 112
           score: 54.4
         frontier_heavy:
-          rank: 125
+          rank: 128
           score: 57.9
         topic_heavy:
-          rank: 214
+          rank: 217
           score: 25.3
   grade: skip
   taxonomy:
@@ -27072,22 +27072,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 98
+      rank_range: 102
       profiles:
         balanced:
-          rank: 256
+          rank: 259
           score: 31.4
         citation_heavy:
-          rank: 320
+          rank: 327
           score: 22.0
         method_repro_heavy:
-          rank: 227
+          rank: 230
           score: 42.4
         frontier_heavy:
-          rank: 325
+          rank: 332
           score: 33.2
         topic_heavy:
-          rank: 307
+          rank: 314
           score: 17.7
   grade: skip
   taxonomy:
@@ -27198,19 +27198,19 @@
       rank_range: 28
       profiles:
         balanced:
-          rank: 318
+          rank: 325
           score: 22.4
         citation_heavy:
-          rank: 325
+          rank: 332
           score: 21.5
         method_repro_heavy:
-          rank: 323
+          rank: 330
           score: 27.1
         frontier_heavy:
-          rank: 332
+          rank: 339
           score: 30.6
         topic_heavy:
-          rank: 304
+          rank: 311
           score: 18.0
   grade: skip
   taxonomy:
@@ -27333,22 +27333,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 104
+      rank_range: 108
       profiles:
         balanced:
-          rank: 223
+          rank: 226
           score: 34.8
         citation_heavy:
-          rank: 286
+          rank: 293
           score: 26.2
         method_repro_heavy:
-          rank: 212
+          rank: 215
           score: 44.7
         frontier_heavy:
-          rank: 316
+          rank: 323
           score: 35.7
         topic_heavy:
-          rank: 244
+          rank: 249
           score: 22.5
   grade: skip
   taxonomy:
@@ -27464,22 +27464,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 104
+      rank_range: 105
       profiles:
         balanced:
-          rank: 249
+          rank: 252
           score: 32.7
         citation_heavy:
-          rank: 182
+          rank: 184
           score: 35.5
         method_repro_heavy:
-          rank: 256
+          rank: 260
           score: 39.4
         frontier_heavy:
-          rank: 152
+          rank: 155
           score: 54.3
         topic_heavy:
-          rank: 195
+          rank: 196
           score: 28.3
   grade: skip
   taxonomy:
@@ -27587,22 +27587,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 121
+      rank_range: 125
       profiles:
         balanced:
-          rank: 149
+          rank: 151
           score: 41.7
         citation_heavy:
-          rank: 204
+          rank: 207
           score: 32.8
         method_repro_heavy:
-          rank: 140
+          rank: 143
           score: 51.8
         frontier_heavy:
-          rank: 261
+          rank: 268
           score: 42.5
         topic_heavy:
-          rank: 189
+          rank: 190
           score: 29.1
   grade: skip
   taxonomy:
@@ -27721,22 +27721,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 84
+      rank_range: 88
       profiles:
         balanced:
-          rank: 220
+          rank: 223
           score: 35.2
         citation_heavy:
-          rank: 278
+          rank: 285
           score: 27.1
         method_repro_heavy:
-          rank: 197
+          rank: 200
           score: 46.5
         frontier_heavy:
-          rank: 281
+          rank: 288
           score: 40.5
         topic_heavy:
-          rank: 258
+          rank: 263
           score: 22.0
   grade: skip
   taxonomy:
@@ -27845,22 +27845,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 107
+      rank_range: 111
       profiles:
         balanced:
-          rank: 186
+          rank: 189
           score: 37.9
         citation_heavy:
-          rank: 259
+          rank: 265
           score: 28.5
         method_repro_heavy:
-          rank: 163
+          rank: 166
           score: 50.1
         frontier_heavy:
-          rank: 270
+          rank: 277
           score: 42.1
         topic_heavy:
-          rank: 236
+          rank: 241
           score: 23.2
   grade: skip
   taxonomy:
@@ -27983,22 +27983,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 64
+      rank_range: 67
       profiles:
         balanced:
-          rank: 146
+          rank: 147
           score: 42.0
         citation_heavy:
-          rank: 181
+          rank: 183
           score: 35.6
         method_repro_heavy:
-          rank: 139
+          rank: 142
           score: 51.9
         frontier_heavy:
-          rank: 203
+          rank: 209
           score: 48.2
         topic_heavy:
-          rank: 176
+          rank: 177
           score: 30.7
   grade: skip
   taxonomy:
@@ -28121,22 +28121,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 125
       profiles:
         balanced:
-          rank: 193
+          rank: 196
           score: 37.8
         citation_heavy:
-          rank: 219
+          rank: 222
           score: 31.6
         method_repro_heavy:
-          rank: 131
+          rank: 134
           score: 52.9
         frontier_heavy:
-          rank: 139
+          rank: 142
           score: 56.3
         topic_heavy:
-          rank: 254
+          rank: 259
           score: 22.2
   grade: skip
   taxonomy:
@@ -28244,22 +28244,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 113
+      rank_range: 117
       profiles:
         balanced:
-          rank: 255
+          rank: 258
           score: 31.6
         citation_heavy:
-          rank: 313
+          rank: 320
           score: 23.0
         method_repro_heavy:
-          rank: 210
+          rank: 213
           score: 45.0
         frontier_heavy:
-          rank: 280
+          rank: 287
           score: 40.6
         topic_heavy:
-          rank: 323
+          rank: 330
           score: 16.2
   grade: skip
   taxonomy:
@@ -28378,22 +28378,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 104
+      rank_range: 105
       profiles:
         balanced:
-          rank: 250
+          rank: 253
           score: 32.7
         citation_heavy:
-          rank: 183
+          rank: 185
           score: 35.5
         method_repro_heavy:
-          rank: 257
+          rank: 261
           score: 39.4
         frontier_heavy:
-          rank: 153
+          rank: 156
           score: 54.3
         topic_heavy:
-          rank: 196
+          rank: 197
           score: 28.3
   grade: skip
   taxonomy:
@@ -28502,22 +28502,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 124
+      rank_range: 125
       profiles:
         balanced:
-          rank: 309
+          rank: 316
           score: 23.4
         citation_heavy:
-          rank: 301
+          rank: 308
           score: 24.5
         method_repro_heavy:
-          rank: 298
+          rank: 305
           score: 33.3
         frontier_heavy:
-          rank: 207
+          rank: 213
           score: 47.7
         topic_heavy:
-          rank: 331
+          rank: 338
           score: 15.5
   grade: skip
   taxonomy:
@@ -28641,19 +28641,19 @@
       rank_range: 32
       profiles:
         balanced:
-          rank: 331
+          rank: 338
           score: 18.3
         citation_heavy:
-          rank: 342
+          rank: 349
           score: 17.5
         method_repro_heavy:
-          rank: 321
+          rank: 328
           score: 27.3
         frontier_heavy:
-          rank: 315
+          rank: 322
           score: 36.0
         topic_heavy:
-          rank: 347
+          rank: 354
           score: 10.4
   grade: skip
   taxonomy:
@@ -28766,22 +28766,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 56
+      rank_range: 55
       profiles:
         balanced:
-          rank: 163
+          rank: 166
           score: 39.6
         citation_heavy:
-          rank: 199
+          rank: 202
           score: 33.0
         method_repro_heavy:
-          rank: 148
+          rank: 151
           score: 51.4
         frontier_heavy:
-          rank: 183
+          rank: 188
           score: 49.6
         topic_heavy:
-          rank: 204
+          rank: 206
           score: 26.6
   grade: skip
   taxonomy:
@@ -28901,19 +28901,19 @@
       rank_range: 26
       profiles:
         balanced:
-          rank: 304
+          rank: 311
           score: 25.3
         citation_heavy:
-          rank: 288
+          rank: 295
           score: 25.9
         method_repro_heavy:
-          rank: 304
+          rank: 311
           score: 31.8
         frontier_heavy:
-          rank: 278
+          rank: 285
           score: 41.0
         topic_heavy:
-          rank: 281
+          rank: 287
           score: 20.0
   grade: skip
   taxonomy:
@@ -29034,22 +29034,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 56
+      rank_range: 55
       profiles:
         balanced:
-          rank: 164
+          rank: 167
           score: 39.6
         citation_heavy:
-          rank: 201
+          rank: 204
           score: 33.0
         method_repro_heavy:
-          rank: 149
+          rank: 152
           score: 51.4
         frontier_heavy:
-          rank: 185
+          rank: 190
           score: 49.6
         topic_heavy:
-          rank: 205
+          rank: 207
           score: 26.6
   grade: skip
   taxonomy:
@@ -29172,19 +29172,19 @@
       rank_range: 26
       profiles:
         balanced:
-          rank: 302
+          rank: 309
           score: 25.6
         citation_heavy:
-          rank: 303
+          rank: 310
           score: 24.4
         method_repro_heavy:
-          rank: 294
+          rank: 301
           score: 33.9
         frontier_heavy:
-          rank: 277
+          rank: 284
           score: 41.0
         topic_heavy:
-          rank: 303
+          rank: 310
           score: 18.0
   grade: skip
   taxonomy:
@@ -29304,22 +29304,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 72
+      rank_range: 75
       profiles:
         balanced:
-          rank: 232
+          rank: 235
           score: 34.3
         citation_heavy:
-          rank: 189
+          rank: 191
           score: 34.9
         method_repro_heavy:
-          rank: 252
+          rank: 256
           score: 39.7
         frontier_heavy:
-          rank: 212
+          rank: 219
           score: 47.2
         topic_heavy:
-          rank: 180
+          rank: 181
           score: 30.1
   grade: skip
   taxonomy:
@@ -29433,22 +29433,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 123
+      rank_range: 126
       profiles:
         balanced:
-          rank: 194
+          rank: 197
           score: 37.7
         citation_heavy:
-          rank: 252
+          rank: 258
           score: 28.8
         method_repro_heavy:
-          rank: 138
+          rank: 141
           score: 52.0
         frontier_heavy:
-          rank: 205
+          rank: 211
           score: 47.9
         topic_heavy:
-          rank: 261
+          rank: 267
           score: 21.5
   grade: skip
   taxonomy:
@@ -29570,22 +29570,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 59
+      rank_range: 58
       profiles:
         balanced:
-          rank: 172
+          rank: 175
           score: 39.1
         citation_heavy:
-          rank: 206
+          rank: 209
           score: 32.4
         method_repro_heavy:
-          rank: 152
+          rank: 155
           score: 51.0
         frontier_heavy:
-          rank: 194
+          rank: 200
           score: 49.2
         topic_heavy:
-          rank: 211
+          rank: 213
           score: 25.9
   grade: skip
   taxonomy:
@@ -29711,13 +29711,13 @@
           rank: 118
           score: 47.6
         citation_heavy:
-          rank: 156
+          rank: 157
           score: 39.5
         method_repro_heavy:
           rank: 57
           score: 61.4
         frontier_heavy:
-          rank: 119
+          rank: 121
           score: 58.5
         topic_heavy:
           rank: 163
@@ -29839,22 +29839,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 65
+      rank_range: 63
       profiles:
         balanced:
-          rank: 282
+          rank: 287
           score: 28.3
         citation_heavy:
-          rank: 236
+          rank: 242
           score: 29.9
         method_repro_heavy:
-          rank: 279
+          rank: 285
           score: 35.1
         frontier_heavy:
-          rank: 217
+          rank: 224
           score: 46.9
         topic_heavy:
-          rank: 234
+          rank: 238
           score: 23.3
   grade: skip
   taxonomy:
@@ -29981,19 +29981,19 @@
       rank_range: 43
       profiles:
         balanced:
-          rank: 312
+          rank: 319
           score: 23.3
         citation_heavy:
-          rank: 322
+          rank: 329
           score: 21.7
         method_repro_heavy:
-          rank: 303
+          rank: 310
           score: 32.5
         frontier_heavy:
-          rank: 290
+          rank: 297
           score: 39.3
         topic_heavy:
-          rank: 333
+          rank: 340
           score: 14.9
   grade: skip
   taxonomy:
@@ -30113,22 +30113,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 63
+      rank_range: 61
       profiles:
         balanced:
-          rank: 279
+          rank: 284
           score: 28.7
         citation_heavy:
-          rank: 257
+          rank: 263
           score: 28.5
         method_repro_heavy:
-          rank: 266
+          rank: 270
           score: 37.2
         frontier_heavy:
-          rank: 216
+          rank: 223
           score: 46.9
         topic_heavy:
-          rank: 262
+          rank: 268
           score: 21.4
   grade: skip
   taxonomy:
@@ -30249,22 +30249,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 77
+      rank_range: 76
       profiles:
         balanced:
-          rank: 253
+          rank: 256
           score: 31.8
         citation_heavy:
-          rank: 193
+          rank: 196
           score: 34.1
         method_repro_heavy:
-          rank: 265
+          rank: 269
           score: 37.4
         frontier_heavy:
-          rank: 188
+          rank: 193
           score: 49.4
         topic_heavy:
-          rank: 197
+          rank: 198
           score: 28.1
   grade: skip
   taxonomy:
@@ -30383,22 +30383,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 81
+      rank_range: 80
       profiles:
         balanced:
-          rank: 157
+          rank: 159
           score: 40.9
         citation_heavy:
-          rank: 188
+          rank: 190
           score: 35.0
         method_repro_heavy:
-          rank: 119
+          rank: 122
           score: 53.5
         frontier_heavy:
-          rank: 155
+          rank: 158
           score: 54.3
         topic_heavy:
-          rank: 200
+          rank: 202
           score: 27.5
   grade: skip
   taxonomy:
@@ -30514,22 +30514,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 111
+      rank_range: 114
       profiles:
         balanced:
-          rank: 205
+          rank: 208
           score: 36.3
         citation_heavy:
-          rank: 241
+          rank: 247
           score: 29.4
         method_repro_heavy:
-          rank: 156
+          rank: 159
           score: 50.5
         frontier_heavy:
-          rank: 176
+          rank: 181
           score: 51.0
         topic_heavy:
-          rank: 267
+          rank: 273
           score: 21.1
   grade: skip
   taxonomy:
@@ -30647,22 +30647,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 61
+      rank_range: 60
       profiles:
         balanced:
-          rank: 295
+          rank: 301
           score: 26.6
         citation_heavy:
-          rank: 267
+          rank: 273
           score: 27.8
         method_repro_heavy:
-          rank: 292
+          rank: 299
           score: 33.9
         frontier_heavy:
-          rank: 234
+          rank: 241
           score: 45.7
         topic_heavy:
-          rank: 269
+          rank: 275
           score: 20.9
   grade: skip
   taxonomy:
@@ -30774,22 +30774,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 109
+      rank_range: 110
       profiles:
         balanced:
-          rank: 301
+          rank: 308
           score: 25.7
         citation_heavy:
-          rank: 275
+          rank: 282
           score: 27.2
         method_repro_heavy:
-          rank: 284
+          rank: 291
           score: 34.8
         frontier_heavy:
-          rank: 192
+          rank: 198
           score: 49.3
         topic_heavy:
-          rank: 299
+          rank: 306
           score: 18.7
   grade: skip
   taxonomy:
@@ -30909,22 +30909,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 62
+      rank_range: 60
       profiles:
         balanced:
-          rank: 261
+          rank: 264
           score: 31.0
         citation_heavy:
-          rank: 223
+          rank: 227
           score: 31.2
         method_repro_heavy:
-          rank: 261
+          rank: 265
           score: 38.7
         frontier_heavy:
-          rank: 199
+          rank: 205
           score: 48.5
         topic_heavy:
-          rank: 224
+          rank: 227
           score: 24.5
   grade: skip
   taxonomy:
@@ -31045,22 +31045,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 75
+      rank_range: 74
       profiles:
         balanced:
-          rank: 140
+          rank: 141
           score: 42.6
         citation_heavy:
-          rank: 174
+          rank: 175
           score: 37.0
         method_repro_heavy:
-          rank: 107
+          rank: 109
           score: 54.6
         frontier_heavy:
-          rank: 144
+          rank: 147
           score: 55.5
         topic_heavy:
-          rank: 182
+          rank: 183
           score: 29.9
   grade: skip
   taxonomy:
@@ -31178,22 +31178,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 81
+      rank_range: 80
       profiles:
         balanced:
-          rank: 156
+          rank: 158
           score: 40.9
         citation_heavy:
-          rank: 187
+          rank: 189
           score: 35.0
         method_repro_heavy:
-          rank: 118
+          rank: 121
           score: 53.5
         frontier_heavy:
-          rank: 154
+          rank: 157
           score: 54.3
         topic_heavy:
-          rank: 199
+          rank: 201
           score: 27.5
   grade: skip
   taxonomy:
@@ -31310,19 +31310,19 @@
       rank_range: 93
       profiles:
         balanced:
-          rank: 179
+          rank: 182
           score: 38.6
         citation_heavy:
-          rank: 207
+          rank: 210
           score: 32.2
         method_repro_heavy:
-          rank: 137
+          rank: 140
           score: 52.0
         frontier_heavy:
-          rank: 169
+          rank: 173
           score: 52.6
         topic_heavy:
-          rank: 230
+          rank: 233
           score: 24.3
   grade: skip
   taxonomy:
@@ -31439,22 +31439,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 61
+      rank_range: 60
       profiles:
         balanced:
-          rank: 296
+          rank: 302
           score: 26.6
         citation_heavy:
-          rank: 268
+          rank: 274
           score: 27.8
         method_repro_heavy:
-          rank: 293
+          rank: 300
           score: 33.9
         frontier_heavy:
-          rank: 235
+          rank: 242
           score: 45.7
         topic_heavy:
-          rank: 270
+          rank: 276
           score: 20.9
   grade: skip
   taxonomy:
@@ -31574,22 +31574,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 64
+      rank_range: 61
       profiles:
         balanced:
-          rank: 275
+          rank: 279
           score: 29.2
         citation_heavy:
-          rank: 246
+          rank: 252
           score: 29.1
         method_repro_heavy:
-          rank: 262
+          rank: 266
           score: 37.6
         frontier_heavy:
-          rank: 211
+          rank: 218
           score: 47.3
         topic_heavy:
-          rank: 256
+          rank: 261
           score: 22.1
   grade: skip
   taxonomy:
@@ -31708,19 +31708,19 @@
       rank_range: 90
       profiles:
         balanced:
-          rank: 334
+          rank: 341
           score: 17.5
         citation_heavy:
-          rank: 306
+          rank: 313
           score: 24.3
         method_repro_heavy:
-          rank: 332
+          rank: 339
           score: 22.4
         frontier_heavy:
-          rank: 244
+          rank: 251
           score: 44.6
         topic_heavy:
-          rank: 319
+          rank: 326
           score: 16.5
   grade: skip
   taxonomy:
@@ -31847,19 +31847,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 85
+      rank_range: 92
       profiles:
         balanced:
-          rank: 171
+          rank: 174
           score: 39.2
         citation_heavy:
-          rank: 165
+          rank: 166
           score: 37.9
         method_repro_heavy:
-          rank: 223
+          rank: 226
           score: 42.9
         frontier_heavy:
-          rank: 238
+          rank: 245
           score: 45.3
         topic_heavy:
           rank: 153
@@ -31986,19 +31986,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 118
+      rank_range: 125
       profiles:
         balanced:
-          rank: 198
+          rank: 201
           score: 37.2
         citation_heavy:
-          rank: 167
+          rank: 168
           score: 37.7
         method_repro_heavy:
-          rank: 232
+          rank: 235
           score: 41.8
         frontier_heavy:
-          rank: 275
+          rank: 282
           score: 41.4
         topic_heavy:
           rank: 157
@@ -32193,7 +32193,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 58
+      rank_range: 63
       profiles:
         balanced:
           rank: 128
@@ -32202,10 +32202,10 @@
           rank: 135
           score: 44.6
         method_repro_heavy:
-          rank: 136
+          rank: 139
           score: 52.1
         frontier_heavy:
-          rank: 186
+          rank: 191
           score: 49.6
         topic_heavy:
           rank: 133
@@ -32399,22 +32399,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 99
+      rank_range: 105
       profiles:
         balanced:
-          rank: 216
+          rank: 219
           score: 35.5
         citation_heavy:
-          rank: 180
+          rank: 182
           score: 35.8
         method_repro_heavy:
-          rank: 236
+          rank: 239
           score: 41.4
         frontier_heavy:
-          rank: 271
+          rank: 278
           score: 42.0
         topic_heavy:
-          rank: 172
+          rank: 173
           score: 31.0
     keyword_scores:
       AI for CAD: 0
@@ -32612,22 +32612,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 86
+      rank_range: 92
       profiles:
         balanced:
-          rank: 202
+          rank: 205
           score: 36.5
         citation_heavy:
-          rank: 186
+          rank: 188
           score: 35.3
         method_repro_heavy:
-          rank: 241
+          rank: 244
           score: 40.7
         frontier_heavy:
-          rank: 254
+          rank: 261
           score: 43.4
         topic_heavy:
-          rank: 168
+          rank: 169
           score: 31.6
   has_real_world: false
   title_cn: NerVE：用于从点云中提取参数曲线的神经体积边缘
@@ -32764,22 +32764,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 68
+      rank_range: 73
       profiles:
         balanced:
-          rank: 247
+          rank: 250
           score: 33.0
         citation_heavy:
-          rank: 210
+          rank: 213
           score: 32.1
         method_repro_heavy:
-          rank: 253
+          rank: 257
           score: 39.7
         frontier_heavy:
-          rank: 274
+          rank: 281
           score: 41.6
         topic_heavy:
-          rank: 206
+          rank: 208
           score: 26.6
   has_real_world: false
   title_cn: SepicNet：通过曲线参数推断恢复三维形状中的尖锐边缘
@@ -32921,19 +32921,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 85
+      rank_range: 89
       profiles:
         balanced:
-          rank: 212
+          rank: 215
           score: 35.8
         citation_heavy:
-          rank: 154
+          rank: 155
           score: 39.7
         method_repro_heavy:
-          rank: 239
+          rank: 242
           score: 40.9
         frontier_heavy:
-          rank: 236
+          rank: 243
           score: 45.5
         topic_heavy:
           rank: 154
@@ -33117,19 +33117,19 @@
       rank_range: 103
       profiles:
         balanced:
-          rank: 327
+          rank: 334
           score: 19.8
         citation_heavy:
-          rank: 277
+          rank: 284
           score: 27.1
         method_repro_heavy:
-          rank: 329
+          rank: 336
           score: 23.9
         frontier_heavy:
-          rank: 226
+          rank: 233
           score: 46.2
         topic_heavy:
-          rank: 284
+          rank: 290
           score: 19.7
   grade: skip
   taxonomy:
@@ -33255,19 +33255,19 @@
       rank_range: 90
       profiles:
         balanced:
-          rank: 333
+          rank: 340
           score: 17.5
         citation_heavy:
-          rank: 305
+          rank: 312
           score: 24.3
         method_repro_heavy:
-          rank: 331
+          rank: 338
           score: 22.4
         frontier_heavy:
-          rank: 243
+          rank: 250
           score: 44.6
         topic_heavy:
-          rank: 318
+          rank: 325
           score: 16.5
   grade: skip
   taxonomy:
@@ -33403,19 +33403,19 @@
       rank_range: 30
       profiles:
         balanced:
-          rank: 338
+          rank: 345
           score: 16.2
         citation_heavy:
-          rank: 340
+          rank: 347
           score: 18.7
         method_repro_heavy:
-          rank: 343
+          rank: 350
           score: 17.7
         frontier_heavy:
-          rank: 346
+          rank: 353
           score: 21.2
         topic_heavy:
-          rank: 316
+          rank: 323
           score: 16.6
     keyword_scores:
       AI for CAD: 0
@@ -33588,19 +33588,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 138
+      rank_range: 145
       profiles:
         balanced:
-          rank: 138
+          rank: 139
           score: 42.8
         citation_heavy:
           rank: 131
           score: 45.4
         method_repro_heavy:
-          rank: 242
+          rank: 245
           score: 40.7
         frontier_heavy:
-          rank: 246
+          rank: 253
           score: 44.6
         topic_heavy:
           rank: 108
@@ -33734,19 +33734,19 @@
       rank_range: 22
       profiles:
         balanced:
-          rank: 340
+          rank: 347
           score: 15.3
         citation_heavy:
-          rank: 330
+          rank: 337
           score: 20.6
         method_repro_heavy:
-          rank: 344
+          rank: 351
           score: 17.1
         frontier_heavy:
-          rank: 329
+          rank: 336
           score: 31.9
         topic_heavy:
-          rank: 322
+          rank: 329
           score: 16.2
   grade: skip
   taxonomy:
@@ -33887,7 +33887,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 120
+      rank_range: 123
       profiles:
         balanced:
           rank: 109
@@ -33896,10 +33896,10 @@
           rank: 82
           score: 55.1
         method_repro_heavy:
-          rank: 177
+          rank: 180
           score: 48.1
         frontier_heavy:
-          rank: 147
+          rank: 150
           score: 54.9
         topic_heavy:
           rank: 57
@@ -34076,19 +34076,19 @@
       rank_range: 107
       profiles:
         balanced:
-          rank: 324
+          rank: 331
           score: 20.4
         citation_heavy:
-          rank: 265
+          rank: 271
           score: 27.8
         method_repro_heavy:
-          rank: 327
+          rank: 334
           score: 24.3
         frontier_heavy:
-          rank: 220
+          rank: 227
           score: 46.7
         topic_heavy:
-          rank: 275
+          rank: 281
           score: 20.5
   grade: skip
   taxonomy:
@@ -34213,22 +34213,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 57
+      rank_range: 58
       profiles:
         balanced:
-          rank: 330
+          rank: 337
           score: 18.8
         citation_heavy:
-          rank: 300
+          rank: 307
           score: 25.1
         method_repro_heavy:
-          rank: 337
+          rank: 344
           score: 20.5
         frontier_heavy:
-          rank: 305
+          rank: 312
           score: 37.6
         topic_heavy:
-          rank: 280
+          rank: 286
           score: 20.2
   grade: skip
   taxonomy:
@@ -34600,22 +34600,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 62
+      rank_range: 65
       profiles:
         balanced:
-          rank: 277
+          rank: 281
           score: 29.0
         citation_heavy:
-          rank: 258
+          rank: 264
           score: 28.5
         method_repro_heavy:
-          rank: 295
+          rank: 302
           score: 33.8
         frontier_heavy:
-          rank: 283
+          rank: 290
           score: 40.1
         topic_heavy:
-          rank: 233
+          rank: 237
           score: 23.7
     keyword_scores:
       AI for CAD: 0
@@ -34788,22 +34788,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 135
+      rank_range: 141
       profiles:
         balanced:
-          rank: 280
+          rank: 285
           score: 28.4
         citation_heavy:
-          rank: 194
+          rank: 197
           score: 34.0
         method_repro_heavy:
-          rank: 313
+          rank: 320
           score: 29.8
         frontier_heavy:
-          rank: 276
+          rank: 283
           score: 41.3
         topic_heavy:
-          rank: 178
+          rank: 179
           score: 30.4
   has_real_world: false
   title_cn: FR-CSG：面向构造实体几何的快速可靠建模
@@ -34951,19 +34951,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 93
+      rank_range: 96
       profiles:
         balanced:
-          rank: 170
+          rank: 173
           score: 39.3
         citation_heavy:
           rank: 128
           score: 45.8
         method_repro_heavy:
-          rank: 221
+          rank: 224
           score: 43.1
         frontier_heavy:
-          rank: 160
+          rank: 163
           score: 53.6
         topic_heavy:
           rank: 130
@@ -35161,19 +35161,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 127
+      rank_range: 132
       profiles:
         balanced:
-          rank: 243
+          rank: 246
           score: 33.5
         citation_heavy:
-          rank: 152
+          rank: 153
           score: 39.9
         method_repro_heavy:
-          rank: 278
+          rank: 283
           score: 35.6
         frontier_heavy:
-          rank: 200
+          rank: 206
           score: 48.4
         topic_heavy:
           rank: 151
@@ -35356,19 +35356,19 @@
       rank_range: 82
       profiles:
         balanced:
-          rank: 342
+          rank: 349
           score: 14.6
         citation_heavy:
-          rank: 328
+          rank: 335
           score: 20.8
         method_repro_heavy:
-          rank: 338
+          rank: 345
           score: 20.4
         frontier_heavy:
-          rank: 260
+          rank: 267
           score: 42.5
         topic_heavy:
-          rank: 340
+          rank: 347
           score: 12.5
   grade: skip
   taxonomy:
@@ -35513,19 +35513,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 163
+      rank_range: 170
       profiles:
         balanced:
-          rank: 258
+          rank: 261
           score: 31.4
         citation_heavy:
-          rank: 185
+          rank: 187
           score: 35.5
         method_repro_heavy:
-          rank: 302
+          rank: 309
           score: 32.7
         frontier_heavy:
-          rank: 321
+          rank: 328
           score: 33.8
         topic_heavy:
           rank: 158
@@ -35738,7 +35738,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 106
+      rank_range: 112
       profiles:
         balanced:
           rank: 99
@@ -35747,10 +35747,10 @@
           rank: 111
           score: 50.3
         method_repro_heavy:
-          rank: 145
+          rank: 148
           score: 51.6
         frontier_heavy:
-          rank: 196
+          rank: 202
           score: 49.1
         topic_heavy:
           rank: 90
@@ -35942,7 +35942,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 54
+      rank_range: 55
       profiles:
         balanced:
           rank: 71
@@ -35951,10 +35951,10 @@
           rank: 76
           score: 55.7
         method_repro_heavy:
-          rank: 97
+          rank: 98
           score: 55.6
         frontier_heavy:
-          rank: 113
+          rank: 114
           score: 59.8
         topic_heavy:
           rank: 59
@@ -36123,19 +36123,19 @@
       rank_range: 43
       profiles:
         balanced:
-          rank: 344
+          rank: 351
           score: 14.2
         citation_heavy:
-          rank: 336
+          rank: 343
           score: 20.0
         method_repro_heavy:
-          rank: 341
+          rank: 348
           score: 18.8
         frontier_heavy:
-          rank: 301
+          rank: 308
           score: 38.0
         topic_heavy:
-          rank: 338
+          rank: 345
           score: 13.1
   grade: skip
   taxonomy:
@@ -36480,22 +36480,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 124
+      rank_range: 130
       profiles:
         balanced:
-          rank: 236
+          rank: 239
           score: 34.1
         citation_heavy:
-          rank: 176
+          rank: 177
           score: 36.6
         method_repro_heavy:
-          rank: 249
+          rank: 252
           score: 40.4
         frontier_heavy:
-          rank: 293
+          rank: 300
           score: 39.1
         topic_heavy:
-          rank: 169
+          rank: 170
           score: 31.5
     keyword_scores:
       AI for CAD: 7
@@ -36695,7 +36695,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 85
+      rank_range: 88
       profiles:
         balanced:
           rank: 88
@@ -36704,10 +36704,10 @@
           rank: 98
           score: 52.8
         method_repro_heavy:
-          rank: 99
+          rank: 101
           score: 55.5
         frontier_heavy:
-          rank: 164
+          rank: 167
           score: 52.9
         topic_heavy:
           rank: 79
@@ -36914,22 +36914,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 136
+      rank_range: 142
       profiles:
         balanced:
-          rank: 284
+          rank: 289
           score: 28.2
         citation_heavy:
-          rank: 213
+          rank: 216
           score: 31.7
         method_repro_heavy:
-          rank: 315
+          rank: 322
           score: 29.1
         frontier_heavy:
-          rank: 320
+          rank: 327
           score: 34.5
         topic_heavy:
-          rank: 184
+          rank: 185
           score: 29.8
   has_real_world: false
   title_cn: UV-Net：从边界表示中学习
@@ -37084,19 +37084,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 117
+      rank_range: 124
       profiles:
         balanced:
-          rank: 139
+          rank: 140
           score: 42.8
         citation_heavy:
           rank: 141
           score: 43.4
         method_repro_heavy:
-          rank: 217
+          rank: 220
           score: 44.0
         frontier_heavy:
-          rank: 241
+          rank: 248
           score: 44.8
         topic_heavy:
           rank: 124
@@ -37289,19 +37289,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 72
+      rank_range: 79
       profiles:
         balanced:
-          rank: 152
+          rank: 154
           score: 41.3
         citation_heavy:
           rank: 150
           score: 40.9
         method_repro_heavy:
-          rank: 180
+          rank: 183
           score: 48.0
         frontier_heavy:
-          rank: 222
+          rank: 229
           score: 46.5
         topic_heavy:
           rank: 150
@@ -37500,7 +37500,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 63
+      rank_range: 66
       profiles:
         balanced:
           rank: 103
@@ -37509,10 +37509,10 @@
           rank: 112
           score: 49.9
         method_repro_heavy:
-          rank: 108
+          rank: 110
           score: 54.6
         frontier_heavy:
-          rank: 166
+          rank: 169
           score: 52.8
         topic_heavy:
           rank: 109
@@ -37704,19 +37704,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 117
+      rank_range: 120
       profiles:
         balanced:
-          rank: 153
+          rank: 155
           score: 41.2
         citation_heavy:
           rank: 140
           score: 43.8
         method_repro_heavy:
-          rank: 240
+          rank: 243
           score: 40.9
         frontier_heavy:
-          rank: 209
+          rank: 216
           score: 47.4
         topic_heavy:
           rank: 123
@@ -37918,7 +37918,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 72
+      rank_range: 74
       profiles:
         balanced:
           rank: 60
@@ -37927,10 +37927,10 @@
           rank: 70
           score: 56.9
         method_repro_heavy:
-          rank: 88
+          rank: 89
           score: 56.5
         frontier_heavy:
-          rank: 120
+          rank: 122
           score: 58.5
         topic_heavy:
           rank: 48
@@ -38144,19 +38144,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 139
+      rank_range: 142
       profiles:
         balanced:
-          rank: 155
+          rank: 157
           score: 41.0
         citation_heavy:
           rank: 121
           score: 47.8
         method_repro_heavy:
-          rank: 246
+          rank: 249
           score: 40.5
         frontier_heavy:
-          rank: 195
+          rank: 201
           score: 49.1
         topic_heavy:
           rank: 107
@@ -38359,22 +38359,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 66
+      rank_range: 70
       profiles:
         balanced:
-          rank: 288
+          rank: 294
           score: 27.9
         citation_heavy:
-          rank: 230
+          rank: 234
           score: 30.7
         method_repro_heavy:
-          rank: 289
+          rank: 296
           score: 34.3
         frontier_heavy:
-          rank: 292
+          rank: 299
           score: 39.1
         topic_heavy:
-          rank: 226
+          rank: 229
           score: 24.5
     keyword_scores:
       AI for CAD: 7
@@ -38536,22 +38536,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 60
+      rank_range: 64
       profiles:
         balanced:
-          rank: 204
+          rank: 207
           score: 36.4
         citation_heavy:
-          rank: 184
+          rank: 186
           score: 35.5
         method_repro_heavy:
-          rank: 235
+          rank: 238
           score: 41.4
         frontier_heavy:
-          rank: 233
+          rank: 240
           score: 45.8
         topic_heavy:
-          rank: 175
+          rank: 176
           score: 30.9
   has_real_world: false
   title_cn: Text2CAD：从初学者到专家级文本提示生成顺序CAD模型
@@ -38676,19 +38676,19 @@
       rank_range: 104
       profiles:
         balanced:
-          rank: 326
+          rank: 333
           score: 19.8
         citation_heavy:
-          rank: 276
+          rank: 283
           score: 27.1
         method_repro_heavy:
-          rank: 328
+          rank: 335
           score: 23.9
         frontier_heavy:
-          rank: 224
+          rank: 231
           score: 46.2
         topic_heavy:
-          rank: 283
+          rank: 289
           score: 19.7
   grade: skip
   taxonomy:
@@ -38812,19 +38812,19 @@
       rank_range: 90
       profiles:
         balanced:
-          rank: 332
+          rank: 339
           score: 17.5
         citation_heavy:
-          rank: 304
+          rank: 311
           score: 24.3
         method_repro_heavy:
-          rank: 330
+          rank: 337
           score: 22.4
         frontier_heavy:
-          rank: 242
+          rank: 249
           score: 44.6
         topic_heavy:
-          rank: 317
+          rank: 324
           score: 16.5
   grade: skip
   taxonomy:
@@ -39178,19 +39178,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 38
+      rank_range: 41
       profiles:
         balanced:
-          rank: 130
+          rank: 131
           score: 44.5
         citation_heavy:
           rank: 127
           score: 45.9
         method_repro_heavy:
-          rank: 165
+          rank: 168
           score: 49.8
         frontier_heavy:
-          rank: 141
+          rank: 144
           score: 55.8
         topic_heavy:
           rank: 129
@@ -39379,7 +39379,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 110
+      rank_range: 117
       profiles:
         balanced:
           rank: 100
@@ -39388,10 +39388,10 @@
           rank: 119
           score: 49.0
         method_repro_heavy:
-          rank: 101
+          rank: 103
           score: 55.1
         frontier_heavy:
-          rank: 210
+          rank: 217
           score: 47.4
         topic_heavy:
           rank: 110
@@ -39589,7 +39589,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 105
+      rank_range: 108
       profiles:
         balanced:
           rank: 95
@@ -39598,10 +39598,10 @@
           rank: 90
           score: 53.6
         method_repro_heavy:
-          rank: 166
+          rank: 169
           score: 49.7
         frontier_heavy:
-          rank: 163
+          rank: 166
           score: 53.0
         topic_heavy:
           rank: 61
@@ -40016,7 +40016,7 @@
           rank: 53
           score: 59.6
         method_repro_heavy:
-          rank: 94
+          rank: 95
           score: 56.0
         frontier_heavy:
           rank: 105
@@ -40437,22 +40437,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 94
+      rank_range: 98
       profiles:
         balanced:
-          rank: 245
+          rank: 248
           score: 33.3
         citation_heavy:
-          rank: 197
+          rank: 200
           score: 33.6
         method_repro_heavy:
-          rank: 275
+          rank: 280
           score: 36.2
         frontier_heavy:
-          rank: 255
+          rank: 262
           score: 43.3
         topic_heavy:
-          rank: 181
+          rank: 182
           score: 30.1
   has_real_world: false
   title_cn: OpenECAD：一种用于可编辑3D-CAD设计的高效视觉语言模型
@@ -40771,22 +40771,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 66
+      rank_range: 67
       profiles:
         balanced:
-          rank: 329
+          rank: 336
           score: 18.9
         citation_heavy:
-          rank: 318
+          rank: 325
           score: 22.3
         method_repro_heavy:
-          rank: 340
+          rank: 347
           score: 18.9
         frontier_heavy:
-          rank: 342
+          rank: 349
           score: 26.9
         topic_heavy:
-          rank: 276
+          rank: 282
           score: 20.5
   grade: skip
   taxonomy:
@@ -40910,19 +40910,19 @@
       rank_range: 2
       profiles:
         balanced:
-          rank: 352
+          rank: 359
           score: 6.7
         citation_heavy:
-          rank: 352
+          rank: 359
           score: 8.1
         method_repro_heavy:
-          rank: 352
+          rank: 359
           score: 4.7
         frontier_heavy:
-          rank: 352
+          rank: 359
           score: 5.7
         topic_heavy:
-          rank: 350
+          rank: 357
           score: 9.1
   grade: skip
   taxonomy:
@@ -41047,22 +41047,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 58
+      rank_range: 59
       profiles:
         balanced:
-          rank: 308
+          rank: 315
           score: 23.7
         citation_heavy:
-          rank: 315
+          rank: 322
           score: 22.8
         method_repro_heavy:
-          rank: 322
+          rank: 329
           score: 27.3
         frontier_heavy:
-          rank: 340
+          rank: 347
           score: 28.4
         topic_heavy:
-          rank: 282
+          rank: 288
           score: 19.8
     keyword_scores:
       AI for CAD: 4
@@ -41218,7 +41218,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 107
+      rank_range: 114
       profiles:
         balanced:
           rank: 125
@@ -41227,10 +41227,10 @@
           rank: 129
           score: 45.6
         method_repro_heavy:
-          rank: 168
+          rank: 171
           score: 49.4
         frontier_heavy:
-          rank: 227
+          rank: 234
           score: 46.2
         topic_heavy:
           rank: 120
@@ -41411,22 +41411,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 92
+      rank_range: 94
       profiles:
         balanced:
-          rank: 315
+          rank: 322
           score: 23.0
         citation_heavy:
-          rank: 285
+          rank: 292
           score: 26.2
         method_repro_heavy:
-          rank: 324
+          rank: 331
           score: 26.6
         frontier_heavy:
-          rank: 335
+          rank: 342
           score: 29.7
         topic_heavy:
-          rank: 243
+          rank: 248
           score: 22.5
     keyword_scores:
       AI for CAD: 2
@@ -41590,19 +41590,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 106
+      rank_range: 113
       profiles:
         balanced:
-          rank: 131
+          rank: 132
           score: 44.5
         citation_heavy:
           rank: 126
           score: 46.4
         method_repro_heavy:
-          rank: 202
+          rank: 205
           score: 45.9
         frontier_heavy:
-          rank: 218
+          rank: 225
           score: 46.8
         topic_heavy:
           rank: 112
@@ -41790,19 +41790,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 172
+      rank_range: 179
       profiles:
         balanced:
-          rank: 225
+          rank: 228
           score: 34.7
         citation_heavy:
-          rank: 155
+          rank: 156
           score: 39.6
         method_repro_heavy:
-          rank: 280
+          rank: 286
           score: 34.9
         frontier_heavy:
-          rank: 310
+          rank: 317
           score: 37.5
         topic_heavy:
           rank: 138
@@ -42214,19 +42214,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 118
+      rank_range: 123
       profiles:
         balanced:
-          rank: 251
+          rank: 254
           score: 32.6
         citation_heavy:
-          rank: 166
+          rank: 167
           score: 37.7
         method_repro_heavy:
-          rank: 277
+          rank: 282
           score: 35.7
         frontier_heavy:
-          rank: 258
+          rank: 265
           score: 42.9
         topic_heavy:
           rank: 159
@@ -42345,19 +42345,19 @@
       rank_range: 66
       profiles:
         balanced:
-          rank: 347
+          rank: 354
           score: 11.1
         citation_heavy:
-          rank: 344
+          rank: 351
           score: 16.7
         method_repro_heavy:
-          rank: 342
+          rank: 349
           score: 18.2
         frontier_heavy:
-          rank: 285
+          rank: 292
           score: 40.0
         topic_heavy:
-          rank: 351
+          rank: 358
           score: 7.7
   grade: skip
   taxonomy:
@@ -42484,19 +42484,19 @@
       rank_range: 88
       profiles:
         balanced:
-          rank: 335
+          rank: 342
           score: 16.9
         citation_heavy:
-          rank: 309
+          rank: 316
           score: 23.6
         method_repro_heavy:
-          rank: 333
+          rank: 340
           score: 22.0
         frontier_heavy:
-          rank: 247
+          rank: 254
           score: 44.2
         topic_heavy:
-          rank: 327
+          rank: 334
           score: 15.7
   grade: skip
   taxonomy:
@@ -42612,19 +42612,19 @@
       rank_range: 3
       profiles:
         balanced:
-          rank: 351
+          rank: 358
           score: 7.5
         citation_heavy:
-          rank: 350
+          rank: 357
           score: 9.2
         method_repro_heavy:
-          rank: 351
+          rank: 358
           score: 5.5
         frontier_heavy:
-          rank: 351
+          rank: 358
           score: 7.0
         topic_heavy:
-          rank: 348
+          rank: 355
           score: 10.0
   grade: skip
   taxonomy:
@@ -42765,22 +42765,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 130
+      rank_range: 136
       profiles:
         balanced:
-          rank: 259
+          rank: 262
           score: 31.2
         citation_heavy:
-          rank: 190
+          rank: 192
           score: 34.9
         method_repro_heavy:
-          rank: 297
+          rank: 304
           score: 33.4
         frontier_heavy:
-          rank: 295
+          rank: 302
           score: 39.0
         topic_heavy:
-          rank: 167
+          rank: 168
           score: 31.8
     keyword_scores:
       AI for CAD: 8
@@ -42966,19 +42966,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 82
+      rank_range: 89
       profiles:
         balanced:
-          rank: 182
+          rank: 185
           score: 38.3
         citation_heavy:
-          rank: 162
+          rank: 163
           score: 38.5
         method_repro_heavy:
-          rank: 225
+          rank: 228
           score: 42.6
         frontier_heavy:
-          rank: 237
+          rank: 244
           score: 45.5
         topic_heavy:
           rank: 155
@@ -43170,7 +43170,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 41
+      rank_range: 42
       profiles:
         balanced:
           rank: 114
@@ -43179,10 +43179,10 @@
           rank: 123
           score: 47.2
         method_repro_heavy:
-          rank: 102
+          rank: 104
           score: 54.9
         frontier_heavy:
-          rank: 143
+          rank: 146
           score: 55.6
         topic_heavy:
           rank: 127
@@ -43360,19 +43360,19 @@
       rank_range: 107
       profiles:
         balanced:
-          rank: 323
+          rank: 330
           score: 20.4
         citation_heavy:
-          rank: 264
+          rank: 270
           score: 27.8
         method_repro_heavy:
-          rank: 326
+          rank: 333
           score: 24.3
         frontier_heavy:
-          rank: 219
+          rank: 226
           score: 46.7
         topic_heavy:
-          rank: 274
+          rank: 280
           score: 20.5
   grade: skip
   taxonomy:
@@ -43522,7 +43522,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 51
+      rank_range: 54
       profiles:
         balanced:
           rank: 117
@@ -43531,10 +43531,10 @@
           rank: 101
           score: 52.3
         method_repro_heavy:
-          rank: 144
+          rank: 147
           score: 51.6
         frontier_heavy:
-          rank: 132
+          rank: 135
           score: 56.9
         topic_heavy:
           rank: 93
@@ -43734,19 +43734,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 113
+      rank_range: 117
       profiles:
         balanced:
-          rank: 244
+          rank: 247
           score: 33.5
         citation_heavy:
-          rank: 159
+          rank: 160
           score: 39.1
         method_repro_heavy:
-          rank: 269
+          rank: 273
           score: 36.9
         frontier_heavy:
-          rank: 228
+          rank: 235
           score: 46.0
         topic_heavy:
           rank: 156
@@ -44158,22 +44158,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 115
+      rank_range: 121
       profiles:
         balanced:
-          rank: 248
+          rank: 251
           score: 32.9
         citation_heavy:
-          rank: 202
+          rank: 205
           score: 33.0
         method_repro_heavy:
-          rank: 267
+          rank: 271
           score: 37.2
         frontier_heavy:
-          rank: 302
+          rank: 309
           score: 37.8
         topic_heavy:
-          rank: 187
+          rank: 188
           score: 29.4
     keyword_scores:
       AI for CAD: 7
@@ -44364,22 +44364,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 103
+      rank_range: 107
       profiles:
         balanced:
-          rank: 286
+          rank: 292
           score: 28.0
         citation_heavy:
-          rank: 260
+          rank: 266
           score: 28.2
         method_repro_heavy:
-          rank: 308
+          rank: 315
           score: 30.7
         frontier_heavy:
-          rank: 318
+          rank: 325
           score: 35.0
         topic_heavy:
-          rank: 215
+          rank: 218
           score: 25.3
   has_real_world: false
   title_cn: 弱监督端到端CAD模型检索到扫描对象
@@ -44530,19 +44530,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 93
+      rank_range: 100
       profiles:
         balanced:
-          rank: 173
+          rank: 176
           score: 39.1
         citation_heavy:
-          rank: 172
+          rank: 173
           score: 37.1
         method_repro_heavy:
-          rank: 214
+          rank: 217
           score: 44.3
         frontier_heavy:
-          rank: 253
+          rank: 260
           score: 43.5
         topic_heavy:
           rank: 160
@@ -44748,19 +44748,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 46
+      rank_range: 50
       profiles:
         balanced:
-          rank: 141
+          rank: 142
           score: 42.6
         citation_heavy:
           rank: 144
           score: 42.6
         method_repro_heavy:
-          rank: 169
+          rank: 172
           score: 49.3
         frontier_heavy:
-          rank: 187
+          rank: 192
           score: 49.5
         topic_heavy:
           rank: 142
@@ -44949,19 +44949,19 @@
       rank_range: 18
       profiles:
         balanced:
-          rank: 305
+          rank: 312
           score: 25.0
         citation_heavy:
-          rank: 310
+          rank: 317
           score: 23.5
         method_repro_heavy:
-          rank: 307
+          rank: 314
           score: 30.9
         frontier_heavy:
-          rank: 319
+          rank: 326
           score: 34.7
         topic_heavy:
-          rank: 301
+          rank: 308
           score: 18.3
   has_real_world: false
   title_cn: 稀疏多物体渲染与比较
@@ -45085,19 +45085,19 @@
       rank_range: 36
       profiles:
         balanced:
-          rank: 339
+          rank: 346
           score: 15.6
         citation_heavy:
-          rank: 332
+          rank: 339
           score: 20.6
         method_repro_heavy:
-          rank: 346
+          rank: 353
           score: 16.3
         frontier_heavy:
-          rank: 336
+          rank: 343
           score: 29.3
         topic_heavy:
-          rank: 310
+          rank: 317
           score: 17.2
   grade: skip
   taxonomy:
@@ -45240,22 +45240,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 139
+      rank_range: 145
       profiles:
         balanced:
-          rank: 234
+          rank: 237
           score: 34.3
         citation_heavy:
-          rank: 211
+          rank: 214
           score: 32.1
         method_repro_heavy:
-          rank: 255
+          rank: 259
           score: 39.6
         frontier_heavy:
-          rank: 327
+          rank: 334
           score: 32.9
         topic_heavy:
-          rank: 188
+          rank: 189
           score: 29.2
     keyword_scores:
       AI for CAD: 6
@@ -45435,19 +45435,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 137
+      rank_range: 144
       profiles:
         balanced:
-          rank: 180
+          rank: 183
           score: 38.5
         citation_heavy:
-          rank: 175
+          rank: 176
           score: 36.8
         method_repro_heavy:
-          rank: 213
+          rank: 216
           score: 44.6
         frontier_heavy:
-          rank: 298
+          rank: 305
           score: 38.3
         topic_heavy:
           rank: 161
@@ -45643,19 +45643,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 115
+      rank_range: 122
       profiles:
         balanced:
-          rank: 150
+          rank: 152
           score: 41.7
         citation_heavy:
           rank: 149
           score: 41.0
         method_repro_heavy:
-          rank: 186
+          rank: 189
           score: 47.2
         frontier_heavy:
-          rank: 256
+          rank: 263
           score: 43.3
         topic_heavy:
           rank: 141
@@ -45844,22 +45844,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 115
+      rank_range: 121
       profiles:
         balanced:
-          rank: 226
+          rank: 229
           score: 34.5
         citation_heavy:
-          rank: 203
+          rank: 206
           score: 32.9
         method_repro_heavy:
-          rank: 237
+          rank: 240
           score: 41.0
         frontier_heavy:
-          rank: 309
+          rank: 316
           score: 37.5
         topic_heavy:
-          rank: 194
+          rank: 195
           score: 28.4
     keyword_scores:
       AI for CAD: 2
@@ -46032,19 +46032,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 90
+      rank_range: 96
       profiles:
         balanced:
-          rank: 133
+          rank: 134
           score: 44.2
         citation_heavy:
           rank: 145
           score: 42.1
         method_repro_heavy:
-          rank: 153
+          rank: 156
           score: 50.9
         frontier_heavy:
-          rank: 223
+          rank: 230
           score: 46.4
         topic_heavy:
           rank: 139
@@ -47131,22 +47131,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 58
+      rank_range: 60
       profiles:
         balanced:
-          rank: 214
+          rank: 217
           score: 35.6
         citation_heavy:
-          rank: 168
+          rank: 169
           score: 37.5
         method_repro_heavy:
-          rank: 226
+          rank: 229
           score: 42.4
         frontier_heavy:
-          rank: 171
+          rank: 175
           score: 52.3
         topic_heavy:
-          rank: 179
+          rank: 180
           score: 30.3
     keyword_scores:
       AI for CAD: 8
@@ -47637,7 +47637,7 @@
     status: planned
     run_status: planned
     report: resource/hiercad-hierarchical-text-to-cad-design-via-structure-align-2026/research.md
-    queued_at: '2026-12-26T04:01:33Z'
+    queued_at: '2026-12-27T03:49:06Z'
 - id: text-aided-multi-modal-panoptic-symbol-spotting-for-cad-floo-2026
   title: Text-Aided Multi-Modal Panoptic Symbol Spotting for CAD Floor Plan Drawings
   authors:
@@ -47758,7 +47758,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 37
+      rank_range: 34
       profiles:
         balanced:
           rank: 126
@@ -47767,10 +47767,10 @@
           rank: 132
           score: 45.1
         method_repro_heavy:
-          rank: 110
+          rank: 113
           score: 54.4
         frontier_heavy:
-          rank: 112
+          rank: 113
           score: 59.8
         topic_heavy:
           rank: 147
@@ -48357,7 +48357,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 46
+      rank_range: 49
       profiles:
         balanced:
           rank: 115
@@ -48366,7 +48366,7 @@
           rank: 105
           score: 51.5
         method_repro_heavy:
-          rank: 150
+          rank: 153
           score: 51.3
         frontier_heavy:
           rank: 104
@@ -48557,7 +48557,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 28
+      rank_range: 30
       profiles:
         balanced:
           rank: 120
@@ -48566,10 +48566,10 @@
           rank: 118
           score: 49.1
         method_repro_heavy:
-          rank: 135
+          rank: 138
           score: 52.1
         frontier_heavy:
-          rank: 107
+          rank: 108
           score: 60.9
         topic_heavy:
           rank: 117
@@ -48965,7 +48965,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 62
+      rank_range: 63
       profiles:
         balanced:
           rank: 51
@@ -48974,7 +48974,7 @@
           rank: 34
           score: 63.1
         method_repro_heavy:
-          rank: 86
+          rank: 87
           score: 56.8
         frontier_heavy:
           rank: 51
@@ -49177,19 +49177,19 @@
       rank_range: 38
       profiles:
         balanced:
-          rank: 196
+          rank: 199
           score: 37.6
         citation_heavy:
-          rank: 164
+          rank: 165
           score: 38.0
         method_repro_heavy:
-          rank: 189
+          rank: 192
           score: 46.8
         frontier_heavy:
-          rank: 158
+          rank: 161
           score: 54.0
         topic_heavy:
-          rank: 186
+          rank: 187
           score: 29.4
   has_real_world: false
   title_cn: TraceCAD：面向智能体CAD生成的轨迹引导修复
@@ -49741,22 +49741,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 68
+      rank_range: 67
       profiles:
         balanced:
-          rank: 246
+          rank: 249
           score: 33.0
         citation_heavy:
-          rank: 198
+          rank: 201
           score: 33.5
         method_repro_heavy:
-          rank: 250
+          rank: 254
           score: 40.0
         frontier_heavy:
-          rank: 182
+          rank: 187
           score: 49.7
         topic_heavy:
-          rank: 208
+          rank: 210
           score: 26.3
   has_real_world: false
   title_cn: 已编码但不可操作：审计冻结大语言模型中几何约束的“解码-生成-操控”差距
@@ -49906,19 +49906,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 87
+      rank_range: 90
       profiles:
         balanced:
-          rank: 175
+          rank: 178
           score: 38.8
         citation_heavy:
           rank: 146
           score: 41.9
         method_repro_heavy:
-          rank: 230
+          rank: 233
           score: 42.0
         frontier_heavy:
-          rank: 156
+          rank: 159
           score: 54.2
         topic_heavy:
           rank: 143
@@ -50035,19 +50035,19 @@
       rank_range: 96
       profiles:
         balanced:
-          rank: 142
+          rank: 143
           score: 42.4
         citation_heavy:
-          rank: 169
+          rank: 170
           score: 37.2
         method_repro_heavy:
-          rank: 95
+          rank: 96
           score: 55.9
         frontier_heavy:
-          rank: 114
+          rank: 115
           score: 59.6
         topic_heavy:
-          rank: 191
+          rank: 192
           score: 28.5
   grade: skip
   taxonomy:
@@ -50178,19 +50178,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 63
+      rank_range: 66
       profiles:
         balanced:
-          rank: 132
+          rank: 133
           score: 44.4
         citation_heavy:
           rank: 124
           score: 46.9
         method_repro_heavy:
-          rank: 182
+          rank: 185
           score: 47.7
         frontier_heavy:
-          rank: 161
+          rank: 164
           score: 53.1
         topic_heavy:
           rank: 119
@@ -50379,22 +50379,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 146
+      rank_range: 152
       profiles:
         balanced:
-          rank: 283
+          rank: 288
           score: 28.2
         citation_heavy:
-          rank: 191
+          rank: 193
           score: 34.5
         method_repro_heavy:
-          rank: 316
+          rank: 323
           score: 28.4
         frontier_heavy:
-          rank: 250
+          rank: 257
           score: 43.5
         topic_heavy:
-          rank: 170
+          rank: 171
           score: 31.2
   has_real_world: false
   title_cn: BrepDiff：单阶段B-rep扩散模型
@@ -50448,7 +50448,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.07434v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 55.7
     components:
@@ -50642,7 +50642,7 @@
   sources:
   - repo: seed_ref
   arxiv_id: title:18abaf26a18940c9
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 7.7
     components:
@@ -50728,19 +50728,19 @@
       rank_range: 5
       profiles:
         balanced:
-          rank: 349
+          rank: 356
           score: 7.7
         citation_heavy:
-          rank: 351
+          rank: 358
           score: 9.0
         method_repro_heavy:
-          rank: 347
+          rank: 354
           score: 10.8
         frontier_heavy:
-          rank: 348
+          rank: 355
           score: 14.4
         topic_heavy:
-          rank: 352
+          rank: 359
           score: 5.7
     keyword_scores:
       AI for CAD: 0
@@ -50836,7 +50836,7 @@
   outputs:
   - parametric curves
   arxiv_id: 2609.14521v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 55.7
     components:
@@ -51059,7 +51059,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.15122v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 54.4
     components:
@@ -51283,7 +51283,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.16251v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 39.9
     components:
@@ -51369,16 +51369,16 @@
       rank_range: 39
       profiles:
         balanced:
-          rank: 161
+          rank: 164
           score: 39.9
         citation_heavy:
-          rank: 153
+          rank: 154
           score: 39.8
         method_repro_heavy:
-          rank: 185
+          rank: 188
           score: 47.2
         frontier_heavy:
-          rank: 146
+          rank: 149
           score: 55.0
         topic_heavy:
           rank: 162
@@ -51463,7 +51463,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.17820v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 27.8
     components:
@@ -51549,19 +51549,19 @@
       rank_range: 69
       profiles:
         balanced:
-          rank: 289
+          rank: 295
           score: 27.8
         citation_heavy:
-          rank: 272
+          rank: 279
           score: 27.2
         method_repro_heavy:
-          rank: 268
+          rank: 272
           score: 37.1
         frontier_heavy:
-          rank: 231
+          rank: 238
           score: 45.8
         topic_heavy:
-          rank: 300
+          rank: 307
           score: 18.5
     keyword_scores:
       AI for CAD: 0
@@ -51651,7 +51651,7 @@
   - CSG solids
   - symbolic geometric models
   arxiv_id: 2609.20323v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 48.9
     components:
@@ -51732,7 +51732,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 27
+      rank_range: 30
       profiles:
         balanced:
           rank: 108
@@ -51741,7 +51741,7 @@
           rank: 104
           score: 51.5
         method_repro_heavy:
-          rank: 123
+          rank: 126
           score: 53.2
         frontier_heavy:
           rank: 96
@@ -51801,7 +51801,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.21225v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 41.5
     components:
@@ -51885,16 +51885,16 @@
       rank_range: 42
       profiles:
         balanced:
-          rank: 151
+          rank: 153
           score: 41.5
         citation_heavy:
           rank: 143
           score: 42.6
         method_repro_heavy:
-          rank: 173
+          rank: 176
           score: 49.0
         frontier_heavy:
-          rank: 131
+          rank: 134
           score: 56.9
         topic_heavy:
           rank: 152
@@ -51970,7 +51970,7 @@
   - geometry assets
   - mesh
   arxiv_id: 2609.23425v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 46.2
     components:
@@ -52054,7 +52054,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 50
+      rank_range: 49
       profiles:
         balanced:
           rank: 124
@@ -52063,7 +52063,7 @@
           rank: 120
           score: 48.1
         method_repro_heavy:
-          rank: 87
+          rank: 88
           score: 56.8
         frontier_heavy:
           rank: 101
@@ -52201,7 +52201,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.22688v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 39.3
     components:
@@ -52285,16 +52285,16 @@
       rank_range: 36
       profiles:
         balanced:
-          rank: 169
+          rank: 172
           score: 39.3
         citation_heavy:
-          rank: 151
+          rank: 152
           score: 40.0
         method_repro_heavy:
-          rank: 181
+          rank: 184
           score: 47.8
         frontier_heavy:
-          rank: 145
+          rank: 148
           score: 55.3
         topic_heavy:
           rank: 164
@@ -52370,7 +52370,7 @@
   - polygon-bearing objects
   - relation records
   arxiv_id: 2609.25615v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 30.5
     components:
@@ -52451,22 +52451,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 64
+      rank_range: 62
       profiles:
         balanced:
-          rank: 264
+          rank: 268
           score: 30.5
         citation_heavy:
-          rank: 224
+          rank: 228
           score: 31.0
         method_repro_heavy:
-          rank: 272
+          rank: 276
           score: 36.5
         frontier_heavy:
-          rank: 208
+          rank: 214
           score: 47.4
         topic_heavy:
-          rank: 227
+          rank: 230
           score: 24.4
   has_real_world: false
   title_cn: 建筑平面图的证据门控多模态解析与矢量化
@@ -52530,7 +52530,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.36806v2
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 52.6
     components:
@@ -52752,7 +52752,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2609.39738v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 53.1
     components:
@@ -52964,7 +52964,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2610.30974v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 49.2
     components:
@@ -53054,7 +53054,7 @@
           rank: 110
           score: 50.5
         method_repro_heavy:
-          rank: 106
+          rank: 108
           score: 54.6
         frontier_heavy:
           rank: 95
@@ -53117,7 +53117,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2610.39306v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 61.8
     components:
@@ -53261,7 +53261,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.05449v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 52.8
     components:
@@ -53487,7 +53487,7 @@
   outputs:
   - CAD programs
   arxiv_id: 2611.11470v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 58.7
     components:
@@ -53726,7 +53726,7 @@
   - parametric CAD
   - CAD programs
   arxiv_id: 2611.22563v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 47.2
     components:
@@ -53808,7 +53808,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 41
+      rank_range: 39
       profiles:
         balanced:
           rank: 119
@@ -53817,10 +53817,10 @@
           rank: 142
           score: 43.0
         method_repro_heavy:
-          rank: 105
+          rank: 107
           score: 54.6
         frontier_heavy:
-          rank: 117
+          rank: 119
           score: 58.9
         topic_heavy:
           rank: 146
@@ -53883,7 +53883,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.20451v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 47.7
     components:
@@ -53965,7 +53965,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 24
+      rank_range: 27
       profiles:
         balanced:
           rank: 116
@@ -53974,7 +53974,7 @@
           rank: 108
           score: 51.0
         method_repro_heavy:
-          rank: 122
+          rank: 125
           score: 53.4
         frontier_heavy:
           rank: 98
@@ -54030,7 +54030,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.22565v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 53.7
     components:
@@ -54256,7 +54256,7 @@
   - B-Rep topology
   - learned representations
   arxiv_id: 2611.22903v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 39.5
     components:
@@ -54337,19 +54337,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 70
+      rank_range: 73
       profiles:
         balanced:
-          rank: 165
+          rank: 168
           score: 39.5
         citation_heavy:
           rank: 148
           score: 41.3
         method_repro_heavy:
-          rank: 218
+          rank: 221
           score: 43.7
         frontier_heavy:
-          rank: 151
+          rank: 154
           score: 54.5
         topic_heavy:
           rank: 148
@@ -54419,7 +54419,7 @@
   outputs:
   - manufacturing plans
   arxiv_id: 2611.31661v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 59.2
     components:
@@ -54634,7 +54634,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.32835v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 41.8
     components:
@@ -54715,19 +54715,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 74
+      rank_range: 75
       profiles:
         balanced:
-          rank: 147
+          rank: 148
           score: 41.8
         citation_heavy:
           rank: 133
           score: 44.9
         method_repro_heavy:
-          rank: 204
+          rank: 207
           score: 45.8
         frontier_heavy:
-          rank: 130
+          rank: 133
           score: 56.9
         topic_heavy:
           rank: 132
@@ -54783,7 +54783,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.33617v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 63.0
     components:
@@ -54978,7 +54978,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.37246v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 54.5
     components:
@@ -55061,7 +55061,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 65
+      rank_range: 68
       profiles:
         balanced:
           rank: 69
@@ -55070,7 +55070,7 @@
           rank: 57
           score: 58.8
         method_repro_heavy:
-          rank: 111
+          rank: 114
           score: 54.3
         frontier_heavy:
           rank: 66
@@ -55188,7 +55188,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.37262v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 66.5
     components:
@@ -55401,7 +55401,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2611.40526v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 36.9
     components:
@@ -55485,19 +55485,19 @@
       rank_range: 48
       profiles:
         balanced:
-          rank: 199
+          rank: 202
           score: 36.9
         citation_heavy:
-          rank: 161
+          rank: 162
           score: 38.5
         method_repro_heavy:
-          rank: 207
+          rank: 210
           score: 45.2
         frontier_heavy:
-          rank: 159
+          rank: 162
           score: 53.7
         topic_heavy:
-          rank: 177
+          rank: 178
           score: 30.4
   grade: skip
   taxonomy:
@@ -55552,7 +55552,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.02631v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 60.7
     components:
@@ -55801,7 +55801,7 @@
   outputs:
   - geometric constraints
   arxiv_id: 2612.03120v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 52.7
     components:
@@ -56015,7 +56015,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.03899v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 59.3
     components:
@@ -56235,7 +56235,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.05143v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 36.2
     components:
@@ -56316,22 +56316,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 61
+      rank_range: 63
       profiles:
         balanced:
-          rank: 207
+          rank: 210
           score: 36.2
         citation_heavy:
-          rank: 163
+          rank: 164
           score: 38.1
         method_repro_heavy:
-          rank: 224
+          rank: 227
           score: 42.7
         frontier_heavy:
-          rank: 167
+          rank: 170
           score: 52.7
         topic_heavy:
-          rank: 171
+          rank: 172
           score: 31.1
   title_cn: COMICA：面向计算机辅助设计的协作式多模态迭代系统
   abstract_cn: 我们研究二维计算机辅助设计（CAD）中的协作式设计创建问题。人类设计师首先在脑海中有一个目标设计，随后在多个迭代轮次中，通过手绘草图和文本向AI智能体传达如何编辑设计，直到其与目标设计相匹配。对现有语料库mrCAD中2,415轮人与人协作设计迭代的分析表明，人类通常（88.2%的情况下）只明确传达如何更改设计的一部分，同时隐含地假定这些更改不会破坏部件之间现有的几何关系。基于这一观察，我们开发了COMICA，一个面向二维CAD的协作智能体，能够将多模态（绘图和文本）编辑指令落实到设计中，并在各轮迭代中保持一致的几何关系。COMICA将设计表示为两部分：一个由低级图元（如圆、圆弧、直线）和高级结构（如重复、镜像）组成的层次树，以及树节点上的约束集（如对齐、同心度）。在每一轮中，COMICA首先使用VLM生成一组修改树和约束集的补丁，从而将编辑指令落地；随后运行微分约束求解器，使更新后的树几何形状与约束对齐。在两项用户研究（n=80）中，与直接使用VLM编辑设计的基线方法相比，COMICA将每次成功创建设计所花费的时间减少了约20%。在离线评估中，使用GPT-6
@@ -56382,7 +56382,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.06015v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 49.0
     components:
@@ -56466,7 +56466,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 27
+      rank_range: 30
       profiles:
         balanced:
           rank: 106
@@ -56475,7 +56475,7 @@
           rank: 99
           score: 52.5
         method_repro_heavy:
-          rank: 113
+          rank: 116
           score: 54.1
         frontier_heavy:
           rank: 86
@@ -56608,7 +56608,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.07733v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 28.1
     components:
@@ -56692,19 +56692,19 @@
       rank_range: 59
       profiles:
         balanced:
-          rank: 285
+          rank: 290
           score: 28.1
         citation_heavy:
-          rank: 240
+          rank: 246
           score: 29.5
         method_repro_heavy:
-          rank: 291
+          rank: 298
           score: 33.9
         frontier_heavy:
-          rank: 232
+          rank: 239
           score: 45.8
         topic_heavy:
-          rank: 241
+          rank: 246
           score: 22.8
   title_cn: 面向整个零件族的单一参数化CAD：基于RGB-D的无训练联合6D位姿与连续尺寸估计，用于工业分拣和卸垛
   abstract_cn: 许多工业物体构成零件族，共享同一拓扑，仅在一些尺寸上有所不同，例如不同长度的螺栓或尺寸连续变化的纸箱。基于CAD的6D位姿估计器需要为每种规格提供一个CAD模型，因此其成本随规格数量N增长，且无法处理连续尺寸。我们提出一种无训练方法，将单一参数化CAD模型拟合到一张RGB-D图像和一个实例掩码，联合估计6D位姿与连续尺寸。深度到SDF、轮廓和RGB边缘残差通过Geman-McClure核进行稳健化，并由Levenberg-Marquardt最小化，其成本与N无关。一种无需真值的完整性检查会拒绝因遮挡而未被充分确定的尺寸。在包含十种长度的M10螺栓模拟堆叠中，长度分类在两端可见的螺栓上达到96.4%，经检查后达到98.4%，中位位置误差为0.50
@@ -56756,7 +56756,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.09474v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 44.5
     components:
@@ -56839,19 +56839,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 37
+      rank_range: 38
       profiles:
         balanced:
-          rank: 129
+          rank: 130
           score: 44.5
         citation_heavy:
           rank: 134
           score: 44.7
         method_repro_heavy:
-          rank: 159
+          rank: 162
           score: 50.4
         frontier_heavy:
-          rank: 122
+          rank: 124
           score: 58.3
         topic_heavy:
           rank: 136
@@ -56968,7 +56968,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.10607v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 36.6
     components:
@@ -57049,19 +57049,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 62
+      rank_range: 64
       profiles:
         balanced:
-          rank: 201
+          rank: 204
           score: 36.6
         citation_heavy:
-          rank: 160
+          rank: 161
           score: 38.6
         method_repro_heavy:
-          rank: 222
+          rank: 225
           score: 42.9
         frontier_heavy:
-          rank: 162
+          rank: 165
           score: 53.0
         topic_heavy:
           rank: 166
@@ -57109,7 +57109,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.10754v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 46.5
     components:
@@ -57190,7 +57190,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 18
+      rank_range: 17
       profiles:
         balanced:
           rank: 121
@@ -57199,17 +57199,35 @@
           rank: 122
           score: 47.3
         method_repro_heavy:
-          rank: 125
+          rank: 128
           score: 53.1
         frontier_heavy:
-          rank: 110
+          rank: 111
           score: 60.3
         topic_heavy:
           rank: 128
           score: 40.8
+    keyword_scores:
+      AI for CAD: 8
+      computer-aided design: 9
+      neural CAD: 7
+      generative CAD: 8
+      parametric CAD: 8
+      B-Rep: 3
+      boundary representation: 3
+      constructive solid geometry: 4
+      CSG: 4
+      sketch extrusion: 4
+      CAD generation: 9
+      CAD reconstruction: 8
+      text-to-CAD: 8
+      image-to-CAD: 8
+      point cloud to CAD: 1
+      CAD program: 9
+    total: 101
   title_cn: CADeau：从文本和图像多模态生成CAD模型
   abstract_cn: 计算机辅助设计（CAD）模型为检查、修改、制造和仿真提供可编辑的几何形状，但从设计意图生成它们仍然十分耗时。我们提出了CADeau，一种多模态方法，可从自然语言描述和多视角RGB图像生成可执行的CadQuery程序。我们将现有的文本-代码资源扩展为一个包含136,132个机械部件的渲染数据集，并带有RGB视图、深度图、物体掩码和渲染元数据。该模型在推理时仅需文本和RGB图像，而深度预测在训练期间提供辅助几何监督。在真实感渲染、CAD风格截图以及45个实体物体的照片上，CADeau实现了最强的整体几何保真度。在真实感渲染上，相对于各项指标的最佳外部结果，它将中位Chamfer距离降至原来的1/8.8，将中位F-score@0.05从0.2026提高到0.8164，并将中位DINO相似度从0.7763提高到0.9227。在与五种竞争方法的人工评估中，CADeau在53.6%的案例中被选为最佳重建结果。
-  grade: skip
+  grade: must_read
   taxonomy:
     primary: method
     secondary:
@@ -57218,6 +57236,37 @@
     - system
     confidence: 0.68
     evidence: method
+  tldr: CADeau generates executable CadQuery CAD programs from text and multiview
+    images, outperforming baselines on synthetic and physical objects.
+  reasoning: The paper introduces a multimodal CAD generation method with a large
+    rendered dataset and demonstrates strong quantitative and human-evaluated results.
+    The main limitation visible in the abstract is the lack of detail on model architecture
+    and failure cases.
+  has_real_world: true
+  analysis:
+    innovations:
+    - Introduces CADeau, a multimodal method that generates executable CadQuery programs
+      from natural-language descriptions and multiview RGB images.
+    - Extends existing text-and-code resources into a rendered dataset of 136,132
+      mechanical components with RGB views, depth maps, object masks, and rendering
+      metadata.
+    - Uses only text and RGB images at inference, while depth prediction provides
+      auxiliary geometric supervision during training.
+    methodology: CADeau is a multimodal model that generates executable CadQuery programs
+      from natural-language descriptions and multiview RGB images. It is trained on
+      a newly extended rendered dataset of 136,132 mechanical components with RGB
+      views, depth maps, object masks, and rendering metadata, using depth prediction
+      as auxiliary supervision. Evaluation includes realistic renderings, CAD-style
+      screenshots, and photographs of 45 physical objects, with comparisons against
+      competing methods using geometric and human preference metrics.
+    key_results: CADeau achieved the strongest overall geometric fidelity across realistic
+      renderings, CAD-style screenshots, and photographs of 45 physical objects. On
+      realistic renderings, it reduced median Chamfer distance by 8.8x, increased
+      median F-score@0.05 from 0.2026 to 0.8164, and raised median DINO similarity
+      from 0.7763 to 0.9227 relative to the best external result for each metric,
+      and was selected as best reconstruction in 53.6% of human evaluations against
+      five competing methods.
+    limitations: []
 - id: vidcadeau-operation-grounded-video-to-cad-generation-with-h-2026
   title: 'VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived
     Camera Motion'
@@ -57253,7 +57302,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.10776v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 65.0
     components:
@@ -57457,7 +57506,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.12676v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 52.7
     components:
@@ -57669,7 +57718,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.16240v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 31.0
     components:
@@ -57750,22 +57799,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 64
+      rank_range: 62
       profiles:
         balanced:
-          rank: 260
+          rank: 263
           score: 31.0
         citation_heavy:
-          rank: 222
+          rank: 225
           score: 31.5
         method_repro_heavy:
-          rank: 270
+          rank: 274
           score: 36.7
         frontier_heavy:
-          rank: 206
+          rank: 212
           score: 47.7
         topic_heavy:
-          rank: 217
+          rank: 220
           score: 25.1
   title_cn: BRepAssemblyLLM：面向可执行CAD装配的BRep推理
   abstract_cn: CAD装配需要识别哪些面或边相互配合，并确定一个零件相对于另一个零件的位置。我们提出BRepAssemblyLLM——据我们所知，首个基于几何条件的大语言模型（LLM）框架，能够从两个原生边界表示（BReps）中同时预测配合实体索引和刚体变换。我们的拓扑感知BRep编码器（Topology-Aware
@@ -57825,7 +57874,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.16564v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 42.8
     components:
@@ -57906,19 +57955,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 57
+      rank_range: 58
       profiles:
         balanced:
-          rank: 137
+          rank: 138
           score: 42.8
         citation_heavy:
           rank: 138
           score: 43.9
         method_repro_heavy:
-          rank: 190
+          rank: 193
           score: 46.8
         frontier_heavy:
-          rank: 133
+          rank: 136
           score: 56.7
         topic_heavy:
           rank: 135
@@ -57996,7 +58045,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.17181v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 44.0
     components:
@@ -58077,19 +58126,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 24
+      rank_range: 22
       profiles:
         balanced:
-          rank: 135
+          rank: 136
           score: 44.0
         citation_heavy:
           rank: 136
           score: 44.2
         method_repro_heavy:
-          rank: 141
+          rank: 144
           score: 51.6
         frontier_heavy:
-          rank: 121
+          rank: 123
           score: 58.4
         topic_heavy:
           rank: 145
@@ -58168,7 +58217,7 @@
   - grounded links
   - bounding boxes
   arxiv_id: 2612.24993v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 30.7
     components:
@@ -58251,22 +58300,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 58
+      rank_range: 56
       profiles:
         balanced:
-          rank: 262
+          rank: 266
           score: 30.7
         citation_heavy:
-          rank: 227
+          rank: 231
           score: 30.7
         method_repro_heavy:
-          rank: 260
+          rank: 264
           score: 38.7
         frontier_heavy:
-          rank: 204
+          rank: 210
           score: 48.0
         topic_heavy:
-          rank: 240
+          rank: 245
           score: 22.8
     keyword_scores:
       AI for CAD: 3
@@ -58363,7 +58412,7 @@
   outputs:
   - CAD programs
   arxiv_id: 2612.23178v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 59.3
     components:
@@ -58572,7 +58621,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.24648v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 36.4
     components:
@@ -58653,22 +58702,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 48
+      rank_range: 47
       profiles:
         balanced:
-          rank: 203
+          rank: 206
           score: 36.4
         citation_heavy:
-          rank: 173
+          rank: 174
           score: 37.0
         method_repro_heavy:
-          rank: 216
+          rank: 219
           score: 44.0
         frontier_heavy:
-          rank: 168
+          rank: 172
           score: 52.6
         topic_heavy:
-          rank: 185
+          rank: 186
           score: 29.5
   title_cn: MATE-CAD：面向CAD生成的机械装配测试与评估
   abstract_cn: 生成的CAD装配体可能看起来正确，但零件连接方式错误或允许错误运动。我们提出MATE-CAD（Mechanical Assembly
@@ -58743,7 +58792,7 @@
   outputs:
   - CAD programs
   arxiv_id: 2612.23178v2
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 59.3
     components:
@@ -58973,7 +59022,7 @@
   outputs:
   - B-Rep solids
   arxiv_id: 2612.26389v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 50.7
     components:
@@ -59066,7 +59115,7 @@
           rank: 94
           score: 53.2
         method_repro_heavy:
-          rank: 91
+          rank: 92
           score: 56.3
         frontier_heavy:
           rank: 77
@@ -59185,7 +59234,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.28482v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 51.2
     components:
@@ -59410,7 +59459,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.35089v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 42.0
     components:
@@ -59492,19 +59541,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 36
+      rank_range: 37
       profiles:
         balanced:
-          rank: 145
+          rank: 146
           score: 42.0
         citation_heavy:
           rank: 137
           score: 44.1
         method_repro_heavy:
-          rank: 160
+          rank: 163
           score: 50.2
         frontier_heavy:
-          rank: 124
+          rank: 126
           score: 57.9
         topic_heavy:
           rank: 149
@@ -59578,7 +59627,7 @@
   outputs:
   - parametric feature tree
   arxiv_id: 2612.33158v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 49.7
     components:
@@ -59659,7 +59708,7 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 30
+      rank_range: 33
       profiles:
         balanced:
           rank: 98
@@ -59668,7 +59717,7 @@
           rank: 100
           score: 52.5
         method_repro_heavy:
-          rank: 117
+          rank: 120
           score: 53.7
         frontier_heavy:
           rank: 87
@@ -59739,7 +59788,7 @@
   - CAD assembly
   - parametric CAD
   arxiv_id: 2612.33261v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 42.2
     components:
@@ -59820,19 +59869,19 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 70
+      rank_range: 72
       profiles:
         balanced:
-          rank: 144
+          rank: 145
           score: 42.2
         citation_heavy:
           rank: 130
           score: 45.4
         method_repro_heavy:
-          rank: 199
+          rank: 202
           score: 46.1
         frontier_heavy:
-          rank: 129
+          rank: 132
           score: 57.2
         topic_heavy:
           rank: 131
@@ -59883,7 +59932,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.37246v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 34.9
     components:
@@ -59964,22 +60013,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 85
+      rank_range: 88
       profiles:
         balanced:
-          rank: 221
+          rank: 224
           score: 34.9
         citation_heavy:
-          rank: 178
+          rank: 180
           score: 36.2
         method_repro_heavy:
-          rank: 259
+          rank: 263
           score: 38.9
         frontier_heavy:
-          rank: 178
+          rank: 183
           score: 50.6
         topic_heavy:
-          rank: 174
+          rank: 175
           score: 30.9
   title_cn: TorchCAD：可微隐式几何内核
   abstract_cn: CAD在工程中不可或缺，用于物体之间的干涉检查、面与面之间的装配约束、公差累积，以及将网格导出到仿真工具等。目前没有CAD内核能够原生地以可微方式提供这些能力，因此现代机器学习和优化流程必须将CAD视为黑盒评估器。这源于底层几何表示：B-rep存储面和边，但不适合自动微分；而F-rep是可微且可并行的，但缺乏工程中至关重要的可引用面和边。我们提出TorchCAD，一个代码驱动、GPU加速的F-rep内核，通过连续可微度量追踪CSG树中的下降路径来识别面和边。它提供可微的面-面约束、具有尖锐边和持久面/边标签的网格提取，以及实体对实体的干涉检查。
@@ -60031,7 +60080,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.40423v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 28.9
     components:
@@ -60112,22 +60161,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 63
+      rank_range: 60
       profiles:
         balanced:
-          rank: 278
+          rank: 282
           score: 28.9
         citation_heavy:
-          rank: 235
+          rank: 241
           score: 29.9
         method_repro_heavy:
-          rank: 273
+          rank: 278
           score: 36.4
         frontier_heavy:
-          rank: 215
+          rank: 222
           score: 46.9
         topic_heavy:
-          rank: 255
+          rank: 260
           score: 22.1
   title_cn: 肋条与壁面交汇处：面向部分扫描薄壁零件的CAD智能体接合部证据
   abstract_cn: 编程智能体现在能够为3D扫描生成可编辑的CAD程序，但在薄壁零件上，它们整体形状正确而接合部出错：在壁、肋和凸台交汇处，圆角仍为尖角，肋条未延伸到所属壁面，角撑板缺失。此类误差几乎不改变IoU或Chamfer距离，因此智能体和标准基准都无法发现它们。JunctionAgent让智能体逐个接合部地审查其模型，并为审查提供接合部证据：一个无需训练的工具，它沿接缝切开候选模型的每个接合部，与扫描结果进行比较，并返回每个接合部的一个判定，同时指出扫描结果无法确定的区域。为了衡量效果，我们构建了TWJ：包含真值接合部的薄壁零件、一个虚拟扫描仪，以及经过验证的接合部度量。在事先固定的配对测试中，JunctionAgent在112个测试零件上比前沿编程智能体减少65%的接合部错误（从615降至217），并将无接合部错误的模型占比从75%提高到86%，运行时间相近；现有重建方法仅达到约1%。这一收益在新的零件上以及在方法冻结后编写的九个零件族上得到复现。消融控制区分了各个成分：通用测量工具没有带来可检测的收益；审查消除了错误；证据使自行审查的智能体节省了四分之一运行时间。此类智能体在接合部所欠缺的既不是技能也不是工具，而是指出其反馈盲区的指针。
@@ -60185,7 +60234,7 @@
   sources:
   - repo: unified-sources
   arxiv_id: 2612.41332v1
-  seed_expanded: false
+  seed_expanded: true
   score:
     read_first_score: 35.3
     components:
@@ -60266,22 +60315,22 @@
     warnings: []
     rank_sensitivity:
       stability: volatile
-      rank_range: 58
+      rank_range: 60
       profiles:
         balanced:
-          rank: 219
+          rank: 222
           score: 35.3
         citation_heavy:
-          rank: 171
+          rank: 172
           score: 37.1
         method_repro_heavy:
-          rank: 229
+          rank: 232
           score: 42.2
         frontier_heavy:
-          rank: 175
+          rank: 179
           score: 52.1
         topic_heavy:
-          rank: 183
+          rank: 184
           score: 29.8
   title_cn: CADFlow：通过专业CAD工作流程评估多模态智能体在生产任务中的表现
   abstract_cn: 多模态大语言模型正越来越多地作为智能体部署于专业工作中，因此评估其能力进步能否转化为可靠完成以往由人类专家执行的工作流程，变得至关重要。我们通过计算机辅助设计（CAD）这一具有代表性的生产力领域来研究该问题；该领域要求视觉-空间推理和长时程工具使用，同时为可靠评估提供了明确的约束。然而，现有CAD基准大多聚焦于简单零件和孤立操作，完整的专业工作流程仍未得到充分探索。为此，我们提出CADFlow，一个包含130个专业CAD任务的基准，涵盖从机械设计与建筑到电路与PCB设计的五个领域。每个任务将一份详细的工程简报与异构材料（如图纸、规范说明和现有原生CAD项目）配对，要求智能体在原生CAD环境中协调相互依赖的操作，以交付连贯的设计。为评估这些开放式交付物，我们将对显式约束的程序化检查与独立智能体审查相结合，分别对功能正确性、工程质量和视觉质量进行评分。在十二个前沿（多模态）大语言模型上的实验表明，即使最强的智能体也仅达到71.93分（满分100），大多数模型得分低于50。尽管当前模型通常能构建看似合理的基础几何体，但它们难以在长时程工作流程中保持连贯性，并难以满足专业的装配与制造要求。
@@ -60294,3 +60343,903 @@
     - system
     confidence: 0.68
     evidence: benchmark
+- id: toolcad-exploring-tool-using-large-language-models-in-text-2026
+  title: 'ToolCAD: Exploring Tool-Using Large Language Models in Text-to-CAD Generation
+    with Reinforcement Learning'
+  authors: []
+  abstract: ''
+  year: 2026
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://aclanthology.org/2026.findings-acl.1160/
+  preview: /assets/papers/toolcad-exploring-tool-using-large-language-models-in-text-2026/teaser.png
+  sources:
+  - repo: unified-sources
+  techniques:
+  - Large Language Models
+  - Reinforcement Learning
+  - Tool-Using Generation
+  representations:
+  - CAD command sequences
+  inputs:
+  - text
+  outputs:
+  - CAD command sequences
+  - parametric CAD
+  arxiv_id: title:7e6cb6bfd4cae4c3
+  seed_expanded: true
+  score:
+    read_first_score: 28.1
+    components:
+      topical_relevance:
+        value: 12.5
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=3
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=none
+      reproducibility:
+        value: 30
+        available: true
+        confidence: low
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=False; dataset=False; markers=none
+      recency:
+        value: 100.0
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2026'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 111
+      profiles:
+        balanced:
+          rank: 291
+          score: 28.1
+        citation_heavy:
+          rank: 239
+          score: 30.0
+        method_repro_heavy:
+          rank: 277
+          score: 36.4
+        frontier_heavy:
+          rank: 180
+          score: 51.0
+        topic_heavy:
+          rank: 264
+          score: 21.9
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - survey
+    confidence: 0.37
+    evidence: method
+- id: cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
+  title: 'CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference'
+  authors: []
+  abstract: ''
+  year: 2026
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2611.22563
+    code: https://github.com/kulibinai/cadmageddon
+  preview: /assets/papers/cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026/teaser.png
+  sources:
+  - repo: unified-sources
+  techniques:
+  - local inference
+  representations:
+  - B-Rep
+  inputs:
+  - point cloud
+  outputs:
+  - B-Rep solids
+  arxiv_id: '2611.22563'
+  seed_expanded: true
+  score:
+    read_first_score: 41.8
+    components:
+      topical_relevance:
+        value: 11.5
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=3
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=none
+      reproducibility:
+        value: 73
+        available: true
+        confidence: medium
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=True; dataset=False; markers=github
+      recency:
+        value: 100.0
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2026'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    - reproducibility_anchor
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 100
+      profiles:
+        balanced:
+          rank: 149
+          score: 41.8
+        citation_heavy:
+          rank: 178
+          score: 36.5
+        method_repro_heavy:
+          rank: 99
+          score: 55.5
+        frontier_heavy:
+          rank: 117
+          score: 59.2
+        topic_heavy:
+          rank: 199
+          score: 27.8
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - application
+    confidence: 0.36
+    evidence: method
+- id: cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
+  title: 'CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward'
+  authors: []
+  abstract: ''
+  year: 2026
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://proceedings.neurips.cc/paper_files/paper/2025/hash/564a224e88f2490f3c1deaae877d37e3-Abstract-Conference.html
+  preview: /assets/papers/cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026/teaser.png
+  sources:
+  - repo: unified-sources
+  techniques:
+  - chain-of-thought prompting
+  - geometric reward
+  - language model fine-tuning
+  representations:
+  - CAD command sequences
+  inputs:
+  - text
+  outputs:
+  - parametric CAD
+  - CAD command sequences
+  arxiv_id: title:5a06252ad6652eb9
+  seed_expanded: true
+  score:
+    read_first_score: 30.7
+    components:
+      topical_relevance:
+        value: 12.5
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=3
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 10
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=metric
+      reproducibility:
+        value: 38
+        available: true
+        confidence: low
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=False; dataset=False; markers=code
+      recency:
+        value: 100.0
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2026'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 94
+      profiles:
+        balanced:
+          rank: 265
+          score: 30.7
+        citation_heavy:
+          rank: 226
+          score: 31.3
+        method_repro_heavy:
+          rank: 253
+          score: 40.0
+        frontier_heavy:
+          rank: 171
+          score: 52.6
+        topic_heavy:
+          rank: 239
+          score: 23.2
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - theory
+    confidence: 0.36
+    evidence: method
+- id: cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
+  title: 'CAD-Refiner: A Unified Framework for CAD Generation and Iterative Editing'
+  authors: []
+  abstract: ''
+  year: 2026
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_CAD-Refiner_A_Unified_Framework_for_CAD_Generation_and_Iterative_Editing_CVPR_2026_paper.html
+  preview: /assets/placeholder.svg
+  sources:
+  - repo: unified-sources
+  arxiv_id: title:a83164be1c1a7cc6
+  seed_expanded: true
+  score:
+    read_first_score: 25.7
+    components:
+      topical_relevance:
+        value: 8.3
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=2
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=none
+      reproducibility:
+        value: 30
+        available: true
+        confidence: low
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=False; dataset=False; markers=none
+      recency:
+        value: 100.0
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2026'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 110
+      profiles:
+        balanced:
+          rank: 305
+          score: 25.7
+        citation_heavy:
+          rank: 278
+          score: 27.2
+        method_repro_heavy:
+          rank: 288
+          score: 34.8
+        frontier_heavy:
+          rank: 195
+          score: 49.3
+        topic_heavy:
+          rank: 303
+          score: 18.7
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - survey
+    confidence: 0.37
+    evidence: method
+  generation_notes:
+  - generated_fallback_teaser
+  - warning_unresolved_teaser_fallback
+- id: pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
+  title: 'Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges
+    & Faces Selection'
+  authors: []
+  abstract: ''
+  year: 2026
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Pointer-CAD_Unifying_B-Rep_and_Command_Sequences_via_Pointer-based_Edges__CVPR_2026_paper.html
+    code: https://github.com/Snitro/Pointer-CAD
+  preview: /assets/papers/pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026/teaser.png
+  sources:
+  - repo: unified-sources
+  techniques:
+  - pointer-based edge selection
+  - pointer-based face selection
+  - command sequence generation
+  representations:
+  - B-Rep
+  - CAD command sequences
+  inputs:
+  - B-Rep
+  outputs:
+  - CAD command sequences
+  - B-Rep solids
+  arxiv_id: title:d57d10325520f62e
+  seed_expanded: true
+  score:
+    read_first_score: 40.1
+    components:
+      topical_relevance:
+        value: 8.3
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=2
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=none
+      reproducibility:
+        value: 73
+        available: true
+        confidence: medium
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=True; dataset=False; markers=github
+      recency:
+        value: 100.0
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2026'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    - reproducibility_anchor
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 105
+      profiles:
+        balanced:
+          rank: 161
+          score: 40.1
+        citation_heavy:
+          rank: 194
+          score: 34.4
+        method_repro_heavy:
+          rank: 111
+          score: 54.4
+        frontier_heavy:
+          rank: 127
+          score: 57.9
+        topic_heavy:
+          rank: 216
+          score: 25.3
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - application
+    confidence: 0.36
+    evidence: method
+- id: intent2cad-how-semantic-parametric-supervision-shapes-text-2026
+  title: 'Intent2CAD: How Semantic-Parametric Supervision Shapes Text-to-CAD Generation'
+  authors: []
+  abstract: ''
+  year: 2026
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2611.03449
+    code: https://github.com/JinboYang94/Intent2CAD
+  preview: /assets/papers/intent2cad-how-semantic-parametric-supervision-shapes-text-2026/teaser.png
+  sources:
+  - repo: unified-sources
+  arxiv_id: '2611.03449'
+  seed_expanded: true
+  score:
+    read_first_score: 44.7
+    components:
+      topical_relevance:
+        value: 16.7
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=4
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 10
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=metric
+      reproducibility:
+        value: 73
+        available: true
+        confidence: medium
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=True; dataset=False; markers=github
+      recency:
+        value: 100.0
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2026'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    - reproducibility_anchor
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 84
+      profiles:
+        balanced:
+          rank: 129
+          score: 44.7
+        citation_heavy:
+          rank: 151
+          score: 40.0
+        method_repro_heavy:
+          rank: 83
+          score: 57.4
+        frontier_heavy:
+          rank: 107
+          score: 61.3
+        topic_heavy:
+          rank: 167
+          score: 31.8
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - application
+    confidence: 0.36
+    evidence: method
+- id: cadknitter-compositional-cad-generation-from-text-and-geome-2025
+  title: 'CADKnitter: Compositional CAD Generation from Text and Geometry Guidance'
+  authors: []
+  abstract: ''
+  year: 2025
+  venue: arXiv
+  paper_type:
+  - method
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2512.11199
+  preview: /assets/papers/cadknitter-compositional-cad-generation-from-text-and-geome-2025/teaser.png
+  sources:
+  - repo: unified-sources
+  arxiv_id: '2512.11199'
+  seed_expanded: true
+  score:
+    read_first_score: 28.9
+    components:
+      topical_relevance:
+        value: 16.7
+        available: true
+        confidence: low
+        explanation: Matches configured research keywords against title, abstract,
+          tags, and analysis text.
+        explanation_zh: 将配置的研究关键词与标题、摘要、标签和分析文本进行匹配。
+        evidence:
+        - source: awesome.yaml
+          field: research.keywords
+          detail: matched=4
+      citation_impact:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      graph_prestige:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No local citation edges were available, so graph prestige is
+          excluded.
+        explanation_zh: 没有可用的局部引用边，因此不纳入图谱声望评分。
+        evidence: []
+      citation_velocity:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: No OpenAlex identifier was available for this paper.
+        explanation_zh: 该论文没有可用的 OpenAlex 标识符。
+        evidence: []
+      methodology_quality:
+        value: 0.0
+        available: false
+        confidence: low
+        explanation: Screens visible abstract and analysis fields for experiment,
+          dataset, baseline, metric, and limitation evidence.
+        explanation_zh: 检查可见的摘要与分析字段，寻找实验、数据集、基线、指标和局限性等方法证据。
+        evidence:
+        - source: papers.yaml
+          field: abstract/analysis
+          detail: markers=none
+      reproducibility:
+        value: 30
+        available: true
+        confidence: low
+        explanation: Screens links and visible text for paper, code, dataset, artifact,
+          and repository signals.
+        explanation_zh: 检查链接和可见文本中的论文、代码、数据集、工件与仓库信号。
+        evidence:
+        - source: papers.yaml
+          field: links
+          detail: pdf=True; code=False; dataset=False; markers=none
+      recency:
+        value: 86.7
+        available: true
+        confidence: medium
+        explanation: Uses a gentle age decay so recent papers surface without erasing
+          older foundations.
+        explanation_zh: 使用温和的时间衰减，让近期论文更容易浮现，同时保留较早基础工作的价值。
+        evidence:
+        - source: papers.yaml
+          field: year
+          detail: '2025'
+    applied_weights:
+      topical_relevance: 0.555556
+      reproducibility: 0.333333
+      recency: 0.111111
+    ranking_profile: paper_rank_lite_v1
+    field_roles:
+    - frontier
+    warnings: []
+    rank_sensitivity:
+      stability: volatile
+      rank_range: 69
+      profiles:
+        balanced:
+          rank: 283
+          score: 28.9
+        citation_heavy:
+          rank: 236
+          score: 30.6
+        method_repro_heavy:
+          rank: 284
+          score: 35.5
+        frontier_heavy:
+          rank: 215
+          score: 47.4
+        topic_heavy:
+          rank: 234
+          score: 24.1
+  grade: skip
+  taxonomy:
+    primary: method
+    secondary:
+    - benchmark
+    - system
+    - survey
+    confidence: 0.36
+    evidence: method

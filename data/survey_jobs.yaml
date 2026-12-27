@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-26T04:01:39Z'
+generated_at: '2026-12-27T03:49:11Z'
 jobs:
 - id: method
   topic_id: method
@@ -346,6 +346,13 @@ jobs:
   - torchcad-a-differentiable-implicit-geometry-kernel-2026
   - where-ribs-meet-walls-junction-evidence-for-cad-agents-on-p-2026
   - cadflow-evaluating-multimodal-agents-on-productivity-tasks-2026
+  - toolcad-exploring-tool-using-large-language-models-in-text-2026
+  - cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
+  - cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
+  - cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
+  - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
+  - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
+  - cadknitter-compositional-cad-generation-from-text-and-geome-2025
   top_tags:
   - CV
   - AI
@@ -355,11 +362,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 91728ae683835e96
+  prompt_hash: 8e7263f8fd6d2108
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-26T04:02:45Z'
+  updated_at: '2026-12-27T03:50:32Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -654,6 +661,13 @@ jobs:
   - torchcad-a-differentiable-implicit-geometry-kernel-2026
   - where-ribs-meet-walls-junction-evidence-for-cad-agents-on-p-2026
   - cadflow-evaluating-multimodal-agents-on-productivity-tasks-2026
+  - toolcad-exploring-tool-using-large-language-models-in-text-2026
+  - cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
+  - cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
+  - cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
+  - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
+  - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
+  - cadknitter-compositional-cad-generation-from-text-and-geome-2025
   top_tags:
   - CV
   - AI
@@ -663,11 +677,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: a021f715c29559f1
+  prompt_hash: 0e6545d7d3ca69ba
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-26T04:02:54Z'
+  updated_at: '2026-12-27T03:50:28Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -904,6 +918,13 @@ jobs:
   - torchcad-a-differentiable-implicit-geometry-kernel-2026
   - where-ribs-meet-walls-junction-evidence-for-cad-agents-on-p-2026
   - cadflow-evaluating-multimodal-agents-on-productivity-tasks-2026
+  - toolcad-exploring-tool-using-large-language-models-in-text-2026
+  - cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
+  - cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
+  - cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
+  - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
+  - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
+  - cadknitter-compositional-cad-generation-from-text-and-geome-2025
   top_tags:
   - CV
   - AI
@@ -913,11 +934,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: 9a194d4a065efd3a
+  prompt_hash: e2d5f10dc674622d
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-26T04:03:52Z'
+  updated_at: '2026-12-27T03:51:38Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1085,6 +1106,7 @@ jobs:
   - reft-recursive-reconstruction-of-parametric-feature-trees-f-2026
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
   - torchcad-a-differentiable-implicit-geometry-kernel-2026
+  - cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
   top_tags:
   - CV
   - AI
@@ -1094,11 +1116,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: 03d6ac22e9fd09e1
+  prompt_hash: e077d2290d35d486
   status: done
-  attempts: 3
+  attempts: 1
   error: ''
-  updated_at: '2026-12-26T04:02:54Z'
+  updated_at: '2026-12-27T03:52:04Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1160,16 +1182,19 @@ jobs:
   - brepassemblyllm-reasoning-over-breps-for-executable-cad-ass-2026
   - verireconformer-primitive-feature-decoupling-with-explicit-2026
   - reft-recursive-reconstruction-of-parametric-feature-trees-f-2026
+  - toolcad-exploring-tool-using-large-language-models-in-text-2026
+  - cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
+  - cadknitter-compositional-cad-generation-from-text-and-geome-2025
   top_tags:
   - GR
   - RO
   - CV
   - AI
-  prompt_hash: d616bb8e528ac29a
+  prompt_hash: 8e49f763b496fa08
   status: done
-  attempts: 4
+  attempts: 1
   error: ''
-  updated_at: '2026-12-26T04:02:54Z'
+  updated_at: '2026-12-27T03:53:04Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1348,6 +1373,9 @@ jobs:
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
   - where-ribs-meet-walls-junction-evidence-for-cad-agents-on-p-2026
   - cadflow-evaluating-multimodal-agents-on-productivity-tasks-2026
+  - cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
+  - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
+  - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
   top_tags:
   - CV
   - LG
@@ -1357,8 +1385,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: 698a8d2b3927c3bf
+  prompt_hash: f002c217d0c76e42
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-26T04:03:56Z'
+  updated_at: '2026-12-27T03:53:02Z'

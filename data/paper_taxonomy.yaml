@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-26T04:01:29Z'
+generated_at: '2026-12-27T03:49:03Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2660,3 +2660,59 @@ assignments:
   - system
   confidence: 0.68
   evidence: benchmark
+- paper_id: toolcad-exploring-tool-using-large-language-models-in-text-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - survey
+  confidence: 0.37
+  evidence: method
+- paper_id: cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - application
+  confidence: 0.36
+  evidence: method
+- paper_id: cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - theory
+  confidence: 0.36
+  evidence: method
+- paper_id: cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - survey
+  confidence: 0.37
+  evidence: method
+- paper_id: pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - application
+  confidence: 0.36
+  evidence: method
+- paper_id: intent2cad-how-semantic-parametric-supervision-shapes-text-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - application
+  confidence: 0.36
+  evidence: method
+- paper_id: cadknitter-compositional-cad-generation-from-text-and-geome-2025
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - survey
+  confidence: 0.36
+  evidence: method

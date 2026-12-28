@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-27T03:49:03Z'
+generated_at: '2026-12-28T04:17:21Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2716,3 +2716,291 @@ assignments:
   - survey
   confidence: 0.36
   evidence: method
+- paper_id: pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  primary: benchmark
+  secondary:
+  - method
+  - system
+  - application
+  confidence: 0.66
+  evidence: benchmark
+- paper_id: diffcsg-differentiable-csg-via-rasterization-2024
+  primary: application
+  secondary:
+  - method
+  - theory
+  - benchmark
+  confidence: 0.66
+  evidence: application
+- paper_id: cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
+  primary: benchmark
+  secondary:
+  - theory
+  - method
+  - application
+  confidence: 0.38
+  evidence: benchmark
+- paper_id: embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
+  primary: benchmark
+  secondary:
+  - theory
+  - application
+  - method
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: craft-corrective-and-robust-multi-agent-framework-for-text-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - application
+  confidence: 0.68
+  evidence: method
+- paper_id: sov-cad-stepwise-orthographic-views-guided-cad-modeling-seq-2026
+  primary: method
+  secondary:
+  - system
+  - application
+  - benchmark
+  confidence: 0.68
+  evidence: method
+- paper_id: cadir-a-cross-backend-editable-intermediate-representation-2026
+  primary: method
+  secondary:
+  - system
+  - theory
+  - benchmark
+  confidence: 0.69
+  evidence: method
+- paper_id: cadena-stepwise-cad-reverse-engineering-2026
+  primary: benchmark
+  secondary:
+  - method
+  - system
+  - application
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: tracecad-trace-guided-repair-for-agentic-cad-generation-2026
+  primary: benchmark
+  secondary:
+  - method
+  - system
+  - theory
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - application
+  confidence: 0.68
+  evidence: method
+- paper_id: ra-cad-learning-post-execution-critique-for-state-aware-tex-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - system
+  confidence: 0.67
+  evidence: method
+- paper_id: test-time-scaling-for-cad-generation-via-verifier-free-conse-2026
+  primary: method
+  secondary:
+  - system
+  - benchmark
+  - application
+  confidence: 0.67
+  evidence: method
+- paper_id: mirage-cad-construction-mediated-multimodal-generation-of-e-2026
+  primary: system
+  secondary:
+  - method
+  - benchmark
+  - theory
+  confidence: 0.66
+  evidence: system
+- paper_id: realcadbench-benchmarking-parametric-cad-modeling-from-indu-2026
+  primary: benchmark
+  secondary:
+  - method
+  - system
+  - theory
+  confidence: 0.68
+  evidence: benchmark
+- paper_id: cadworld-computer-use-benchmark-for-long-horizon-computer-a-2026
+  primary: benchmark
+  secondary:
+  - method
+  - application
+  - theory
+  confidence: 0.68
+  evidence: benchmark
+- paper_id: vggt-cad-reconstructing-parametric-cad-3d-model-with-geomet-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - application
+  confidence: 0.67
+  evidence: method
+- paper_id: a-design-intent-preserving-agent-harness-for-parametric-cad-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - system
+  confidence: 0.68
+  evidence: method
+- paper_id: stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - system
+  confidence: 0.68
+  evidence: method
+- paper_id: cadforge-agentic-single-view-cad-reconstruction-with-explic-2026
+  primary: method
+  secondary:
+  - theory
+  - benchmark
+  - application
+  confidence: 0.37
+  evidence: method
+- paper_id: primitivecad-an-llm-based-point-to-cad-reconstruction-with-2026
+  primary: method
+  secondary:
+  - system
+  - benchmark
+  - theory
+  confidence: 0.68
+  evidence: method
+- paper_id: cadfather-autonomous-cad-reconstruction-through-coordinated-2026
+  primary: method
+  secondary:
+  - system
+  - benchmark
+  - survey
+  confidence: 0.68
+  evidence: method
+- paper_id: look-where-you-can-active-view-selection-for-cad-reconstruc-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - theory
+  confidence: 0.68
+  evidence: method
+- paper_id: decicad-harness-grounded-learning-of-action-policies-for-ca-2026
+  primary: benchmark
+  secondary:
+  - system
+  - theory
+  - method
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
+  primary: method
+  secondary:
+  - benchmark
+  - application
+  - system
+  confidence: 0.67
+  evidence: method
+- paper_id: cad-wam-anticipating-geometry-for-text-to-cad-generation-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - system
+  confidence: 0.67
+  evidence: method
+- paper_id: parametric-cad-bench-v3-evaluating-agentic-parametric-cad-a-2026
+  primary: benchmark
+  secondary:
+  - system
+  - application
+  - theory
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: mechanical-engineering-skills-an-open-library-of-agent-skil-2026
+  primary: method
+  secondary:
+  - application
+  - benchmark
+  - system
+  confidence: 0.66
+  evidence: method
+- paper_id: done-is-not-correct-measuring-silent-failures-and-self-veri-2026
+  primary: benchmark
+  secondary:
+  - application
+  - method
+  - system
+  confidence: 0.66
+  evidence: benchmark
+- paper_id: gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
+  primary: method
+  secondary:
+  - benchmark
+  - theory
+  - application
+  confidence: 0.68
+  evidence: method
+- paper_id: geometric-deep-learning-for-computer-aided-design-a-survey-2024
+  primary: method
+  secondary:
+  - benchmark
+  - survey
+  - theory
+  confidence: 0.68
+  evidence: method
+- paper_id: aligning-constraint-generation-with-design-intent-in-paramet-2025
+  primary: method
+  secondary:
+  - theory
+  - benchmark
+  - application
+  confidence: 0.37
+  evidence: method
+- paper_id: large-language-models-for-computer-aided-design-a-survey-2025
+  primary: method
+  secondary:
+  - application
+  - system
+  - survey
+  confidence: 0.67
+  evidence: method
+- paper_id: cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
+  primary: method
+  secondary:
+  - benchmark
+  - application
+  - system
+  confidence: 0.68
+  evidence: method
+- paper_id: cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+  primary: method
+  secondary:
+  - theory
+  - application
+  - benchmark
+  confidence: 0.37
+  evidence: method
+- paper_id: assemble-them-all-2022
+  primary: method
+  secondary:
+  - benchmark
+  - application
+  - survey
+  confidence: 0.66
+  evidence: method
+- paper_id: brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
+  primary: theory
+  secondary:
+  - method
+  - benchmark
+  - system
+  confidence: 0.37
+  evidence: theory

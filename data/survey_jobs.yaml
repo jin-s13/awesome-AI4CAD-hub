@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-27T03:49:11Z'
+generated_at: '2026-12-28T04:17:28Z'
 jobs:
 - id: method
   topic_id: method
@@ -353,6 +353,41 @@ jobs:
   - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
   - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
   - cadknitter-compositional-cad-generation-from-text-and-geome-2025
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  - diffcsg-differentiable-csg-via-rasterization-2024
+  - cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
+  - embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
+  - craft-corrective-and-robust-multi-agent-framework-for-text-2026
+  - sov-cad-stepwise-orthographic-views-guided-cad-modeling-seq-2026
+  - cadir-a-cross-backend-editable-intermediate-representation-2026
+  - cadena-stepwise-cad-reverse-engineering-2026
+  - tracecad-trace-guided-repair-for-agentic-cad-generation-2026
+  - omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
+  - ra-cad-learning-post-execution-critique-for-state-aware-tex-2026
+  - test-time-scaling-for-cad-generation-via-verifier-free-conse-2026
+  - mirage-cad-construction-mediated-multimodal-generation-of-e-2026
+  - realcadbench-benchmarking-parametric-cad-modeling-from-indu-2026
+  - cadworld-computer-use-benchmark-for-long-horizon-computer-a-2026
+  - vggt-cad-reconstructing-parametric-cad-3d-model-with-geomet-2026
+  - a-design-intent-preserving-agent-harness-for-parametric-cad-2026
+  - stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026
+  - cadforge-agentic-single-view-cad-reconstruction-with-explic-2026
+  - primitivecad-an-llm-based-point-to-cad-reconstruction-with-2026
+  - cadfather-autonomous-cad-reconstruction-through-coordinated-2026
+  - look-where-you-can-active-view-selection-for-cad-reconstruc-2026
+  - decicad-harness-grounded-learning-of-action-policies-for-ca-2026
+  - cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
+  - cad-wam-anticipating-geometry-for-text-to-cad-generation-2026
+  - mechanical-engineering-skills-an-open-library-of-agent-skil-2026
+  - done-is-not-correct-measuring-silent-failures-and-self-veri-2026
+  - gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
+  - geometric-deep-learning-for-computer-aided-design-a-survey-2024
+  - aligning-constraint-generation-with-design-intent-in-paramet-2025
+  - large-language-models-for-computer-aided-design-a-survey-2025
+  - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
+  - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+  - assemble-them-all-2022
+  - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
   top_tags:
   - CV
   - AI
@@ -362,11 +397,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 8e7263f8fd6d2108
+  prompt_hash: 3e34af1d5854f504
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-27T03:50:32Z'
+  updated_at: '2026-12-28T04:18:36Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -668,6 +703,41 @@ jobs:
   - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
   - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
   - cadknitter-compositional-cad-generation-from-text-and-geome-2025
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  - diffcsg-differentiable-csg-via-rasterization-2024
+  - cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
+  - embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
+  - craft-corrective-and-robust-multi-agent-framework-for-text-2026
+  - sov-cad-stepwise-orthographic-views-guided-cad-modeling-seq-2026
+  - cadir-a-cross-backend-editable-intermediate-representation-2026
+  - cadena-stepwise-cad-reverse-engineering-2026
+  - tracecad-trace-guided-repair-for-agentic-cad-generation-2026
+  - omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
+  - ra-cad-learning-post-execution-critique-for-state-aware-tex-2026
+  - test-time-scaling-for-cad-generation-via-verifier-free-conse-2026
+  - mirage-cad-construction-mediated-multimodal-generation-of-e-2026
+  - realcadbench-benchmarking-parametric-cad-modeling-from-indu-2026
+  - cadworld-computer-use-benchmark-for-long-horizon-computer-a-2026
+  - vggt-cad-reconstructing-parametric-cad-3d-model-with-geomet-2026
+  - a-design-intent-preserving-agent-harness-for-parametric-cad-2026
+  - stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026
+  - cadforge-agentic-single-view-cad-reconstruction-with-explic-2026
+  - primitivecad-an-llm-based-point-to-cad-reconstruction-with-2026
+  - cadfather-autonomous-cad-reconstruction-through-coordinated-2026
+  - look-where-you-can-active-view-selection-for-cad-reconstruc-2026
+  - decicad-harness-grounded-learning-of-action-policies-for-ca-2026
+  - cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
+  - cad-wam-anticipating-geometry-for-text-to-cad-generation-2026
+  - parametric-cad-bench-v3-evaluating-agentic-parametric-cad-a-2026
+  - mechanical-engineering-skills-an-open-library-of-agent-skil-2026
+  - done-is-not-correct-measuring-silent-failures-and-self-veri-2026
+  - gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
+  - geometric-deep-learning-for-computer-aided-design-a-survey-2024
+  - aligning-constraint-generation-with-design-intent-in-paramet-2025
+  - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
+  - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+  - assemble-them-all-2022
+  - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
   top_tags:
   - CV
   - AI
@@ -677,11 +747,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 0e6545d7d3ca69ba
+  prompt_hash: a528a997ee51250f
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-27T03:50:28Z'
+  updated_at: '2026-12-28T04:18:27Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -925,6 +995,29 @@ jobs:
   - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
   - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
   - cadknitter-compositional-cad-generation-from-text-and-geome-2025
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  - sov-cad-stepwise-orthographic-views-guided-cad-modeling-seq-2026
+  - cadir-a-cross-backend-editable-intermediate-representation-2026
+  - cadena-stepwise-cad-reverse-engineering-2026
+  - tracecad-trace-guided-repair-for-agentic-cad-generation-2026
+  - ra-cad-learning-post-execution-critique-for-state-aware-tex-2026
+  - test-time-scaling-for-cad-generation-via-verifier-free-conse-2026
+  - mirage-cad-construction-mediated-multimodal-generation-of-e-2026
+  - realcadbench-benchmarking-parametric-cad-modeling-from-indu-2026
+  - a-design-intent-preserving-agent-harness-for-parametric-cad-2026
+  - stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026
+  - primitivecad-an-llm-based-point-to-cad-reconstruction-with-2026
+  - cadfather-autonomous-cad-reconstruction-through-coordinated-2026
+  - look-where-you-can-active-view-selection-for-cad-reconstruc-2026
+  - decicad-harness-grounded-learning-of-action-policies-for-ca-2026
+  - cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
+  - cad-wam-anticipating-geometry-for-text-to-cad-generation-2026
+  - parametric-cad-bench-v3-evaluating-agentic-parametric-cad-a-2026
+  - mechanical-engineering-skills-an-open-library-of-agent-skil-2026
+  - done-is-not-correct-measuring-silent-failures-and-self-veri-2026
+  - large-language-models-for-computer-aided-design-a-survey-2025
+  - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
+  - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
   top_tags:
   - CV
   - AI
@@ -934,11 +1027,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: e2d5f10dc674622d
+  prompt_hash: b80cfdae35d18f0f
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-27T03:51:38Z'
+  updated_at: '2026-12-28T04:19:21Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1107,6 +1200,31 @@ jobs:
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
   - torchcad-a-differentiable-implicit-geometry-kernel-2026
   - cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
+  - diffcsg-differentiable-csg-via-rasterization-2024
+  - cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
+  - embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
+  - craft-corrective-and-robust-multi-agent-framework-for-text-2026
+  - cadir-a-cross-backend-editable-intermediate-representation-2026
+  - tracecad-trace-guided-repair-for-agentic-cad-generation-2026
+  - omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
+  - ra-cad-learning-post-execution-critique-for-state-aware-tex-2026
+  - mirage-cad-construction-mediated-multimodal-generation-of-e-2026
+  - realcadbench-benchmarking-parametric-cad-modeling-from-indu-2026
+  - cadworld-computer-use-benchmark-for-long-horizon-computer-a-2026
+  - vggt-cad-reconstructing-parametric-cad-3d-model-with-geomet-2026
+  - a-design-intent-preserving-agent-harness-for-parametric-cad-2026
+  - stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026
+  - cadforge-agentic-single-view-cad-reconstruction-with-explic-2026
+  - primitivecad-an-llm-based-point-to-cad-reconstruction-with-2026
+  - look-where-you-can-active-view-selection-for-cad-reconstruc-2026
+  - decicad-harness-grounded-learning-of-action-policies-for-ca-2026
+  - cad-wam-anticipating-geometry-for-text-to-cad-generation-2026
+  - parametric-cad-bench-v3-evaluating-agentic-parametric-cad-a-2026
+  - gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
+  - geometric-deep-learning-for-computer-aided-design-a-survey-2024
+  - aligning-constraint-generation-with-design-intent-in-paramet-2025
+  - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+  - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
   top_tags:
   - CV
   - AI
@@ -1116,11 +1234,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: e077d2290d35d486
+  prompt_hash: 607a3a2844f4daa0
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-27T03:52:04Z'
+  updated_at: '2026-12-28T04:19:47Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1185,16 +1303,20 @@ jobs:
   - toolcad-exploring-tool-using-large-language-models-in-text-2026
   - cad-refiner-a-unified-framework-for-cad-generation-and-iter-2026
   - cadknitter-compositional-cad-generation-from-text-and-geome-2025
+  - cadfather-autonomous-cad-reconstruction-through-coordinated-2026
+  - geometric-deep-learning-for-computer-aided-design-a-survey-2024
+  - large-language-models-for-computer-aided-design-a-survey-2025
+  - assemble-them-all-2022
   top_tags:
   - GR
   - RO
   - CV
   - AI
-  prompt_hash: 8e49f763b496fa08
+  prompt_hash: ae3e13390b71d21b
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-27T03:53:04Z'
+  updated_at: '2026-12-28T04:20:17Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1376,6 +1498,28 @@ jobs:
   - cadmageddon-high-fidelity-cad-reconstruction-with-local-inf-2026
   - pointer-cad-unifying-b-rep-and-command-sequences-via-pointe-2026
   - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
+  - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  - diffcsg-differentiable-csg-via-rasterization-2024
+  - cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
+  - embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
+  - craft-corrective-and-robust-multi-agent-framework-for-text-2026
+  - sov-cad-stepwise-orthographic-views-guided-cad-modeling-seq-2026
+  - cadena-stepwise-cad-reverse-engineering-2026
+  - omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
+  - test-time-scaling-for-cad-generation-via-verifier-free-conse-2026
+  - cadworld-computer-use-benchmark-for-long-horizon-computer-a-2026
+  - vggt-cad-reconstructing-parametric-cad-3d-model-with-geomet-2026
+  - cadforge-agentic-single-view-cad-reconstruction-with-explic-2026
+  - cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
+  - parametric-cad-bench-v3-evaluating-agentic-parametric-cad-a-2026
+  - mechanical-engineering-skills-an-open-library-of-agent-skil-2026
+  - done-is-not-correct-measuring-silent-failures-and-self-veri-2026
+  - gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
+  - aligning-constraint-generation-with-design-intent-in-paramet-2025
+  - large-language-models-for-computer-aided-design-a-survey-2025
+  - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
+  - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+  - assemble-them-all-2022
   top_tags:
   - CV
   - LG
@@ -1385,8 +1529,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: f002c217d0c76e42
+  prompt_hash: bac1585ea9820484
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-27T03:53:02Z'
+  updated_at: '2026-12-28T04:23:41Z'

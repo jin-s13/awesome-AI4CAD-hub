@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-28T04:17:28Z'
+generated_at: '2026-12-29T05:46:28Z'
 jobs:
 - id: method
   topic_id: method
@@ -388,6 +388,39 @@ jobs:
   - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
   - assemble-them-all-2022
   - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
+  - growbrep-growing-closed-b-rep-shells-one-face-at-a-time-und-2026
+  - thermopore-predicting-part-porosity-based-on-thermal-images-2024
+  - llm-3d-print-large-language-models-to-monitor-and-control-3-2024
+  - additivellm-large-language-models-predict-defects-in-metals-2025
+  - image2gcode-image-to-g-code-generation-for-additive-manufac-2025
+  - rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
+  - agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
+  - ai-agentic-selective-laser-sintering-process-optimization-2026
+  - cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
+  - from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
+  - cad-judge-toward-efficient-morphological-grading-and-verifi-2025
+  - evocad-evolutionary-cad-code-generation-with-vision-languag-2025
+  - 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+  - 2024-point2cad-reverse-engineering-cad-models-from-3d-poin-2026
+  - muse-benchmarking-manufacturable-functional-and-assemblab-2026
+  - learning-hierarchical-and-geometry-aware-graph-representatio-2026
+  - a-critical-review-of-feature-recognition-techniques-2020
+  - a-convolutional-neural-network-approach-to-the-classificatio-2021
+  - cad-3d-model-classification-by-graph-neural-networks-a-new-2022
+  - cad-models-clustering-with-machine-learning-2023
+  - leveraging-vision-language-models-for-manufacturing-feature-2024
+  - llm4cad-multimodal-large-language-models-for-three-dimensio-2024
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - chatcad-an-mllm-guided-framework-for-zero-shot-cad-drawing-2025
+  - cadreview-automatically-reviewing-cad-programs-with-error-d-2025
+  - creft-cad-boosting-orthographic-projection-reasoning-for-ca-2025
+  - generative-ai-meets-cad-enhancing-engineering-design-to-man-2025
+  - meda-a-multi-agent-system-for-parametric-cad-model-creation-2025
+  - intelligent-tools-on-the-loose-reasoning-models-for-explora-2025
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
+  - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
+  - cad-coder-text-guided-cad-files-code-generation-2025
   top_tags:
   - CV
   - AI
@@ -397,11 +430,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 3e34af1d5854f504
+  prompt_hash: e333ecd60f524bbb
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-28T04:18:36Z'
+  updated_at: '2026-12-29T05:47:39Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -738,6 +771,39 @@ jobs:
   - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
   - assemble-them-all-2022
   - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
+  - growbrep-growing-closed-b-rep-shells-one-face-at-a-time-und-2026
+  - thermopore-predicting-part-porosity-based-on-thermal-images-2024
+  - llm-3d-print-large-language-models-to-monitor-and-control-3-2024
+  - additivellm-large-language-models-predict-defects-in-metals-2025
+  - image2gcode-image-to-g-code-generation-for-additive-manufac-2025
+  - rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
+  - ai-agentic-selective-laser-sintering-process-optimization-2026
+  - cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
+  - from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
+  - evocad-evolutionary-cad-code-generation-with-vision-languag-2025
+  - 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+  - 2024-point2cad-reverse-engineering-cad-models-from-3d-poin-2026
+  - muse-benchmarking-manufacturable-functional-and-assemblab-2026
+  - learning-hierarchical-and-geometry-aware-graph-representatio-2026
+  - a-convolutional-neural-network-approach-to-the-classificatio-2021
+  - cad-3d-model-classification-by-graph-neural-networks-a-new-2022
+  - cad-models-clustering-with-machine-learning-2023
+  - geometric-constraint-solving-in-parametric-computer-aided-de-2011
+  - an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
+  - leveraging-vision-language-models-for-manufacturing-feature-2024
+  - llm4cad-multimodal-large-language-models-for-three-dimensio-2024
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - chatcad-an-mllm-guided-framework-for-zero-shot-cad-drawing-2025
+  - cadreview-automatically-reviewing-cad-programs-with-error-d-2025
+  - creft-cad-boosting-orthographic-projection-reasoning-for-ca-2025
+  - generative-ai-meets-cad-enhancing-engineering-design-to-man-2025
+  - meda-a-multi-agent-system-for-parametric-cad-model-creation-2025
+  - intelligent-tools-on-the-loose-reasoning-models-for-explora-2025
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
+  - from-dialogue-to-design-genai-based-automation-of-parametri-2026
+  - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
+  - cad-coder-text-guided-cad-files-code-generation-2025
   top_tags:
   - CV
   - AI
@@ -747,11 +813,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: a528a997ee51250f
+  prompt_hash: 2010e24db364f583
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-28T04:18:27Z'
+  updated_at: '2026-12-29T05:47:52Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -1018,6 +1084,37 @@ jobs:
   - large-language-models-for-computer-aided-design-a-survey-2025
   - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
   - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
+  - growbrep-growing-closed-b-rep-shells-one-face-at-a-time-und-2026
+  - additivellm-large-language-models-predict-defects-in-metals-2025
+  - image2gcode-image-to-g-code-generation-for-additive-manufac-2025
+  - rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
+  - agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
+  - ai-agentic-selective-laser-sintering-process-optimization-2026
+  - cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
+  - from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
+  - cad-judge-toward-efficient-morphological-grading-and-verifi-2025
+  - evocad-evolutionary-cad-code-generation-with-vision-languag-2025
+  - 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+  - 2024-point2cad-reverse-engineering-cad-models-from-3d-poin-2026
+  - muse-benchmarking-manufacturable-functional-and-assemblab-2026
+  - a-critical-review-of-feature-recognition-techniques-2020
+  - a-convolutional-neural-network-approach-to-the-classificatio-2021
+  - cad-models-clustering-with-machine-learning-2023
+  - geometric-constraint-solving-in-parametric-computer-aided-de-2011
+  - an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
+  - llm4cad-multimodal-large-language-models-for-three-dimensio-2024
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - chatcad-an-mllm-guided-framework-for-zero-shot-cad-drawing-2025
+  - cadreview-automatically-reviewing-cad-programs-with-error-d-2025
+  - creft-cad-boosting-orthographic-projection-reasoning-for-ca-2025
+  - generative-ai-meets-cad-enhancing-engineering-design-to-man-2025
+  - meda-a-multi-agent-system-for-parametric-cad-model-creation-2025
+  - intelligent-tools-on-the-loose-reasoning-models-for-explora-2025
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
+  - from-dialogue-to-design-genai-based-automation-of-parametri-2026
+  - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
+  - cad-coder-text-guided-cad-files-code-generation-2025
   top_tags:
   - CV
   - AI
@@ -1027,11 +1124,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: b80cfdae35d18f0f
+  prompt_hash: 1b0bd150a083a6a8
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-28T04:19:21Z'
+  updated_at: '2026-12-29T05:48:58Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1225,6 +1322,21 @@ jobs:
   - aligning-constraint-generation-with-design-intent-in-paramet-2025
   - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
   - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
+  - growbrep-growing-closed-b-rep-shells-one-face-at-a-time-und-2026
+  - thermopore-predicting-part-porosity-based-on-thermal-images-2024
+  - agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
+  - cad-judge-toward-efficient-morphological-grading-and-verifi-2025
+  - evocad-evolutionary-cad-code-generation-with-vision-languag-2025
+  - 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+  - learning-hierarchical-and-geometry-aware-graph-representatio-2026
+  - cad-3d-model-classification-by-graph-neural-networks-a-new-2022
+  - geometric-constraint-solving-in-parametric-computer-aided-de-2011
+  - an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
+  - leveraging-vision-language-models-for-manufacturing-feature-2024
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
+  - from-dialogue-to-design-genai-based-automation-of-parametri-2026
+  - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
   top_tags:
   - CV
   - AI
@@ -1234,11 +1346,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: 607a3a2844f4daa0
+  prompt_hash: 8aa35272ddc0b869
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-28T04:19:47Z'
+  updated_at: '2026-12-29T05:49:06Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1307,16 +1419,20 @@ jobs:
   - geometric-deep-learning-for-computer-aided-design-a-survey-2024
   - large-language-models-for-computer-aided-design-a-survey-2025
   - assemble-them-all-2022
+  - llm-3d-print-large-language-models-to-monitor-and-control-3-2024
+  - learning-hierarchical-and-geometry-aware-graph-representatio-2026
+  - a-critical-review-of-feature-recognition-techniques-2020
+  - cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
   top_tags:
   - GR
   - RO
   - CV
   - AI
-  prompt_hash: ae3e13390b71d21b
+  prompt_hash: 0048847094e97945
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-28T04:20:17Z'
+  updated_at: '2026-12-29T05:50:30Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1520,6 +1636,34 @@ jobs:
   - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
   - cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
   - assemble-them-all-2022
+  - thermopore-predicting-part-porosity-based-on-thermal-images-2024
+  - llm-3d-print-large-language-models-to-monitor-and-control-3-2024
+  - additivellm-large-language-models-predict-defects-in-metals-2025
+  - image2gcode-image-to-g-code-generation-for-additive-manufac-2025
+  - rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
+  - agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
+  - ai-agentic-selective-laser-sintering-process-optimization-2026
+  - cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
+  - from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
+  - cad-judge-toward-efficient-morphological-grading-and-verifi-2025
+  - 2024-point2cad-reverse-engineering-cad-models-from-3d-poin-2026
+  - muse-benchmarking-manufacturable-functional-and-assemblab-2026
+  - a-critical-review-of-feature-recognition-techniques-2020
+  - a-convolutional-neural-network-approach-to-the-classificatio-2021
+  - cad-3d-model-classification-by-graph-neural-networks-a-new-2022
+  - cad-models-clustering-with-machine-learning-2023
+  - geometric-constraint-solving-in-parametric-computer-aided-de-2011
+  - an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
+  - leveraging-vision-language-models-for-manufacturing-feature-2024
+  - llm4cad-multimodal-large-language-models-for-three-dimensio-2024
+  - chatcad-an-mllm-guided-framework-for-zero-shot-cad-drawing-2025
+  - cadreview-automatically-reviewing-cad-programs-with-error-d-2025
+  - creft-cad-boosting-orthographic-projection-reasoning-for-ca-2025
+  - generative-ai-meets-cad-enhancing-engineering-design-to-man-2025
+  - meda-a-multi-agent-system-for-parametric-cad-model-creation-2025
+  - intelligent-tools-on-the-loose-reasoning-models-for-explora-2025
+  - from-dialogue-to-design-genai-based-automation-of-parametri-2026
+  - cad-coder-text-guided-cad-files-code-generation-2025
   top_tags:
   - CV
   - LG
@@ -1529,8 +1673,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: bac1585ea9820484
+  prompt_hash: a2bb9f765563e725
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-28T04:23:41Z'
+  updated_at: '2026-12-29T05:50:08Z'

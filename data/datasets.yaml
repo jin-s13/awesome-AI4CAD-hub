@@ -1139,6 +1139,49 @@
       functional intent
     url: https://arxiv.org/abs/2612.33261v1
     title_zh: AIDA 从开放式功能意图自动实现多部件 CAD 装配体的几何设计
+  - id: cadflow-evaluating-multimodal-agents-on-productivity-tasks-2026
+    title: 'CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional
+      CAD Workflows'
+    url: https://arxiv.org/abs/2612.41332v1
+    title_zh: CADFlow：通过专业CAD工作流程评估多模态智能体在生产任务中的表现
+  - id: llm-3d-print-large-language-models-to-monitor-and-control-3-2024
+    title: 'LLM-3D Print: Large Language Models To Monitor and Control 3D Printing'
+    url: https://arxiv.org/abs/2408.14307
+  - id: image2gcode-image-to-g-code-generation-for-additive-manufac-2025
+    title: 'Image2Gcode: Image-to-G-code Generation for Additive Manufacturing Using
+      Diffusion-Transformer Model'
+    url: https://arxiv.org/abs/2511.20636
+    title_zh: Image2Gcode：基于扩散-Transformer模型的增材制造图像到G代码生成
+  - id: rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
+    title: 'RocketSmith: Agentic Additive Manufacturing of High-Powered Rockets'
+    url: https://arxiv.org/abs/2606.00097
+    title_zh: RocketSmith：高功率火箭的智能体增材制造
+  - id: agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
+    title: 'AgentsCAD: Automated Design for Manufacturing of FDM Parts via Multi-Agent
+      LLM Reasoning and Geometric Feature Recognition'
+    url: https://arxiv.org/abs/2607.02448
+    title_zh: AgentsCAD：利用多智能体LLM推理与几何特征识别实现FDM零件的自动化可制造性设计
+  - id: cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
+    title: 'CFD Forge: A Physics-Constrained Agentic Framework for Autonomous CFD'
+    url: https://arxiv.org/abs/2610.14104
+    title_zh: CFD Forge：用于自主计算流体动力学的物理约束智能体框架
+  - id: from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
+    title: 'From text to design: a framework to leverage LLM agents for automated
+      CAD generation'
+    url: ''
+  - id: 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+    title: '3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code'
+    url: https://arxiv.org/abs/2606.01057
+    title_zh: 3DCodeBench：通过代码对智能体程序化三维建模进行基准测试
+  - id: leveraging-vision-language-models-for-manufacturing-feature-2024
+    title: Leveraging Vision-Language Models for Manufacturing Feature Recognition
+      in CAD Designs
+    url: https://arxiv.org/abs/2411.02810
+    title_zh: 利用视觉-语言模型实现CAD设计中的制造特征识别
+  - id: meda-a-multi-agent-system-for-parametric-cad-model-creation-2025
+    title: 'MEDA: A Multi-Agent System For Parametric CAD Model Creation'
+    url: ''
+    title_zh: MEDA：面向参数化CAD模型创建的多智能体系统
   name_zh: AutoMate
   description_zh: 提出SB-GCN，利用参数化BREP表示预测CAD装配配合，新数据集，商用CAD工具中准确率72.2%。
   notes_zh: 派生自论文：AutoMate
@@ -1287,6 +1330,10 @@
     title: 'CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric
       Reward'
     url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/564a224e88f2490f3c1deaae877d37e3-Abstract-Conference.html
+  - id: cad-coder-text-guided-cad-files-code-generation-2025
+    title: CAD-Coder:Text-Guided CAD Files Code Generation
+    url: https://arxiv.org/abs/2505.08686
+    title_zh: CAD-Coder：文本引导的CAD文件代码生成
   name_zh: CAD-Coder
   description_zh: CAD-Coder是一个开源视觉语言模型，通过微调从图像生成可编辑的CAD代码，性能优于GPT-4.5和Qwen2.5-VL-72B。
   notes_zh: 派生自论文：CAD-Coder：用于计算机辅助设计代码生成的开源视觉语言模型
@@ -1897,7 +1944,7 @@
   description_zh: 迭代式工业设计-仿真优化受到CAD-CAE语义鸿沟的制约：在多样且耦合的约束下，将仿真反馈转化为有效的几何编辑极为困难。为弥合这一鸿沟，我们提出COSMO-Agent（闭环优化、仿真与建模编排），一个工具增强的强化学习（RL）框架，教会大语言模型（LLM）完成闭环CAD-CAE流程。具体而言，我们将CAD生成、CAE求解、结果解析与几何修订构建为一个交互式RL环境，其中LLM学习编排外部工具并修订参数化几何，直至满足约束。为使这种学习稳定且可用于工业场景，我们设计了一种多约束奖励，共同鼓励可行性、工具链鲁棒性和结构化输出有效性。此外，我们贡献了一个面向工业的数据集，涵盖25个组件类别，包含可执行的CAD-CAE任务，以支持现实场景下的训练与评估。实验表明，COSMO-Agent训练显著提升了小型开源LLM在约束驱动设计上的能力，在可行性、效率和稳定性方面超过了大型开源模型和强闭源模型。
   notes_zh: 派生自论文：COSMO-Agent：面向闭环优化、仿真与建模编排的工具增强智能体
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026/teaser.png
 - id: paper-omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
   name: OmniMech
   description: Recent vision-language models (VLMs) can generate executable CAD programs
@@ -1920,7 +1967,7 @@
   description_zh: 最近的视觉语言模型（VLMs）能够根据图像生成可执行的CAD程序，但现有方法主要针对粗粒度、通用型3D对象，很少涉及工业机械设计所需的细粒度几何和毫米级公差要求。我们引入OmniMech，这是首个用于评估VLMs从工业制造数据生成可执行CAD能力的百万级基准。OmniMech包含超过251,000张完整标注尺寸和公差的二维正投影图纸，并配有原生CAD模型、多视角渲染、网格、STEP和B-rep表示以及丰富的语义注释。该基准包含四项任务：（1）从工程图纸合成参数化CAD程序；（2）图到3D推理，用于几何和结构一致的重建；（3）基于注释的推理，涉及尺寸、符号、特征标注和制造约束；（4）工具增强的代理推理，使用可视化、测量、CAD执行和验证工具。实验表明，当前的VLMs和CAD专用模型在可执行程序合成、细粒度3D重建以及尺寸和公差的可靠执行方面仍存在困难。我们将发布基准数据、评估代码和工具接口，以支持未来的研究。
   notes_zh: 派生自论文：OmniMech：面向3D重建的一体化多模态机械基准
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026/teaser.png
 - id: paper-a-design-intent-preserving-agent-harness-for-parametric-cad-2026
   name: A Design-Intent-Preserving Agent Harness for Parametric CAD Modeling
   description: Parametric CAD modeling requires not only matching the target shape,
@@ -1944,7 +1991,7 @@
   description_zh: 参数化CAD建模不仅需要匹配目标形状，还需要在参数编辑下保持设计意图。然而，大多数现有方法侧重于提高静态形状生成精度，而支配后续编辑的依赖关系往往被忽视。为解决这一问题，我们提出了DIP-CAD——一种用于从图像生成参数化CAD模型的设计意图保持智能体框架。DIP-CAD将视觉-语言模型推理与CAD内核操作相结合，以建立编码设计意图的依赖关系。在参数化CAD中，这些依赖关系主要通过建模命令中的几何引用和参数化草图内的约束来建立。在命令层面，基于ID的显式几何引用将建模命令绑定到所选的面、边或顶点。在草图层面，局部坐标桥接机制确保草图位置准确，为正确建立草图约束提供了基础。草图图元之间的约束以及对外部投影几何的约束进一步保持了内部草图关系和对现有几何的依赖。为了为参数化CAD建模任务提供更全面的数据基础，我们引入了几何显式引用数据集（GERD），其结构化数据格式通过显式几何引用将逐步建模命令与中间CAD模型关联起来。在GERD-EVL和DeepCAD测试子集上，DIP-CAD的静态模型生成mIoU分别提高了11.1%和5.6%。在参数编辑评估中，相应的mIoU改进分别为7.0%和4.2%。案例研究进一步展示了参数编辑如何在保持设计意图的同时驱动形状更新。
   notes_zh: 派生自论文：一种保持设计意图的参数化CAD建模智能体框架
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/a-design-intent-preserving-agent-harness-for-parametric-cad-2026/teaser.png
 - id: paper-stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026
   name: StepCAD
   description: StepCAD combines an LLM policy with geometry-guided tree search to
@@ -1964,7 +2011,7 @@
       Search'
     url: https://arxiv.org/abs/2610.03799
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026/teaser.png
 - id: paper-cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
   name: CADonatello
   description: Existing methods for CAD reconstruction from 3D scans achieve strong
@@ -1988,7 +2035,7 @@
     Cross-Sections数据集，该数据集包含来自真实扫描的成对栅格化横截面图像，以及从对齐CAD模型中导出的对应参数化草图。该数据集实现了从干净CAD草图图像到扫描所得横截面图像的有效域适应。大量实验表明，所提出的方法提高了对噪声扫描的泛化能力，并在多个真实世界CAD逆向工程基准上实现了对复杂多部件物体的可靠重建。
   notes_zh: 派生自论文：CADonatello：面向真实世界的多部件三维CAD重建
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026/teaser.png
 - id: paper-geometric-deep-learning-for-computer-aided-design-a-survey-2024
   name: Geometric Deep Learning for Computer-Aided Design
   description: Geometric Deep Learning techniques have become a transformative force
@@ -2015,7 +2062,7 @@
     CAD 模型合成，以及从点云和单视图/多视图图像生成 CAD。此外，它还提供了完整的基准数据集列表及其特征，以及推动该领域研究的开源代码。最后的讨论深入探讨了该领域普遍存在的挑战，并提出了这一快速发展领域中潜在的未来研究方向。
   notes_zh: 派生自论文：几何深度学习在计算机辅助设计中的应用：综述
   year: 2024
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/geometric-deep-learning-for-computer-aided-design-a-survey-2024/teaser.png
 - id: paper-assemble-them-all-2022
   name: Assemble Them All
   description: Assembly planning is the core of automating product assembly, maintenance,
@@ -2038,4 +2085,141 @@
   description_zh: 装配规划是自动化产品装配、维护和回收在现代工业制造中的核心。尽管其重要性和研究历史悠久，但在给定最终装配状态时对机械装配进行规划仍然是一个具有挑战性的问题。这是由于需要处理任意三维形状的复杂性，以及现实世界装配所需的高度受限运动。在这项工作中，我们提出了一种新方法，以高效地为现实世界装配规划物理上合理的装配运动和装配顺序。我们的方法利用“通过拆卸进行装配”的原理和基于物理的仿真，高效地探索缩减后的搜索空间。为了评估我们方法的通用性，我们定义了一个大规模数据集，其中包含数千个物理上有效的工业装配体以及所需的各种装配运动。我们在这个新基准上的实验表明，与其他基线算法相比，我们实现了最先进的成功率和最高的计算效率。我们的方法还适用于旋转装配（例如螺钉和拼图），并能在几分钟内解决包含80个零件的装配问题。
   notes_zh: 派生自论文：将它们全部组装起来
   year: 2022
+  preview: /assets/papers/assemble-them-all-2022/teaser.png
+- id: paper-additivellm-large-language-models-predict-defects-in-metals-2025
+  name: AdditiveLLM
+  description: AdditiveLLM fine-tunes large language models to predict additive manufacturing
+    defect regimes (keyholing, lack of fusion, balling) from process parameters, achieving
+    93% accuracy with natural language prompts.
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2501.17784
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: AdditiveLLM: Large language models predict defects in
+    metals additive manufacturing'
+  related_papers:
+  - id: additivellm-large-language-models-predict-defects-in-metals-2025
+    title: 'AdditiveLLM: Large language models predict defects in metals additive
+      manufacturing'
+    url: https://arxiv.org/abs/2501.17784
+    title_zh: AdditiveLLM：大型语言模型预测金属增材制造缺陷
+  name_zh: AdditiveLLM
+  description_zh: AdditiveLLM 微调大型语言模型，从工艺参数预测增材制造缺陷区间（锁孔、未熔合、球化），结合自然语言输入，准确率达 93%。
+  notes_zh: 派生自论文：AdditiveLLM：大型语言模型预测金属增材制造缺陷
+  year: 2025
+  preview: /assets/placeholder.svg
+- id: paper-3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+  name: 3DCodeBench
+  description: Procedural 3D modeling through code is emerging as a versatile paradigm,
+    offering deterministic, engine-ready, and precisely editable assets that neural
+    3D generators inherently lack. Authoring such procedural content, however, demands
+    deep...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2606.01057
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: 3DCodeBench: Benchmarking Agentic Procedural 3D Modeling
+    Via Code'
+  related_papers:
+  - id: 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
+    title: '3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code'
+    url: https://arxiv.org/abs/2606.01057
+    title_zh: 3DCodeBench：通过代码对智能体程序化三维建模进行基准测试
+  name_zh: 3DCodeBench
+  description_zh: 通过代码进行程序化三维建模正在成为一种多功能范式，能够提供神经三维生成器天然缺乏的确定性、可直接用于引擎且可精确编辑的资产。然而，创作此类程序化内容需要深厚的3D软件API、参数化设计和代码级几何推理专业知识。在本文中，我们提出了3DCodeBench，一个用于评估三维建模软件中程序化三维生成的视觉语言模型（VLM）智能体的系统性基准。具体而言，3DCodeBench评估12个先进VLM在将文本和图像参考转换为三维建模软件的程序化代码方面，作为程序化三维建模器的有效性。鉴于自动评估指标可能无法完全反映三维形状的感知质量，我们构建了3DCodeArena，一个基于对生成的三维输出进行成对人工偏好比较的排名平台。通过大量评估和结果，我们观察到：（1）失败主要源于API不匹配，而成功渲染的结果仍存在三维几何组件断开或漂浮的问题。（2）测试时扩展，如更高的思考预算和多轮细化，总体上提升了性能。我们的发现突显了高质量程序化编码数据对推动商业VLM发展的重要需求。此外，有效的程序化三维建模需要强大的执行环境，为迭代细化提供高保真反馈。我们发布了3DCodeBench，包括精心整理的大规模多模态（文本/图像）提示数据集、程序化代码、三维对象三元组、评估协议，以及公开的3DCodeArena平台，作为探索基于VLM的程序化三维建模器的基础工具包。
+  notes_zh: 派生自论文：3DCodeBench：通过代码对智能体程序化三维建模进行基准测试
+  year: 2026
+  preview: /assets/placeholder.svg
+- id: paper-muse-benchmarking-manufacturable-functional-and-assemblab-2026
+  name: MUSE
+  description: 'Derived from paper: MUSE: Benchmarking Manufacturable, Functional,
+    and Assemblable Text-to-CAD Generation'
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2605.28579v2
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: MUSE: Benchmarking Manufacturable, Functional, and Assemblable
+    Text-to-CAD Generation'
+  related_papers:
+  - id: muse-benchmarking-manufacturable-functional-and-assemblab-2026
+    title: 'MUSE: Benchmarking Manufacturable, Functional, and Assemblable Text-to-CAD
+      Generation'
+    url: ''
+    title_zh: MUSE：面向可制造、功能性和可装配性的文本到CAD生成的基准测试
+  year: 2026
+  preview: /assets/papers/muse-benchmarking-manufacturable-functional-and-assemblab-2026/teaser.png
+  name_zh: MUSE
+  description_zh: MUSE是一个用于文本到CAD生成的基准，通过VLM评估B-Rep组件的可制造性、功能性和可装配性。
+  notes_zh: 派生自论文：MUSE：面向可制造、功能性和可装配性的文本到CAD生成的基准测试
+- id: paper-learning-hierarchical-and-geometry-aware-graph-representatio-2026
+  name: Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD
+  description: Proposes a hierarchical geometry-aware graph intermediate representation
+    for text-to-CAD generation, with curriculum learning and a 12K dataset, improving
+    geometric fidelity and constraint satisfaction.
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2604.10075
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: Learning Hierarchical and Geometry-Aware Graph Representations
+    for Text-to-CAD'
+  related_papers:
+  - id: learning-hierarchical-and-geometry-aware-graph-representatio-2026
+    title: Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD
+    url: https://arxiv.org/abs/2604.10075
+    title_zh: 面向Text-to-CAD的层次化与几何感知图表示学习
+  name_zh: 面向Text-to-CAD的层次化与几何感知图表示学习
+  description_zh: 提出层次化几何感知图作为Text-to-CAD中间表示，结合课程学习与12K数据集，提升几何保真度和约束满足。
+  notes_zh: 派生自论文：面向Text-to-CAD的层次化与几何感知图表示学习
+  year: 2026
+  preview: /assets/placeholder.svg
+- id: paper-cadreview-automatically-reviewing-cad-programs-with-error-d-2025
+  name: CADReview
+  description: Computer-aided design (CAD) is crucial in prototyping 3D objects through
+    geometric instructions (i.e., CAD programs). In practical design workflows, designers
+    often engage in time-consuming reviews and refinements of these prototypes by
+    com...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2505.22304
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: CADReview: Automatically Reviewing CAD Programs with
+    Error Detection and Correction'
+  related_papers:
+  - id: cadreview-automatically-reviewing-cad-programs-with-error-d-2025
+    title: 'CADReview: Automatically Reviewing CAD Programs with Error Detection and
+      Correction'
+    url: https://arxiv.org/abs/2505.22304
+    title_zh: CADReview：自动审查CAD程序，并进行错误检测与纠正
+  name_zh: CADReview
+  description_zh: 计算机辅助设计（CAD）在通过几何指令（即CAD程序）制作三维物体原型方面至关重要。在实际设计工作流程中，设计师通常需要将原型与参考图像进行比较，进行耗时的审查和完善。为弥合这一差距，我们提出了CAD审查任务，以自动检测并纠正潜在错误，确保构建的三维物体与参考图像保持一致。然而，近期先进的多模态大语言模型（MLLMs）难以识别CAD程序中的多个几何组件并执行空间几何运算，导致审查不准确。在本文中，我们提出了CAD程序修复框架（ReCAD），以有效检测程序错误并提供有用的纠错反馈。此外，我们构建了一个包含超过20K个程序-图像对的数据集CADReview，其中包含多种错误，用于CAD审查任务。大量实验表明，我们的ReCAD显著优于现有MLLMs，展现出在设计应用中的巨大潜力。
+  notes_zh: 派生自论文：CADReview：自动审查CAD程序，并进行错误检测与纠正
+  year: 2025
+  preview: /assets/placeholder.svg
+- id: paper-cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
+  name: CADInstruct
+  description: 'Derived from paper: CADInstruct: A multimodal dataset for natural
+    language-guided CAD program synthesis'
+  tags: []
+  links: {}
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: CADInstruct: A multimodal dataset for natural language-guided
+    CAD program synthesis'
+  related_papers:
+  - id: cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
+    title: 'CADInstruct: A multimodal dataset for natural language-guided CAD program
+      synthesis'
+    url: ''
+  year: 2025
   preview: /assets/placeholder.svg

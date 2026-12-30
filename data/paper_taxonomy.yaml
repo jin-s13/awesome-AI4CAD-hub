@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-29T05:46:18Z'
+generated_at: '2026-12-30T04:31:10Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2738,7 +2738,7 @@ assignments:
   - theory
   - method
   - application
-  confidence: 0.38
+  confidence: 0.39
   evidence: benchmark
 - paper_id: embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
   primary: benchmark
@@ -2773,13 +2773,13 @@ assignments:
   confidence: 0.69
   evidence: method
 - paper_id: cadena-stepwise-cad-reverse-engineering-2026
-  primary: benchmark
+  primary: method
   secondary:
-  - method
+  - benchmark
   - system
   - application
-  confidence: 0.67
-  evidence: benchmark
+  confidence: 0.68
+  evidence: method
 - paper_id: tracecad-trace-guided-repair-for-agentic-cad-generation-2026
   primary: benchmark
   secondary:
@@ -2936,9 +2936,9 @@ assignments:
   primary: benchmark
   secondary:
   - application
-  - method
   - system
-  confidence: 0.66
+  - method
+  confidence: 0.67
   evidence: benchmark
 - paper_id: gopr-cad-graph-of-operations-progressive-reasoning-for-cad-2026
   primary: method
@@ -2983,9 +2983,9 @@ assignments:
 - paper_id: cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
   primary: method
   secondary:
+  - benchmark
   - theory
   - application
-  - benchmark
   confidence: 0.37
   evidence: method
 - paper_id: assemble-them-all-2022
@@ -2993,8 +2993,8 @@ assignments:
   secondary:
   - benchmark
   - application
-  - survey
-  confidence: 0.66
+  - system
+  confidence: 0.68
   evidence: method
 - paper_id: brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
   primary: theory
@@ -3056,8 +3056,8 @@ assignments:
   primary: system
   secondary:
   - theory
+  - benchmark
   - application
-  - method
   confidence: 0.67
   evidence: system
 - paper_id: ai-agentic-selective-laser-sintering-process-optimization-2026
@@ -3173,13 +3173,13 @@ assignments:
   confidence: 0.36
   evidence: benchmark
 - paper_id: an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
-  primary: system
+  primary: application
   secondary:
-  - application
+  - method
+  - system
   - benchmark
-  - theory
   confidence: 0.66
-  evidence: system
+  evidence: application
 - paper_id: leveraging-vision-language-models-for-manufacturing-feature-2024
   primary: method
   secondary:
@@ -3208,8 +3208,8 @@ assignments:
   primary: method
   secondary:
   - system
-  - application
   - benchmark
+  - application
   confidence: 0.68
   evidence: method
 - paper_id: cadreview-automatically-reviewing-cad-programs-with-error-d-2025
@@ -3231,9 +3231,9 @@ assignments:
 - paper_id: generative-ai-meets-cad-enhancing-engineering-design-to-man-2025
   primary: system
   secondary:
+  - benchmark
   - application
   - method
-  - benchmark
   confidence: 0.67
   evidence: system
 - paper_id: meda-a-multi-agent-system-for-parametric-cad-model-creation-2025
@@ -3277,13 +3277,13 @@ assignments:
   confidence: 0.37
   evidence: benchmark
 - paper_id: rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
-  primary: method
+  primary: benchmark
   secondary:
+  - method
   - system
-  - benchmark
   - theory
-  confidence: 0.67
-  evidence: method
+  confidence: 0.68
+  evidence: benchmark
 - paper_id: cad-coder-text-guided-cad-files-code-generation-2025
   primary: method
   secondary:
@@ -3291,4 +3291,36 @@ assignments:
   - benchmark
   - system
   confidence: 0.67
+  evidence: method
+- paper_id: gaussiancad-robust-self-supervised-cad-reconstruction-from-2025
+  primary: method
+  secondary:
+  - application
+  - system
+  - benchmark
+  confidence: 0.67
+  evidence: method
+- paper_id: pht-cad-efficient-cad-parametric-primitive-analysis-with-pr-2025
+  primary: benchmark
+  secondary:
+  - theory
+  - method
+  - application
+  confidence: 0.67
+  evidence: benchmark
+- paper_id: cad-llm-large-language-model-for-cad-generation-2026
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - survey
+  confidence: 0.37
+  evidence: method
+- paper_id: pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
+  primary: method
+  secondary:
+  - application
+  - benchmark
+  - system
+  confidence: 0.37
   evidence: method

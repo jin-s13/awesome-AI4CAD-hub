@@ -745,6 +745,11 @@
     title: 'ShapeNet: An Information-Rich 3D Model Repository'
     url: https://arxiv.org/abs/1512.03012
     title_zh: ShapeNet：一个信息丰富的3D模型存储库
+  - id: pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
+    title: 'Pvdeconv: Point-Voxel Deconvolution for Autoencoding CAD Construction
+      in 3D'
+    url: https://arxiv.org/abs/2101.04493
+    title_zh: Pvdeconv：用于三维CAD构建自动编码的点-体素反卷积
   name_zh: ShapeNet
   description_zh: ShapeNet是大型、丰富标注的3D CAD模型库，基于WordNet分类，用于图形学与视觉研究。
   notes_zh: 派生自论文：ShapeNet：一个信息丰富的3D模型存储库
@@ -1147,6 +1152,7 @@
   - id: llm-3d-print-large-language-models-to-monitor-and-control-3-2024
     title: 'LLM-3D Print: Large Language Models To Monitor and Control 3D Printing'
     url: https://arxiv.org/abs/2408.14307
+    title_zh: LLM-3D Print：利用大语言模型监测与控制3D打印
   - id: image2gcode-image-to-g-code-generation-for-additive-manufac-2025
     title: 'Image2Gcode: Image-to-G-code Generation for Additive Manufacturing Using
       Diffusion-Transformer Model'
@@ -1169,6 +1175,7 @@
     title: 'From text to design: a framework to leverage LLM agents for automated
       CAD generation'
     url: ''
+    title_zh: 从文本到设计：利用LLM智能体实现CAD自动生成的框架
   - id: 3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
     title: '3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code'
     url: https://arxiv.org/abs/2606.01057
@@ -2109,7 +2116,7 @@
   description_zh: AdditiveLLM 微调大型语言模型，从工艺参数预测增材制造缺陷区间（锁孔、未熔合、球化），结合自然语言输入，准确率达 93%。
   notes_zh: 派生自论文：AdditiveLLM：大型语言模型预测金属增材制造缺陷
   year: 2025
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/additivellm-large-language-models-predict-defects-in-metals-2025/teaser.png
 - id: paper-3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026
   name: 3DCodeBench
   description: Procedural 3D modeling through code is emerging as a versatile paradigm,
@@ -2133,7 +2140,7 @@
   description_zh: 通过代码进行程序化三维建模正在成为一种多功能范式，能够提供神经三维生成器天然缺乏的确定性、可直接用于引擎且可精确编辑的资产。然而，创作此类程序化内容需要深厚的3D软件API、参数化设计和代码级几何推理专业知识。在本文中，我们提出了3DCodeBench，一个用于评估三维建模软件中程序化三维生成的视觉语言模型（VLM）智能体的系统性基准。具体而言，3DCodeBench评估12个先进VLM在将文本和图像参考转换为三维建模软件的程序化代码方面，作为程序化三维建模器的有效性。鉴于自动评估指标可能无法完全反映三维形状的感知质量，我们构建了3DCodeArena，一个基于对生成的三维输出进行成对人工偏好比较的排名平台。通过大量评估和结果，我们观察到：（1）失败主要源于API不匹配，而成功渲染的结果仍存在三维几何组件断开或漂浮的问题。（2）测试时扩展，如更高的思考预算和多轮细化，总体上提升了性能。我们的发现突显了高质量程序化编码数据对推动商业VLM发展的重要需求。此外，有效的程序化三维建模需要强大的执行环境，为迭代细化提供高保真反馈。我们发布了3DCodeBench，包括精心整理的大规模多模态（文本/图像）提示数据集、程序化代码、三维对象三元组、评估协议，以及公开的3DCodeArena平台，作为探索基于VLM的程序化三维建模器的基础工具包。
   notes_zh: 派生自论文：3DCodeBench：通过代码对智能体程序化三维建模进行基准测试
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/3dcodebench-benchmarking-agentic-procedural-3d-modeling-via-2026/teaser.png
 - id: paper-muse-benchmarking-manufacturable-functional-and-assemblab-2026
   name: MUSE
   description: 'Derived from paper: MUSE: Benchmarking Manufacturable, Functional,
@@ -2179,7 +2186,7 @@
   description_zh: 提出层次化几何感知图作为Text-to-CAD中间表示，结合课程学习与12K数据集，提升几何保真度和约束满足。
   notes_zh: 派生自论文：面向Text-to-CAD的层次化与几何感知图表示学习
   year: 2026
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/learning-hierarchical-and-geometry-aware-graph-representatio-2026/teaser.png
 - id: paper-cadreview-automatically-reviewing-cad-programs-with-error-d-2025
   name: CADReview
   description: Computer-aided design (CAD) is crucial in prototyping 3D objects through
@@ -2204,7 +2211,7 @@
   description_zh: 计算机辅助设计（CAD）在通过几何指令（即CAD程序）制作三维物体原型方面至关重要。在实际设计工作流程中，设计师通常需要将原型与参考图像进行比较，进行耗时的审查和完善。为弥合这一差距，我们提出了CAD审查任务，以自动检测并纠正潜在错误，确保构建的三维物体与参考图像保持一致。然而，近期先进的多模态大语言模型（MLLMs）难以识别CAD程序中的多个几何组件并执行空间几何运算，导致审查不准确。在本文中，我们提出了CAD程序修复框架（ReCAD），以有效检测程序错误并提供有用的纠错反馈。此外，我们构建了一个包含超过20K个程序-图像对的数据集CADReview，其中包含多种错误，用于CAD审查任务。大量实验表明，我们的ReCAD显著优于现有MLLMs，展现出在设计应用中的巨大潜力。
   notes_zh: 派生自论文：CADReview：自动审查CAD程序，并进行错误检测与纠正
   year: 2025
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/cadreview-automatically-reviewing-cad-programs-with-error-d-2025/teaser.png
 - id: paper-cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
   name: CADInstruct
   description: 'Derived from paper: CADInstruct: A multimodal dataset for natural
@@ -2222,4 +2229,98 @@
       synthesis'
     url: ''
   year: 2025
+  preview: /assets/placeholder.svg
+- id: paper-cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+  name: CAD-Tokenizer
+  description: CAD-Tokenizer uses modality-specific tokenization with VQ-VAE and primitive-level
+    pooling to improve text-guided CAD generation and editing.
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2509.21150
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: CAD-Tokenizer: Towards Text-based CAD Prototyping via
+    Modality-Specific Tokenization'
+  related_papers:
+  - id: cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025
+    title: 'CAD-Tokenizer: Towards Text-based CAD Prototyping via Modality-Specific
+      Tokenization'
+    url: https://arxiv.org/abs/2509.21150
+    title_zh: CAD-Tokenizer：通过模态特定标记化实现基于文本的CAD原型设计
+  name_zh: CAD-Tokenizer
+  description_zh: 计算机辅助设计（CAD）是工业原型设计的基础组成部分，其中模型并非由原始坐标定义，而是由构造序列（如草图和拉伸）定义。这种序列化结构既能实现高效的原型初始化，也便于后续编辑。文本引导的CAD原型设计，将文本到CAD生成与CAD编辑统一起来，有潜力简化整个设计流程。然而，以往工作尚未探索这一设定，主要因为标准大语言模型（LLM）分词器将CAD序列分解为自然语言词片，无法捕获CAD的基本图元级语义，并阻碍注意力模块对几何结构进行建模。我们推测，一种与CAD基本图元及结构特性对齐的多模态标记化策略能够提供更有效的表示。为此，我们提出CAD-Tokenizer，一个通过基于序列的VQ-VAE结合基本图元级池化和约束解码，用模态特定标记来表示CAD数据的框架。该设计产生紧凑且具有基本图元感知的表示，与CAD的结构特性相一致。当应用于统一的文本引导CAD原型设计时，CAD-Tokenizer显著提升了指令遵循和生成质量，在定量和定性表现上均优于通用LLM和任务特定基线。
+  notes_zh: 派生自论文：CAD-Tokenizer：通过模态特定标记化实现基于文本的CAD原型设计
+  year: 2025
+  preview: /assets/papers/cad-tokenizer-towards-text-based-cad-prototyping-via-modali-2025/teaser.png
+- id: paper-leveraging-vision-language-models-for-manufacturing-feature-2024
+  name: Leveraging Vision-Language Models for Manufacturing Feature Recognition in
+    CAD Designs
+  description: This paper uses vision-language models with prompt engineering to recognize
+    manufacturing features in CAD designs, evaluated on a new dataset across five
+    VLMs.
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2411.02810
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: Leveraging Vision-Language Models for Manufacturing
+    Feature Recognition in CAD Designs'
+  related_papers:
+  - id: leveraging-vision-language-models-for-manufacturing-feature-2024
+    title: Leveraging Vision-Language Models for Manufacturing Feature Recognition
+      in CAD Designs
+    url: https://arxiv.org/abs/2411.02810
+    title_zh: 利用视觉-语言模型实现CAD设计中的制造特征识别
+  name_zh: 利用视觉-语言模型实现CAD设计中的制造特征识别
+  description_zh: 本文利用视觉语言模型与提示工程识别CAD设计中的制造特征，并在新数据集上评估五个VLM。
+  notes_zh: 派生自论文：利用视觉-语言模型实现CAD设计中的制造特征识别
+  year: 2024
+  preview: /assets/papers/leveraging-vision-language-models-for-manufacturing-feature-2024/teaser.png
+- id: paper-chatcad-an-mllm-guided-framework-for-zero-shot-cad-drawing-2025
+  name: ChatCAD
+  description: ChatCAD uses MLLMs with RAG and multi-agent systems to restore problematic
+    digitized CAD drawings, evaluated on 1,639 bearing seat drawings.
+  tags: []
+  links: {}
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: ChatCAD: An MLLM-Guided Framework for Zero-shot CAD
+    Drawing Restoration'
+  related_papers:
+  - id: chatcad-an-mllm-guided-framework-for-zero-shot-cad-drawing-2025
+    title: 'ChatCAD: An MLLM-Guided Framework for Zero-shot CAD Drawing Restoration'
+    url: ''
+    title_zh: ChatCAD：一种MLLM引导的零样本CAD图纸修复框架
+  name_zh: ChatCAD
+  description_zh: ChatCAD 利用多模态大语言模型、检索增强生成与多智能体系统，零样本修复 CAD 图纸，并在 1,639 张轴承座图纸上验证。
+  notes_zh: 派生自论文：ChatCAD：一种MLLM引导的零样本CAD图纸修复框架
+  year: 2025
+  preview: /assets/placeholder.svg
+- id: paper-pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
+  name: Pvdeconv
+  description: We propose a Point-Voxel DeConvolution (PVDeConv) module for 3D data
+    autoencoder. To demonstrate its efficiency we learn to synthesize high-resolution
+    point clouds of 10k points that densely describe the underlying geometry of Computer
+    Aide...
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2101.04493
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: Pvdeconv: Point-Voxel Deconvolution for Autoencoding
+    CAD Construction in 3D'
+  related_papers:
+  - id: pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
+    title: 'Pvdeconv: Point-Voxel Deconvolution for Autoencoding CAD Construction
+      in 3D'
+    url: https://arxiv.org/abs/2101.04493
+    title_zh: Pvdeconv：用于三维CAD构建自动编码的点-体素反卷积
+  name_zh: Pvdeconv
+  description_zh: 我们提出了一种用于三维数据自动编码器的点-体素反卷积（PVDeConv）模块。为展示其效率，我们学习合成包含10k个点的高分辨率点云，以密集描述计算机辅助设计（CAD）模型的基础几何结构。在实际制造的CAD对象的真实三维扫描中，不可避免地会出现突起、缺失部分、平滑边缘和孔洞等扫描伪影。要从三维扫描中学习原始CAD模型的构建，需要同时具备真值以及物体对应的三维扫描。为解决这一差距，我们引入了一个新的专用数据集CC3D，其中包含50k+对CAD模型及其对应的三维网格。该数据集用于学习从三维扫描-CAD模型对中采样的点云的卷积自动编码器。与在ShapeNet上训练的其他生成式点云采样模型相比，我们展示了该新数据集的挑战性。与最先进的三维数据生成模型相比，CC3D自动编码器在内存消耗和训练时间方面均具有高效性。
+  notes_zh: 派生自论文：Pvdeconv：用于三维CAD构建自动编码的点-体素反卷积
+  year: 2020
   preview: /assets/placeholder.svg

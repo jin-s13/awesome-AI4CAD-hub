@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2026-12-29T05:46:28Z'
+generated_at: '2026-12-30T04:31:18Z'
 jobs:
 - id: method
   topic_id: method
@@ -394,7 +394,6 @@ jobs:
   - additivellm-large-language-models-predict-defects-in-metals-2025
   - image2gcode-image-to-g-code-generation-for-additive-manufac-2025
   - rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
-  - agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
   - ai-agentic-selective-laser-sintering-process-optimization-2026
   - cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
   - from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
@@ -408,6 +407,7 @@ jobs:
   - a-convolutional-neural-network-approach-to-the-classificatio-2021
   - cad-3d-model-classification-by-graph-neural-networks-a-new-2022
   - cad-models-clustering-with-machine-learning-2023
+  - an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
   - leveraging-vision-language-models-for-manufacturing-feature-2024
   - llm4cad-multimodal-large-language-models-for-three-dimensio-2024
   - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
@@ -421,6 +421,10 @@ jobs:
   - cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
   - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
   - cad-coder-text-guided-cad-files-code-generation-2025
+  - gaussiancad-robust-self-supervised-cad-reconstruction-from-2025
+  - pht-cad-efficient-cad-parametric-primitive-analysis-with-pr-2025
+  - cad-llm-large-language-model-for-cad-generation-2026
+  - pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
   top_tags:
   - CV
   - AI
@@ -430,11 +434,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: e333ecd60f524bbb
+  prompt_hash: 778e8143c6edf1ca
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-29T05:47:39Z'
+  updated_at: '2026-12-30T04:32:23Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -777,6 +781,7 @@ jobs:
   - additivellm-large-language-models-predict-defects-in-metals-2025
   - image2gcode-image-to-g-code-generation-for-additive-manufac-2025
   - rocketsmith-agentic-additive-manufacturing-of-high-powered-2026
+  - agentscad-automated-design-for-manufacturing-of-fdm-parts-v-2026
   - ai-agentic-selective-laser-sintering-process-optimization-2026
   - cfd-forge-a-physics-constrained-agentic-framework-for-auton-2026
   - from-text-to-design-a-framework-to-leverage-llm-agents-for-2025
@@ -804,6 +809,10 @@ jobs:
   - from-dialogue-to-design-genai-based-automation-of-parametri-2026
   - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
   - cad-coder-text-guided-cad-files-code-generation-2025
+  - gaussiancad-robust-self-supervised-cad-reconstruction-from-2025
+  - pht-cad-efficient-cad-parametric-primitive-analysis-with-pr-2025
+  - cad-llm-large-language-model-for-cad-generation-2026
+  - pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
   top_tags:
   - CV
   - AI
@@ -813,11 +822,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: 2010e24db364f583
+  prompt_hash: d1950852627193c3
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-29T05:47:52Z'
+  updated_at: '2026-12-30T04:32:30Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -1083,6 +1092,7 @@ jobs:
   - done-is-not-correct-measuring-silent-failures-and-self-veri-2026
   - large-language-models-for-computer-aided-design-a-survey-2025
   - cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
+  - assemble-them-all-2022
   - brepgiff-lightweight-generation-of-complex-b-rep-with-3d-ga-2025
   - growbrep-growing-closed-b-rep-shells-one-face-at-a-time-und-2026
   - additivellm-large-language-models-predict-defects-in-metals-2025
@@ -1115,6 +1125,9 @@ jobs:
   - from-dialogue-to-design-genai-based-automation-of-parametri-2026
   - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
   - cad-coder-text-guided-cad-files-code-generation-2025
+  - gaussiancad-robust-self-supervised-cad-reconstruction-from-2025
+  - cad-llm-large-language-model-for-cad-generation-2026
+  - pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
   top_tags:
   - CV
   - AI
@@ -1124,11 +1137,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: 1b0bd150a083a6a8
+  prompt_hash: 0e66892495629ea2
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-29T05:48:58Z'
+  updated_at: '2026-12-30T04:33:17Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1331,12 +1344,12 @@ jobs:
   - learning-hierarchical-and-geometry-aware-graph-representatio-2026
   - cad-3d-model-classification-by-graph-neural-networks-a-new-2022
   - geometric-constraint-solving-in-parametric-computer-aided-de-2011
-  - an-intelligent-interactive-system-based-on-llm-to-combine-ca-2024
   - leveraging-vision-language-models-for-manufacturing-feature-2024
   - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
   - a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
   - from-dialogue-to-design-genai-based-automation-of-parametri-2026
   - rlcad-reinforcement-learning-training-gym-for-revolution-in-2025
+  - pht-cad-efficient-cad-parametric-primitive-analysis-with-pr-2025
   top_tags:
   - CV
   - AI
@@ -1348,9 +1361,9 @@ jobs:
   - MA
   prompt_hash: 8aa35272ddc0b869
   status: done
-  attempts: 1
+  attempts: 2
   error: ''
-  updated_at: '2026-12-29T05:49:06Z'
+  updated_at: '2026-12-30T04:32:30Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1418,21 +1431,21 @@ jobs:
   - cadfather-autonomous-cad-reconstruction-through-coordinated-2026
   - geometric-deep-learning-for-computer-aided-design-a-survey-2024
   - large-language-models-for-computer-aided-design-a-survey-2025
-  - assemble-them-all-2022
   - llm-3d-print-large-language-models-to-monitor-and-control-3-2024
   - learning-hierarchical-and-geometry-aware-graph-representatio-2026
   - a-critical-review-of-feature-recognition-techniques-2020
   - cadinstruct-a-multimodal-dataset-for-natural-language-guide-2025
+  - cad-llm-large-language-model-for-cad-generation-2026
   top_tags:
   - GR
   - RO
   - CV
   - AI
-  prompt_hash: 0048847094e97945
+  prompt_hash: 81e9ee3a5293799e
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-29T05:50:30Z'
+  updated_at: '2026-12-30T04:33:43Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1664,6 +1677,9 @@ jobs:
   - intelligent-tools-on-the-loose-reasoning-models-for-explora-2025
   - from-dialogue-to-design-genai-based-automation-of-parametri-2026
   - cad-coder-text-guided-cad-files-code-generation-2025
+  - gaussiancad-robust-self-supervised-cad-reconstruction-from-2025
+  - pht-cad-efficient-cad-parametric-primitive-analysis-with-pr-2025
+  - pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020
   top_tags:
   - CV
   - LG
@@ -1673,8 +1689,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: a2bb9f765563e725
+  prompt_hash: f88aa12081fd51e2
   status: done
   attempts: 1
   error: ''
-  updated_at: '2026-12-29T05:50:08Z'
+  updated_at: '2026-12-30T04:34:30Z'

@@ -1,9 +1,9 @@
 schema_version: awesome-hub.researchRuns.v1
-generated_at: '2026-12-30T04:31:13Z'
+generated_at: '2026-12-31T04:42:28Z'
 runs:
-- run_id: deep_research:e4cbf6e8ff60e0e3
+- run_id: deep_research:8c5615e797d91263
   workflow: deep_research
-  generated_at: '2026-12-30T04:31:13Z'
+  generated_at: '2026-12-31T04:42:28Z'
   status: planned
   research_jobs:
   - reading_paper_content
@@ -174,6 +174,44 @@ runs:
       acceptance_criteria:
       - Artifact URLs resolve and match the paper.
       - Missing artifacts are recorded as verification gaps, not negative evidence.
+  - id: omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026
+    title: 'OmniMech: All-in-one Multimodal Mechanical Benchmark for 3D Reconstruction'
+    rank: 5
+    score: 70.1
+    year: 2026
+    url: https://arxiv.org/abs/2608.05539
+    verification:
+      state: not_checked
+      summary: Queued from local metadata; full text and code have not been verified.
+    critique:
+      verdict: read_first
+      strengths:
+      - Visible methodology or evaluation signals make it worth reading early.
+      concerns:
+      - Code or dataset availability still needs direct verification.
+      - Ranking evidence is triage only; full text, metrics, baselines, and limitations
+        still need inspection.
+      follow_up_questions:
+      - Read the full paper and extract central claims with source locations.
+      - Verify code, dataset, benchmark, metric, checkpoint, and artifact links before
+        describing them as available.
+      - Compare reported claims against baselines and limitations before using this
+        paper in a literature review.
+    next_actions:
+    - id: omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026:verify-source-spans
+      type: read
+      priority: high
+      title: Extract claim-level source spans from the paper.
+      acceptance_criteria:
+      - Each central claim has a section, figure, table, or paragraph pointer.
+      - Method, dataset, baseline, metric, and limitation claims are separated.
+    - id: omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026:check-artifacts
+      type: verify
+      priority: medium
+      title: Verify linked code, datasets, checkpoints, and benchmark artifacts.
+      acceptance_criteria:
+      - Artifact URLs resolve and match the paper.
+      - Missing artifacts are recorded as verification gaps, not negative evidence.
   artifacts:
   - kind: report
     path: resource/cadbench-a-multimodal-benchmark-for-ai-assisted-cad-program-2026/research.md
@@ -203,6 +241,13 @@ runs:
     role: planned deep research brief
     primary: false
     format: markdown
+  - kind: report
+    path: resource/omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026/research.md
+    label: 'Deep research stub: OmniMech: All-in-one Multimodal Mechanical Benchmark
+      for 3D Reconstruction'
+    role: planned deep research brief
+    primary: false
+    format: markdown
   next_actions:
   - id: verify-full-text
     title: Fetch and inspect full text for queued papers
@@ -212,6 +257,7 @@ runs:
     - resource/towards-high-fidelity-cad-generation-via-llm-driven-program-2026/research.md
     - resource/hiercad-hierarchical-text-to-cad-design-via-structure-align-2026/research.md
     - resource/cadfit-precise-mesh-to-cad-program-generation-with-hybrid-o-2026/research.md
+    - resource/omnimech-all-in-one-multimodal-mechanical-benchmark-for-3d-2026/research.md
   verification:
     state: not_checked
     summary: Queue generated from local metadata only.

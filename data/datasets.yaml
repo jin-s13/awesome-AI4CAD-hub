@@ -1189,6 +1189,15 @@
     title: 'MEDA: A Multi-Agent System For Parametric CAD Model Creation'
     url: ''
     title_zh: MEDA：面向参数化CAD模型创建的多智能体系统
+  - id: photo2cad-automated-3d-solid-reconstruction-from-2d-drawing-2021
+    title: 'Photo2CAD: Automated 3D solid reconstruction from 2D drawings using OpenCV'
+    url: https://arxiv.org/abs/2101.04248
+    title_zh: Photo2CAD：利用OpenCV从二维图纸自动重建三维实体
+  - id: component-segmentation-of-engineering-drawings-using-graph-c-2022
+    title: Component Segmentation of Engineering Drawings Using Graph Convolutional
+      Networks
+    url: https://arxiv.org/abs/2212.00290
+    title_zh: 基于图卷积网络的工程图纸组件分割
   name_zh: AutoMate
   description_zh: 提出SB-GCN，利用参数化BREP表示预测CAD装配配合，新数据集，商用CAD工具中准确率72.2%。
   notes_zh: 派生自论文：AutoMate
@@ -2017,8 +2026,12 @@
     title: 'StepCAD: Mesh-to-CAD Code Generation via LLM Policy and Geometry-Guided
       Search'
     url: https://arxiv.org/abs/2610.03799
+    title_zh: StepCAD：基于LLM策略与几何引导搜索的网格到CAD代码生成
   year: 2026
   preview: /assets/papers/stepcad-mesh-to-cad-code-generation-via-llm-policy-and-geom-2026/teaser.png
+  name_zh: StepCAD
+  description_zh: StepCAD采用LLM策略与几何引导搜索，从网格生成CAD程序，重建精度达SOTA。
+  notes_zh: 派生自论文：StepCAD：基于LLM策略与几何引导搜索的网格到CAD代码生成
 - id: paper-cadonatello-towards-real-world-multi-part-3d-cad-reconstruc-2026
   name: CADonatello
   description: Existing methods for CAD reconstruction from 3D scans achieve strong
@@ -2323,4 +2336,4 @@
   description_zh: 我们提出了一种用于三维数据自动编码器的点-体素反卷积（PVDeConv）模块。为展示其效率，我们学习合成包含10k个点的高分辨率点云，以密集描述计算机辅助设计（CAD）模型的基础几何结构。在实际制造的CAD对象的真实三维扫描中，不可避免地会出现突起、缺失部分、平滑边缘和孔洞等扫描伪影。要从三维扫描中学习原始CAD模型的构建，需要同时具备真值以及物体对应的三维扫描。为解决这一差距，我们引入了一个新的专用数据集CC3D，其中包含50k+对CAD模型及其对应的三维网格。该数据集用于学习从三维扫描-CAD模型对中采样的点云的卷积自动编码器。与在ShapeNet上训练的其他生成式点云采样模型相比，我们展示了该新数据集的挑战性。与最先进的三维数据生成模型相比，CC3D自动编码器在内存消耗和训练时间方面均具有高效性。
   notes_zh: 派生自论文：Pvdeconv：用于三维CAD构建自动编码的点-体素反卷积
   year: 2020
-  preview: /assets/placeholder.svg
+  preview: /assets/papers/pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020/teaser.png

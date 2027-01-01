@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2026-12-31T04:42:24Z'
+generated_at: '2027-01-01T04:54:30Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2553,7 +2553,7 @@ assignments:
   secondary:
   - benchmark
   - theory
-  - survey
+  - application
   confidence: 0.37
   evidence: method
 - paper_id: 3d-coding-foundations-representations-methods-benchmarks-2026
@@ -3221,13 +3221,13 @@ assignments:
   confidence: 0.66
   evidence: application
 - paper_id: creft-cad-boosting-orthographic-projection-reasoning-for-ca-2025
-  primary: benchmark
+  primary: method
   secondary:
-  - method
+  - benchmark
   - application
   - system
-  confidence: 0.67
-  evidence: benchmark
+  confidence: 0.68
+  evidence: method
 - paper_id: generative-ai-meets-cad-enhancing-engineering-design-to-man-2025
   primary: system
   secondary:
@@ -3355,4 +3355,33 @@ assignments:
   - theory
   - system
   confidence: 0.66
+  evidence: method
+- paper_id: draftformer-drawing-wide-attention-for-panoptic-symbol-spot-2026
+  primary: benchmark
+  secondary:
+  - method
+  - theory
+  - application
+  confidence: 0.68
+  evidence: benchmark
+- paper_id: a-study-on-information-extraction-method-of-engineering-draw-2012
+  primary: method
+  secondary:
+  - survey
+  confidence: 0.66
+  evidence: method
+- paper_id: ossr-pid-one-shot-symbol-recognition-in-p-id-sheets-using-p-2021
+  primary: method
+  secondary:
+  - application
+  - survey
+  confidence: 0.66
+  evidence: method
+- paper_id: complexgen-cad-reconstruction-by-b-rep-chain-complex-gener-2027
+  primary: method
+  secondary:
+  - benchmark
+  - system
+  - application
+  confidence: 0.37
   evidence: method

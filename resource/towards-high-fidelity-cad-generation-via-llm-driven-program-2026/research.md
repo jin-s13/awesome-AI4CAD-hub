@@ -1,14 +1,14 @@
 # Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding
 
 - Status: planned
-- Generated at: 2026-12-31T04:42:28Z
-- Read-first score: 74.4
+- Generated at: 2027-01-01T04:54:35Z
+- Read-first score: 73.3
 - Paper: https://arxiv.org/abs/2603.11831v2
 - Code: https://github.com/JohanStackk/FutureCAD
 
 ## Score Signals
 
-- recency: 100.0 - Uses a gentle age decay so recent papers surface without erasing older foundations.
+- recency: 86.7 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - reproducibility: 85 - Screens links and visible text for paper, code, dataset, artifact, and repository signals.
 - methodology_quality: 70 - Screens visible abstract and analysis fields for experiment, dataset, baseline, metric, and limitation evidence.
 - topical_relevance: 65.6 - Uses existing LLM keyword relevance scores normalized to 0-100.

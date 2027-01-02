@@ -2337,3 +2337,28 @@
   notes_zh: 派生自论文：Pvdeconv：用于三维CAD构建自动编码的点-体素反卷积
   year: 2020
   preview: /assets/papers/pvdeconv-point-voxel-deconvolution-for-autoencoding-cad-con-2020/teaser.png
+- id: paper-a-convolutional-neural-network-approach-to-the-classificatio-2021
+  name: A Convolutional Neural Network Approach to the Classification of Engineering
+    Models
+  description: This paper proposes a CNN-based approach using weighted Light Field
+    Descriptors and a ResNet-inspired architecture to classify engineering CAD models,
+    introducing the CADNET dataset.
+  tags: []
+  links:
+    paper: https://arxiv.org/abs/2107.06481
+  sources:
+  - repo: papers
+    category: dataset
+  notes: 'Derived from paper: A Convolutional Neural Network Approach to the Classification
+    of Engineering Models'
+  related_papers:
+  - id: a-convolutional-neural-network-approach-to-the-classificatio-2021
+    title: A Convolutional Neural Network Approach to the Classification of Engineering
+      Models
+    url: https://arxiv.org/abs/2107.06481
+    title_zh: 一种基于卷积神经网络的工程模型分类方法
+  name_zh: 一种基于卷积神经网络的工程模型分类方法
+  description_zh: 提出CNN方法，使用加权光场描述符与ResNet启发架构分类CAD模型，并构建CADNET数据集。
+  notes_zh: 派生自论文：一种基于卷积神经网络的工程模型分类方法
+  year: 2021
+  preview: /assets/papers/a-convolutional-neural-network-approach-to-the-classificatio-2021/teaser.png

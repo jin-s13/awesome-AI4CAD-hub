@@ -1,5 +1,5 @@
 schema_version: awesome-hub.paperTaxonomy.v1
-generated_at: '2027-01-01T04:54:30Z'
+generated_at: '2027-01-02T05:28:46Z'
 assignments:
 - paper_id: a2z-10m-geometric-deep-learning-with-a-to-z-brep-annotatio-2026
   primary: benchmark
@@ -2637,13 +2637,13 @@ assignments:
   confidence: 0.37
   evidence: benchmark
 - paper_id: torchcad-a-differentiable-implicit-geometry-kernel-2026
-  primary: method
+  primary: benchmark
   secondary:
+  - method
   - system
   - theory
-  - benchmark
-  confidence: 0.36
-  evidence: method
+  confidence: 0.67
+  evidence: benchmark
 - paper_id: where-ribs-meet-walls-junction-evidence-for-cad-agents-on-p-2026
   primary: method
   secondary:
@@ -2725,13 +2725,13 @@ assignments:
   confidence: 0.66
   evidence: benchmark
 - paper_id: diffcsg-differentiable-csg-via-rasterization-2024
-  primary: application
+  primary: method
   secondary:
-  - method
-  - theory
+  - application
   - benchmark
-  confidence: 0.66
-  evidence: application
+  - system
+  confidence: 0.67
+  evidence: method
 - paper_id: cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
   primary: benchmark
   secondary:
@@ -2970,7 +2970,7 @@ assignments:
   - application
   - system
   - survey
-  confidence: 0.67
+  confidence: 0.68
   evidence: method
 - paper_id: cadrille-multi-modal-cad-reconstruction-with-reinforcement-2025
   primary: method
@@ -3146,7 +3146,7 @@ assignments:
   - benchmark
   - application
   - system
-  confidence: 0.67
+  confidence: 0.68
   evidence: method
 - paper_id: cad-3d-model-classification-by-graph-neural-networks-a-new-2022
   primary: method
@@ -3162,7 +3162,7 @@ assignments:
   - application
   - benchmark
   - system
-  confidence: 0.67
+  confidence: 0.68
   evidence: method
 - paper_id: geometric-constraint-solving-in-parametric-computer-aided-de-2011
   primary: benchmark
@@ -3245,13 +3245,13 @@ assignments:
   confidence: 0.67
   evidence: system
 - paper_id: intelligent-tools-on-the-loose-reasoning-models-for-explora-2025
-  primary: system
+  primary: method
   secondary:
+  - system
   - application
-  - method
   - benchmark
-  confidence: 0.66
-  evidence: system
+  confidence: 0.68
+  evidence: method
 - paper_id: a-solver-aided-hierarchical-language-for-llm-driven-cad-desi-2025
   primary: system
   secondary:
@@ -3384,4 +3384,12 @@ assignments:
   - system
   - application
   confidence: 0.37
+  evidence: method
+- paper_id: digitize-pid-automatic-digitization-of-piping-and-instrumen-2021
+  primary: method
+  secondary:
+  - application
+  - benchmark
+  - system
+  confidence: 0.66
   evidence: method

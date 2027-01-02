@@ -1,5 +1,5 @@
 schema_version: awesome-hub.survey-jobs.v1
-generated_at: '2027-01-01T04:54:43Z'
+generated_at: '2027-01-02T05:28:55Z'
 jobs:
 - id: method
   topic_id: method
@@ -433,6 +433,7 @@ jobs:
   - a-study-on-information-extraction-method-of-engineering-draw-2012
   - ossr-pid-one-shot-symbol-recognition-in-p-id-sheets-using-p-2021
   - complexgen-cad-reconstruction-by-b-rep-chain-complex-gener-2027
+  - digitize-pid-automatic-digitization-of-piping-and-instrumen-2021
   top_tags:
   - CV
   - AI
@@ -442,11 +443,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: d0d2488aacb8025d
+  prompt_hash: cba2121c63bee95e
   status: done
   attempts: 1
   error: ''
-  updated_at: '2027-01-01T04:56:17Z'
+  updated_at: '2027-01-02T05:30:23Z'
 - id: benchmark
   topic_id: benchmark
   topic_path: benchmark
@@ -827,6 +828,7 @@ jobs:
   - parametric-primitive-analysis-of-cad-sketches-with-vision-tr-2024
   - draftformer-drawing-wide-attention-for-panoptic-symbol-spot-2026
   - complexgen-cad-reconstruction-by-b-rep-chain-complex-gener-2027
+  - digitize-pid-automatic-digitization-of-piping-and-instrumen-2021
   top_tags:
   - CV
   - AI
@@ -836,11 +838,11 @@ jobs:
   - SE
   - RO
   - CG
-  prompt_hash: a35a8d6ce861ac4a
+  prompt_hash: 4cc336d0b0cf101c
   status: done
   attempts: 1
   error: ''
-  updated_at: '2027-01-01T04:55:45Z'
+  updated_at: '2027-01-02T05:30:19Z'
 - id: system
   topic_id: system
   topic_path: system
@@ -1085,6 +1087,7 @@ jobs:
   - intent2cad-how-semantic-parametric-supervision-shapes-text-2026
   - cadknitter-compositional-cad-generation-from-text-and-geome-2025
   - pyswbench-a-native-cad-generation-benchmark-with-agentic-ev-2026
+  - diffcsg-differentiable-csg-via-rasterization-2024
   - sov-cad-stepwise-orthographic-views-guided-cad-modeling-seq-2026
   - cadir-a-cross-backend-editable-intermediate-representation-2026
   - cadena-stepwise-cad-reverse-engineering-2026
@@ -1146,6 +1149,7 @@ jobs:
   - component-segmentation-of-engineering-drawings-using-graph-c-2022
   - parametric-primitive-analysis-of-cad-sketches-with-vision-tr-2024
   - complexgen-cad-reconstruction-by-b-rep-chain-complex-gener-2027
+  - digitize-pid-automatic-digitization-of-piping-and-instrumen-2021
   top_tags:
   - CV
   - AI
@@ -1155,11 +1159,11 @@ jobs:
   - CL
   - HC
   - SY
-  prompt_hash: ff2dbd809034b3b1
+  prompt_hash: cf2f37627c98fee7
   status: done
   attempts: 1
   error: ''
-  updated_at: '2027-01-01T04:56:55Z'
+  updated_at: '2027-01-02T05:31:47Z'
 - id: theory
   topic_id: theory
   topic_path: theory
@@ -1328,7 +1332,6 @@ jobs:
   - aida-automates-multi-part-cad-assembly-geometric-design-from-2026
   - torchcad-a-differentiable-implicit-geometry-kernel-2026
   - cad-coder-text-to-cad-generation-with-chain-of-thought-and-2026
-  - diffcsg-differentiable-csg-via-rasterization-2024
   - cosmo-agent-tool-augmented-agent-for-closed-loop-optimizati-2026
   - embodied-cad-solver-grounded-llm-agents-for-parametric-b-re-2026
   - craft-corrective-and-robust-multi-agent-framework-for-text-2026
@@ -1379,11 +1382,11 @@ jobs:
   - SE
   - CE
   - MA
-  prompt_hash: d5cd8ed763ab974e
+  prompt_hash: 4b49239bcf1160af
   status: done
   attempts: 1
   error: ''
-  updated_at: '2027-01-01T04:57:35Z'
+  updated_at: '2027-01-02T05:31:22Z'
 - id: survey
   topic_id: survey
   topic_path: survey
@@ -1462,11 +1465,11 @@ jobs:
   - RO
   - CV
   - AI
-  prompt_hash: b44fb6224ddfa2b8
+  prompt_hash: 0ca5f9e6ceefd3b6
   status: done
   attempts: 1
   error: ''
-  updated_at: '2027-01-01T04:58:12Z'
+  updated_at: '2027-01-02T05:32:49Z'
 - id: application
   topic_id: application
   topic_path: application
@@ -1709,6 +1712,7 @@ jobs:
   - draftformer-drawing-wide-attention-for-panoptic-symbol-spot-2026
   - ossr-pid-one-shot-symbol-recognition-in-p-id-sheets-using-p-2021
   - complexgen-cad-reconstruction-by-b-rep-chain-complex-gener-2027
+  - digitize-pid-automatic-digitization-of-piping-and-instrumen-2021
   top_tags:
   - CV
   - LG
@@ -1718,8 +1722,8 @@ jobs:
   - CL
   - CG
   - HC
-  prompt_hash: 36ab2ced9943a99e
+  prompt_hash: f81a58b73a1b9101
   status: done
   attempts: 1
   error: ''
-  updated_at: '2027-01-01T04:58:33Z'
+  updated_at: '2027-01-02T05:32:55Z'
